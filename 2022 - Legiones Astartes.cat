@@ -3779,7 +3779,7 @@ When a model has two Raven’s Talons, that model gains +2 Attacks instead of th
       <infoLinks>
         <infoLink id="b227-2864-1dd1-e22c" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
           <modifiers>
-            <modifier type="set" field="name" value="Rending (5+)"/>
+            <modifier type="set" field="name" value="Rending (6+)"/>
           </modifiers>
         </infoLink>
         <infoLink id="37d1-d5e7-96eb-4722" name="Murderous Strike (X)" hidden="false" targetId="93b9-1454-0e7c-42ae" type="rule">
@@ -72979,19 +72979,20 @@ The Reacting unit may make a Shooting Attack, targeting the unit that triggered 
           <profiles>
             <profile id="5e0d-05fe-fbef-af23" name="Omega-pattern Plasma Blastgun" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
               <characteristics>
-                <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
                 <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
                 <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
-                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Massive Blast (7&quot;), Breaching (4+), Gets Hot</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Massive Blast (7&quot;), Rending (4+), Gets Hot</characteristic>
               </characteristics>
             </profile>
           </profiles>
           <infoLinks>
             <infoLink id="4ad8-398c-f57a-912c" name="Blast" hidden="false" targetId="1d9a-73ef-5f4f-8bd8" type="rule"/>
             <infoLink id="b900-294d-7acc-cd64" name="Gets Hot" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
-            <infoLink id="23b4-8d9f-93e4-4fc8" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+            <infoLink id="f8a2-f61c-4a12-6247" name="Ordnance" hidden="false" targetId="6c55-22c8-1b01-2105" type="rule"/>
+            <infoLink id="23b4-8d9f-93e4-4fc8" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
               <modifiers>
-                <modifier type="set" field="name" value="Breaching (4+)"/>
+                <modifier type="set" field="name" value="Rending (4+)"/>
               </modifiers>
             </infoLink>
           </infoLinks>
@@ -111800,16 +111801,13 @@ In addition, when a model with this Special Rule loses its last wound, all model
     <rule id="0a49-7093-38ce-2470" name="Whispercutter" hidden="false">
       <description>A model with this Special Rule that moves at least half of its Movement Characteristic gains the Shrouded (6+) Special Rule until the start of its Controlling Player's next Movement Phase.</description>
     </rule>
-    <rule id="ef0b-e024-b43f-3fce" name="Combat Transporter" hidden="false">
-      <description>If a Legion Storm Eagle Transporter is carrying a Vehicle or any Dreadnoughts in its Auxiliary Vehicle Bay, reduce any rolls for Countermeasures Saves it makes by 1.</description>
-    </rule>
     <rule id="1c0a-a11a-9cc4-5102" name="Dreadnought Magna-Grapples" hidden="false">
       <description>Instead of carrying a vehicle in its Auxiliary Vehicle Bay, a Legion Storm Eagle Transporter may instead elect to carry up to two Legion Contemptor Dreadnoughts, Legion Contemptor-Cortus Dreadnoughts, Legion Castra Ferrum Dreadnoughts, Legion Contemptor Centurion, or Legion Castra Ferrum Centurions in any combination. These models embark and disembark as per the normal rules for an Auxiliary Vehicle Bay.
 
 Note that Dreadnoughts transported in this manner do not gain the benefit of the Assault Vehicle Special Rule when disembarking.</description>
     </rule>
-    <rule id="d729-db61-05c0-afed" name="Mindless Aggression" hidden="false">
-      <description>A unit with this Special Rule must always charge in the Assault phase, if possible. If multiple targets are available, the Controlling Player may choose their charge target. The unit must always attempt to Sweeping Advance, if able.
+    <rule id="d729-db61-05c0-afed" name="Mindless Aggression" page="285" hidden="false">
+      <description>A unit with this Special Rule must always Charge in the Assault phase, if possible. If multiple targets are available, the Controlling Player may choose their Charge target. The unit must always attempt to Sweeping Advance, if able.
 
 In addition, each time a model with this Special Rule makes an attack, roll a D6 to determine the number of attacks it makes.</description>
     </rule>

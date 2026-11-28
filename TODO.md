@@ -100,7 +100,11 @@ Animatus (Legiones Consularis), Omegon done
 ## Imperatus
 ### Legio Custodes (p.55-89)
 Host-Master and Shield-Hosts, 5 Shield Captains, Allarus Terminator Squad, Contemptor-Moritiax Dreadnought Talon, Dawneagle Jetbike Squadron, Grav-Raider Carrier, Grav-Spartan Assault Tank, Land Raider Carrier Squadron, Land Raider Spartan Assault Tank, Chambers of the Golden Host, additional wargear options done
-### Sisters of Silence (p.91-119), Solar Auxilia (p.121-193), Imperialis Militia (p.195-265), back matter (p.268-313)
+### Solar Auxilia (p.121-193)
+Lord Marshal Ireton MaSade, Battle Psyker, Furibundus Dreadnought Talon, Possessed Auxilia, Extremis Boarding Rig Section, Enginseer Auxilia Section, Breacher/Infantry Support/Verticalis Drop/Light Armoured/Carnodon Tercios, Chimera, Tempestor Land Speeder Squadron, Hellhound, Avenger, Kelaino, Aello, Ocypete, Hades Breaching Drill, Macharius Omega, Praetorian, Hydra, Sabre Battery, Manticore, Deathstrike, Marauder Bomber/Destroyer, 8 Cohort Doctrines, Warlord Traits, Armoured Marshals, Aethon reprint and additional options on existing units done (back matter p.268-313: Solar Auxilia items built)
+### Imperialis Militia (p.195-265)
+42 units, 7 new Provenances of War, reprints (Rhino, Termite, Proteus) and additional options on existing units done; not modelled: Knight World provenance, some provenance stat changes, character joining rules
+### Sisters of Silence (p.91-119)
 sheets prepared, not yet built
 ### Traders Militant (p.9-53)
 out of scope for now

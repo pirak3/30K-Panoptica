@@ -786,6 +786,10 @@ If a Shooting attack successfully collapses a Void Shield, and the unit with th
       <description>Any unit embarked upon a Transport with this Special Rule may fire up to five ranged weapons, measuring from the vehicle’s hull for any ranges. If the unit chooses to fire in this way, they are counted as having moved - note that this may prevent them from shooting certain weapon types. Units with any Special Rule that allows them to count as stationary for the purposes of Shooting attacks (such as Relentless, Legiones Astartes (Death Guard), etc) may not benefit from them whilst embarked in a vehicle with this Special Rule.
 In addition, any rolls on the Vehicle Damage Table that target a model with this Special Rule add +1 to the result.</description>
     </rule>
+    <rule name="Open-Topped (X)" id="7a37-5c4a-587c-464b" page="285" hidden="false">
+      <description>Up to X number of models in a unit Embarked upon a Transport with this Special Rule may make a Shooting Attack in the Controlling Player’s Shooting Phase (where X is the number in brackets next to the Special Rule), measuring from the Transport’s Hull. If a model chooses to fire in this way, they are counted as having moved - note that this may prevent them from shooting certain weapon types. It should be noted that any ability which replaces a Shooting Attack (such as, but not limited to, casting a Psychic Power or Cybertheurgic Rite) may not be used. Shooting Attacks made in this manner may target a different unit to ones made by the Transport, but any Reactions made to these target the Transport as normal. Units with any Special Rule that allows them to count as stationary for the purposes of Shooting attacks (such as Relentless, Legiones Astartes (Death Guard), etc) may not benefit from them whilst embarked on a Transport with this Special Rule.
+In addition, any rolls on the Vehicle Damage Table that target a model with this Special Rule add +1 to the result.</description>
+    </rule>
     <rule name="Overload (X)" id="7032-6411-ff47-1ba4" hidden="false">
       <description>Whenever a weapon with this Special Rule causes a successful hit, a hit roll of X instead inflicts three automatic hits. On weapons which use a Blast Marker or Template to hit, every successful hit inflicted is instead counted as three successful hits against the unit.</description>
     </rule>
@@ -8663,8 +8667,8 @@ A Detachment which uses a Centurion War-Covenant may only select a single model 
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;-72&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance1, Barrage, Large Blast (5&quot;), Pinning, Shell Shock(1), Ignores Cover, Wrecker</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Barrage, Large Blast (5&quot;), Pinning, Shell Shock (1), Ignores Cover, Wrecker</characteristic>
           </characteristics>
         </profile>
       </profiles>

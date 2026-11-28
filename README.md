@@ -112,7 +112,11 @@ Units: done
 ## **Imperatus**
 #### **Legio Custodes**
 - Host-Master and Shield-Hosts, Agamatii/Allarii/Aquilus/Venataris/Vertoii Shield Captains, Allarus Terminator Squad, Contemptor-Moritiax Dreadnought Talon, Dawneagle Jetbike Squadron, Grav-Raider Carrier, Grav-Spartan Assault Tank, Land Raider Carrier Squadron, Land Raider Spartan Assault Tank, Chambers of the Golden Host, additional wargear options: done
-#### **Sisters of Silence, Solar Auxilia, Imperialis Militia**
+#### **Solar Auxilia**
+- Lord Marshal Ireton MaSade, Battle Psyker, Furibundus Dreadnought Talon, Possessed Auxilia, Extremis Boarding Rig Section, Enginseer Auxilia Section, Breacher/Infantry Support/Verticalis Drop/Light Armoured/Carnodon Tercios, Chimera, Tempestor Land Speeder Squadron, Hellhound, Avenger, Kelaino, Aello, Ocypete, Hades Breaching Drill, Macharius Omega, Praetorian, Hydra, Sabre Battery, Manticore, Deathstrike, Marauder Bomber/Destroyer, 8 Cohort Doctrines, Warlord Traits, Armoured Marshals, Aethon reprint and additional options on existing units: done
+#### **Imperialis Militia**
+- 42 units (Ascendant Rogue Psyker, Astropath, Mounted Command Cadre, Demagogue Cadre, Ratlings, Enginseer Detachment, Kinfolk Exo-Drillers, Ogryn Beastmasters, Voidjumpers, Aurox/Chimera/Rhino Advancer, Mutated Spawn, Hellhound, Centaur, Salamander, Pegasus, Kelainos, Wolf, Achilles, Venator, Carnodon, Hades, Greater Mutated Spawn, Sabre, Macharius/Omega, Malcador Defensor, Minotaur, Praetorian, Hydra, Manticore, Helios, Goliath, Ironcrawler, Artillery Battery, Marauders, Praetor, Crassus), 7 new Provenances of War, reprints and additional options on existing units: done
+#### **Sisters of Silence**
 - sheets prepared, not yet built
 
 
