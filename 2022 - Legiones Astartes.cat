@@ -2642,15 +2642,15 @@ During a Reaction made in any Phase, a player may not choose to activate a model
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Specialist Weapon, Rending (4+), Duellist’s Edge (1)</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Specialist Weapon, Breaching (5+), Duellist’s Edge (1)</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink id="757e-b301-f965-1db0" name="Specialist Weapon" hidden="false" targetId="1a1f-3c9b-b097-5886" type="rule"/>
-        <infoLink id="caeb-bf11-c0eb-8bc2" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+        <infoLink id="caeb-bf11-c0eb-8bc2" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
           <modifiers>
-            <modifier type="set" field="name" value="Rending (4+)"/>
+            <modifier type="set" field="name" value="Breaching (5+)"/>
           </modifiers>
         </infoLink>
         <infoLink id="d409-8bbc-ddeb-7178" name="Duellist’s Edge (X)" hidden="false" targetId="7bf3-86ce-04c2-e6ba" type="rule">
@@ -55887,7 +55887,7 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
                 <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
                 <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
                 <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
-                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Large Blast (5&quot;), Rupture (4+), Breaching (6+),  Pinning</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Large Blast (5&quot;), Rupture (4+), Breaching (6+), Pinning</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -55901,7 +55901,7 @@ It is not known if this is a mistake or not, as previously like with the Mech bo
             </infoLink>
             <infoLink name="Breaching (X)" id="fbcb-afff-df27-03b7" hidden="false" type="rule" targetId="a760-f736-1bf3-fa3c">
               <modifiers>
-                <modifier type="set" value="Breaching (5+)" field="name"/>
+                <modifier type="set" value="Breaching (6+)" field="name"/>
               </modifiers>
             </infoLink>
           </infoLinks>
@@ -56338,7 +56338,7 @@ Additionally, at the end of any Phase in which a model with Gorgon Terminator ar
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Specialist Weapon, Breaching(5+), Duellist’s Edge (1)</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Specialist Weapon, Breaching (5+), Duellist’s Edge (1)</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -91412,13 +91412,18 @@ In addition, when a model with an Atomantic Repulsor loses its last Wound or Hul
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">24"</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Rapid Fire</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Rupture (6+)</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink id="40ce-ae63-8eb8-de14" name="Blast" hidden="false" targetId="1d9a-73ef-5f4f-8bd8" type="rule"/>
         <infoLink id="efa0-b168-8a45-25da" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+        <infoLink id="9a0b-9636-91b7-fcd0" name="Rupture (X)" hidden="false" targetId="6696-7d61-870b-c0ee" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Rupture (6+)"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -104007,9 +104012,9 @@ Warp Quake (Psychic Power)</description>
       </modifiers>
       <infoLinks>
         <infoLink id="2eab-2308-37e0-d852" name="Specialist Weapon" hidden="false" targetId="1a1f-3c9b-b097-5886" type="rule"/>
-        <infoLink id="4040-0283-7e47-6c4f" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+        <infoLink id="4040-0283-7e47-6c4f" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
           <modifiers>
-            <modifier type="set" field="name" value="Rending (4+)"/>
+            <modifier type="set" field="name" value="Breaching (5+)"/>
           </modifiers>
         </infoLink>
         <infoLink id="04c9-581e-3373-7f5f" name="Duellist’s Edge (X)" hidden="false" targetId="7bf3-86ce-04c2-e6ba" type="rule">
@@ -111941,14 +111946,22 @@ Additionally, an army with Fabius Bile as its Warlord may make an additional Rea
       <description>A model with this Special Rule must declare or accept any Challenge, whenever it is possible for them to do so.
 When Engaged in a Challenge, a model with this special rule may choose to increase their Weapon Skill and Initiative Characteristics to match that of their opponent for the duration of the Challenge.</description>
     </rule>
-    <rule id="6e09-391c-c107-abfa" name="Paired Weapons" hidden="false">
-      <description>Some weapons require they are used together to achieve full effectiveness.
-A model armed with a weapon with this Special Rule gains an extra Attack.</description>
-    </rule>
     <rule id="785d-d03b-3e3a-b835" name="Misericordia" hidden="false">
       <description>A model with this Special Rule can carry models in any type of Legion Terminator armour and that have the Bulky (2) Special Rule as though they did not have that Special Rule.
 
 Note that this includes Legion Specific Terminator units.</description>
+    </rule>
+    <rule id="f824-1bcf-003d-620c" name="Consul (X)" hidden="false">
+      <description>A model with this Special Rule is counted as having the named Legiones Consularis Upgrade as indicated in brackets in the Special Rule for all intents and purposes, including Rites of War, Special Rules, and wargear limitations which either require there to be one to be present in a detachment, or prevent it. Note that this does not confer any of the benefits normally gained from that upgrade to the model themselves from any such sources.</description>
+    </rule>
+    <rule id="4630-0315-35f5-bc0d" name="Legiones Astartes Command Tank" hidden="false">
+      <description>A model with this Special Rule is selected as a separate unit, but during the deployment or the game they may join a unit composed entirely of models with the Vehicle Unit Type as though they had the Character Sub-type and Independent Character Special Rule, although they do not gain any additional benefits from these Special Rules or Sub-types.
+A model with this Special Rule may not join a unit containing any model with a Hull Points Characteristic of 6 or higher.</description>
+    </rule>
+    <rule id="47ad-4925-0b56-7445" name="The Black Shield" hidden="false">
+      <description>You can include Crysos Morturg model in a Blackshields Detachment. When you do so, replace this model’s Legiones Astartes (Death Guard) Special Rule with the Legiones Astartes (Blackshields) Special Rule.
+In addition, if Crysos Morturg is selected as the army’s Warlord in a Blackshields Detachment he gains the Master of the Legion Special Rule.
+If Crysos Morturg is selected as the army’s Warlord in a Blackshields Detachment, you can include Death Guard Mortus Poisoner Squads as part of that Detachment. If you do so, replace their Legiones Astartes (Death Guard) Special Rule with the Legiones Astartes (Blackshields) Special Rule.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

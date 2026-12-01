@@ -1489,6 +1489,38 @@ sub-type:
       </constraints>
       <comment>Added to units that include a Cavalry model while The Ironfire is taken</comment>
     </categoryEntry>
+    <categoryEntry id="dd07-788d-4a54-ebb1" name="Hykanatoi: Vehicle or Dreadnought Unit" hidden="false">
+      <modifiers>
+        <modifier type="increment" field="0bcd-41a8-6b6e-5cc5" value="1">
+          <comment>Hykanatoi: lift the -1 (unlimited) base to 0</comment>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="07fd-c5c0-53e2-7ed8" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Chamber: Hykanatoi"/>
+          </conditions>
+        </modifier>
+        <modifier type="increment" field="0bcd-41a8-6b6e-5cc5" value="1">
+          <comment>Hykanatoi: +1 per unit</comment>
+          <repeats>
+            <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="36c3-e85e-97cc-c503" repeats="1" roundUp="false"/>
+          </repeats>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="07fd-c5c0-53e2-7ed8" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Chamber: Hykanatoi"/>
+          </conditions>
+        </modifier>
+        <modifier type="decrement" field="0bcd-41a8-6b6e-5cc5" value="1">
+          <comment>Hykanatoi: -1 per Vehicle/Dreadnought unit, so max = units without the Vehicle or Dreadnought Unit Type</comment>
+          <repeats>
+            <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="dd07-788d-4a54-ebb1" repeats="1" roundUp="false"/>
+          </repeats>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="07fd-c5c0-53e2-7ed8" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Chamber: Hykanatoi"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="0bcd-41a8-6b6e-5cc5" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <comment>Added to Legio Custodes Vehicle and Dreadnought units while the Hykanatoi Chamber is taken</comment>
+    </categoryEntry>
     <categoryEntry id="2eaf-32d6-9d1d-d906" name="LoW &amp; Primarchs (25% Limit)" hidden="false"/>
     <categoryEntry id="7b69-bf2f-4547-e83b" name="Mortalis Assault FoC" hidden="false">
       <modifiers>
@@ -1595,7 +1627,7 @@ Brace - The Reacting unit must make a Morale check. If the Check is failed, the 
 • Failed To Wound rolls, made for weapons with the Armourbane (X) special rule, and against a unit that includes any models with this Unit Sub-type must be re-rolled.
 • A model with the Mechanised Unit Sub-type may attack with all weapons it has when making a Shooting Attack, including as part of a Reaction.
 • A model with the Mechanised Unit Sub-type may attack with Heavy and Ordnance weapons while counting as stationary even if it has moved in the preceding Movement phase, and may declare Charges as normal regardless of any Shooting Attacks made in the same turn.
-• Any attacks made against a unit with the Mechanised Unit Sub-type are resolved as if the model hadthe Dreadnought Unit Type. Note that this affects any Wargear, Weapons, Special Rules, Psychic Powers, or any other abilities.
+• Any attacks made against a unit with the Mechanised Unit Sub-type are resolved as if the model had the Dreadnought Unit Type. Note that this affects any Wargear, Weapons, Special Rules, Psychic Powers, or any other abilities.
 • No model that does not also have the Mechanised Unit Sub‑type may join a unit that includes one or more models with the Mechanised Unit Sub-type.</description>
         </rule>
       </rules>
@@ -1725,7 +1757,7 @@ Reactions:
           <description>• All models with the Daemon Primarch Unit Type have the following special rules: Independent Character, Eternal Warrior, Fear (2), It Will Not Die (5+), Bulky (6), and Relentless. In addition, all models with the Daemon Primarch Unit Type always count as Character models.
 • Models with the Daemon Primarch Unit Type are not affected by special rules that negatively modify their Characteristics (other than Wounds) and, in addition, models with the Daemon Primarch Unit Type always resolve Snap Shots at their normal BS.
 • All models with the Daemon Primarch Unit Type are immune to the effects of the Fear (X) special rule, cannot be Pinned, and a unit that includes one or more models with the Daemon Primarch Unit Type automatically passes Pinning and Regroup tests and cannot choose to fail a Morale check due to the Our Weapons Are Useless special rule. When a unit that includes one or more models with the Daemon Primarch Unit Type fails a Morale check, the unit does not Fall Back as per the standard rules, but instead suffers D3 automatic Wounds with no Saves of any kind allowed which must be allocated to a model with the Daemon Primarch or Daemon Unit Type or the Corrupted Unit Sub-type.
-• Daemon Primarchs have the Precision Strikes (2+) and Precision Shots (2+) Special Rules, and may choose to use these rules when attacking even when ordinarily they would be prevented from doing so, including when making Snap Shots.
+• Any Hits inflicted by a Daemon Primarch, as part of either Shooting Attacks or in close combat, are allocated by the Daemon Primarch&apos;s controlling player and not the Controlling Player of the target unit. These Hits should form a separate Wound Pool. Daemon Primarchs have the Precision Strikes (2+) and Precision Shots (2+) Special Rules, and may choose to use these rules when attacking even when ordinarily they would be prevented from doing so, including when making Snap Shots.
 • If an army includes any models with the Daemon Primarch Unit Type, then one of those models must be chosen as the army’s Warlord.
 • For the purposes of any special rule that affects or has additional effects that target models with the Daemon or Primarch Unit Type, a model with the Daemon Primarch Unit Type is considered to have the Daemon and Primarch Unit Types
 • A model with this Unit Type may join units with the Infantry Unit Type as if it had the Primarch Unit Type, or units with the Daemon Unit Type as if it had the Daemon Unit Type.
@@ -4611,7 +4643,7 @@ Then choose the army you wish to have a lord of war from, then pick &quot;Lord o
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">24&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">12</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Blast (3&quot;), Sunder, Rending (6+), Brutal (3), Wrecker</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Blast (3&quot;), Sunder, Rending (5+), Brutal (3), Wrecker</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -4619,7 +4651,7 @@ Then choose the army you wish to have a lord of war from, then pick &quot;Lord o
         <infoLink id="ec6f-dac6-c85f-47bf" name="Sunder" hidden="false" targetId="20e2-75cf-bc16-cd8f" type="rule"/>
         <infoLink id="76ab-6c3d-f739-927c" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
           <modifiers>
-            <modifier type="set" field="name" value="Rending (6+)"/>
+            <modifier type="set" field="name" value="Rending (5+)"/>
           </modifiers>
         </infoLink>
         <infoLink id="a125-4942-6783-e2a3" name="Brutal (X)" hidden="false" targetId="5079-1fec-d32b-8b84" type="rule">
@@ -5206,7 +5238,7 @@ Then choose the army you wish to have a lord of war from, then pick &quot;Lord o
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">18&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">†</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1,  Large Blast (5&quot;), †Graviton Collapse, Torsion Crusher, Ignores Cover, Concussive (1)</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1,  Large Blast (5&quot;), †Graviton Collapse, Torsion Crusher, Ignores Cover, Concussive (1), Haywire</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -5220,6 +5252,7 @@ Then choose the army you wish to have a lord of war from, then pick &quot;Lord o
             <modifier type="set" field="name" value="Concussive (1)"/>
           </modifiers>
         </infoLink>
+        <infoLink id="bd53-4c1a-5d15-6f4d" name="Haywire" hidden="false" targetId="1dd4-7a75-5c59-8425" type="rule"/>
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -6015,7 +6048,7 @@ Then choose the army you wish to have a lord of war from, then pick &quot;Lord o
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">60&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 3, Pinning, Guided Fire, Auot-Servo Tracking</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 3, Pinning, Guided Fire, Auto-Servo Tracking</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -6733,14 +6766,24 @@ Then choose the army you wish to have a lord of war from, then pick &quot;Lord o
     </selectionEntry>
     <selectionEntry id="99df-2421-acf7-a5ad" name="Krak Grenades" hidden="false" collective="false" import="true" type="upgrade">
       <profiles>
-        <profile id="102e-3487-6e68-51e2" name="Krak Grenades" publicationId="a716-c1c4-7b26-8424" page="143" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+        <profile id="102e-3487-6e68-51e2" name="Krak Grenades" publicationId="a716-c1c4-7b26-8424" page="143" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
           <characteristics>
-            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">The controlling player may choose to have a model with krak grenades that is Engaged or otherwise in base contact during the Assault phase with a Building or Fortification, or a model with the Vehicle, Dreadnought or Automata Unit Type, inflict one automatic Str 6, AP 3 Hit on the target in Initiative Step 1 instead of attacking normally. Any model in a unit that is chosen to inflict Hits using krak grenades may not otherwise attack or make use of any other special rule or item of Wargear that inflicts Hits or Wounds on a model in the same Assault phase (but may participate in Sweeping Advances as normal).</characteristic>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Detonation, Unwieldy, Breaching (6+)</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink id="9943-9a11-4ba3-8c40" name="Grenades" hidden="false" targetId="6f5f-8f7c-d18b-cd42" type="rule"/>
+        <infoLink id="25cb-d484-4ff5-db09" name="Detonation" hidden="false" targetId="8a47-9fc5-16fb-b46e" type="rule"/>
+        <infoLink id="eee5-e61a-66b5-5db9" name="Unwieldy" hidden="false" targetId="1570-c21a-881f-8b8a" type="rule"/>
+        <infoLink id="16c3-858e-58c7-8a31" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -7779,16 +7822,16 @@ Additionally, a machinator array incorporates a flamer and a meltagun. A model w
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">-</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Shred, Two-handed, Rending (6+)</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Shred, Two-handed, Rupture (6+)</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <infoLinks>
         <infoLink id="5931-51a2-d990-afd6" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule"/>
         <infoLink id="c515-b7df-cd3f-c684" name="Two-handed" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
-        <infoLink name="Rending (X)" id="104e-09d4-d90a-4898" hidden="false" type="rule" targetId="0ac9-fab7-aef3-de1d">
+        <infoLink name="Rupture (X)" id="104e-09d4-d90a-4898" hidden="false" type="rule" targetId="6696-7d61-870b-c0ee">
           <modifiers>
-            <modifier type="set" value="Rending (6+)" field="name"/>
+            <modifier type="set" value="Rupture (6+)" field="name"/>
           </modifiers>
         </infoLink>
       </infoLinks>
@@ -8959,7 +9002,7 @@ A unit that makes a Shooting Attack as part of a Scornful Fire Reaction may not 
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">96&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">12</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Destroyer 2, Large Blast (5”), Twin-Linked, Ignores Cove</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Destroyer 2, Large Blast (5&quot;), Twin-Linked, Ignores Cover</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -9135,7 +9178,7 @@ that would prevent it from doing so, as long as the Controlling Player has Reac
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Breaching (5+)</characteristic>
           </characteristics>
         </profile>
@@ -9289,8 +9332,8 @@ that would prevent it from doing so, as long as the Controlling Player has Reac
         <profile id="ab97-57d4-692d-6b96" name="Baneblade Cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">72&quot;</characteristic>
-            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Massive Blast (7&quot;), Rending (6+), Pinning</characteristic>
           </characteristics>
         </profile>
@@ -9344,10 +9387,10 @@ that would prevent it from doing so, as long as the Controlling Player has Reac
       <profiles>
         <profile id="1ad7-8c18-9aa1-5b66" name="Hellhammer cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
           <characteristics>
-            <characteristic name="Range" typeId="95ba-cda7-b831-6066">24</characteristic>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">12</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5&quot;), Sunder, Rending (5+), Brutal (3), Wrecker</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5&quot;), Sunder, Rending (4+), Brutal (3), Wrecker</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -9415,7 +9458,7 @@ that would prevent it from doing so, as long as the Controlling Player has Reac
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot; - 240&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Barrage, Large Blast (5&quot;), Shred, Pinning, Breaching (6+)</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Barrage, Large Blast (5&quot;), Shred, Pinning, Breaching (5+)</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -9430,7 +9473,7 @@ that would prevent it from doing so, as long as the Controlling Player has Reac
         <infoLink id="8f76-4b67-7105-c838" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule"/>
         <infoLink name="Breaching (X)" id="e658-0960-5973-8db9" hidden="false" type="rule" targetId="a760-f736-1bf3-fa3c">
           <modifiers>
-            <modifier type="set" value="Breaching (6+)" field="name"/>
+            <modifier type="set" value="Breaching (5+)" field="name"/>
           </modifiers>
         </infoLink>
       </infoLinks>
@@ -10114,9 +10157,9 @@ that would prevent it from doing so, as long as the Controlling Player has Reac
         <infoLink id="ed07-ed20-2ceb-eb42" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule"/>
         <infoLink id="2f52-5e86-e23b-b794" name="Two-handed" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
         <infoLink id="986b-495f-439b-3769" name="Heavy Chainsword" targetId="362e-4589-11b9-6517" type="profile"/>
-        <infoLink name="Rending (X)" id="4950-b8c5-116e-1724" hidden="false" type="rule" targetId="0ac9-fab7-aef3-de1d">
+        <infoLink name="Rupture (X)" id="4950-b8c5-116e-1724" hidden="false" type="rule" targetId="6696-7d61-870b-c0ee">
           <modifiers>
-            <modifier type="set" value="Rending (6+)" field="name"/>
+            <modifier type="set" value="Rupture (6+)" field="name"/>
           </modifiers>
         </infoLink>
       </infoLinks>
@@ -10128,6 +10171,13 @@ that would prevent it from doing so, as long as the Controlling Player has Reac
       <infoLinks>
         <infoLink id="bbdc-2884-e0d2-7ba0" name="Grenades" hidden="false" targetId="6f5f-8f7c-d18b-cd42" type="rule"/>
         <infoLink id="ab24-0b04-ff25-50ad" name="Krak Grenades" targetId="102e-3487-6e68-51e2" type="profile"/>
+        <infoLink id="1b00-1e6d-c815-6753" name="Detonation" hidden="false" targetId="8a47-9fc5-16fb-b46e" type="rule"/>
+        <infoLink id="8703-13a3-a831-a62f" name="Unwieldy" hidden="false" targetId="1570-c21a-881f-8b8a" type="rule"/>
+        <infoLink id="1604-e699-5b0d-65c7" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (6+)"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -10730,7 +10780,7 @@ Hull Mounted (Rear) Mounted Twin-linked Heavy Bolter or Heavy Flamers</character
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Instant Death, Armourbane (Ranged), Gets Hot, Breaching (5+)</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Instant Death, Armourbane (Ranged), Breaching (4+), Gets Hot, Ejector Blowout</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -10744,9 +10794,10 @@ Hull Mounted (Rear) Mounted Twin-linked Heavy Bolter or Heavy Flamers</character
         <infoLink id="b1fa-07a0-2176-f6fb" name="Gets Hot" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
         <infoLink name="Breaching (X)" id="5b09-b53d-8bc5-f7d1" hidden="false" type="rule" targetId="a760-f736-1bf3-fa3c">
           <modifiers>
-            <modifier type="set" value="Breaching (5+)" field="name"/>
+            <modifier type="set" value="Breaching (4+)" field="name"/>
           </modifiers>
         </infoLink>
+        <infoLink id="420a-98e2-f291-53e6" name="Ejector Blowout" hidden="false" targetId="f563-36d2-c284-44c9" type="rule"/>
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -10759,7 +10810,7 @@ Hull Mounted (Rear) Mounted Twin-linked Heavy Bolter or Heavy Flamers</character
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">5</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Instant Death, Armourbane (Ranged), Gets Hot, Breaching (5+), Twin-linked</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Instant Death, Armourbane (Ranged), Breaching (4+), Gets Hot, Ejector Blowout, Twin-linked</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -10773,10 +10824,11 @@ Hull Mounted (Rear) Mounted Twin-linked Heavy Bolter or Heavy Flamers</character
         <infoLink id="4daa-26e1-fa26-7235" name="Instant Death" hidden="false" targetId="9e96-fff1-b916-d9a3" type="rule"/>
         <infoLink name="Breaching (X)" id="18aa-0c9d-aaed-1b13" hidden="false" type="rule" targetId="a760-f736-1bf3-fa3c">
           <modifiers>
-            <modifier type="set" value="Breaching (5+)" field="name"/>
+            <modifier type="set" value="Breaching (4+)" field="name"/>
           </modifiers>
         </infoLink>
         <infoLink name="Twin-linked" id="3b59-67b8-85e0-6813" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+        <infoLink id="3b2e-e258-e596-662e" name="Ejector Blowout" hidden="false" targetId="f563-36d2-c284-44c9" type="rule"/>
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -10794,10 +10846,11 @@ Hull Mounted (Rear) Mounted Twin-linked Heavy Bolter or Heavy Flamers</character
         <infoLink id="3c22-f365-07f7-2117" name="Instant Death" hidden="false" targetId="9e96-fff1-b916-d9a3" type="rule"/>
         <infoLink name="Breaching (X)" id="f70c-ffa0-5740-f4fd" hidden="false" type="rule" targetId="a760-f736-1bf3-fa3c">
           <modifiers>
-            <modifier type="set" value="Breaching (5+)" field="name"/>
+            <modifier type="set" value="Breaching (4+)" field="name"/>
           </modifiers>
         </infoLink>
         <infoLink name="Twin-linked" id="01d9-aa83-0ff3-7e8c" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+        <infoLink id="e5e1-7d5a-4945-6fb2" name="Ejector Blowout" hidden="false" targetId="f563-36d2-c284-44c9" type="rule"/>
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -10815,9 +10868,10 @@ Hull Mounted (Rear) Mounted Twin-linked Heavy Bolter or Heavy Flamers</character
         </infoLink>
         <infoLink name="Breaching (X)" id="cc3e-fa6e-01a9-a107" hidden="false" type="rule" targetId="a760-f736-1bf3-fa3c">
           <modifiers>
-            <modifier type="set" value="Breaching (5+)" field="name"/>
+            <modifier type="set" value="Breaching (4+)" field="name"/>
           </modifiers>
         </infoLink>
+        <infoLink id="f207-2021-a2c2-dc80" name="Ejector Blowout" hidden="false" targetId="f563-36d2-c284-44c9" type="rule"/>
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -11005,7 +11059,7 @@ Hull Mounted (Rear) Mounted Twin-linked Heavy Bolter or Heavy Flamers</character
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">24&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Rupture (6+)</characteristic>
           </characteristics>
         </profile>
         <profile id="7223-39b1-9ee8-bbc0" name="Grenade launcher - Frag" publicationId="a716-c1c4-7b26-8424" page="130" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
@@ -11020,6 +11074,11 @@ Hull Mounted (Rear) Mounted Twin-linked Heavy Bolter or Heavy Flamers</character
       <infoLinks>
         <infoLink id="eb7a-1305-afa8-6362" name="Blast" hidden="false" targetId="1d9a-73ef-5f4f-8bd8" type="rule"/>
         <infoLink id="40e8-b20c-77ad-0282" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+        <infoLink id="71a7-45c1-2eb4-5cad" name="Rupture (X)" hidden="false" targetId="6696-7d61-870b-c0ee" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Rupture (6+)"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -11031,6 +11090,11 @@ Hull Mounted (Rear) Mounted Twin-linked Heavy Bolter or Heavy Flamers</character
         <infoLink id="2013-d374-760f-d5e6" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
         <infoLink id="76f0-c871-4618-dc2a" name="Grenade launcher - Frag" hidden="false" targetId="7223-39b1-9ee8-bbc0" type="profile"/>
         <infoLink id="b1e5-639f-5e03-46d4" name="Grenade launcher - Krak" hidden="false" targetId="9edf-5b4f-f269-c98e" type="profile"/>
+        <infoLink id="63b8-0d8f-d4f4-2c45" name="Rupture (X)" hidden="false" targetId="6696-7d61-870b-c0ee" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Rupture (6+)"/>
+          </modifiers>
+        </infoLink>
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -11079,7 +11143,7 @@ Hull Mounted (Rear) Mounted Twin-linked Heavy Bolter or Heavy Flamers</character
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">72&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordinance 1, Massive Blast (7&quot;), Shred, Rending (6+)</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Massive Blast (7&quot;), Shred, Rending (6+)</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -11990,7 +12054,7 @@ Once all models in the unit have moved onto the battlefield, the Warp Rift marke
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 1, Large Blast (5&quot;), Twin-Linked, Pinning, Shell Shock (1), Breaching (6+)</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Large Blast (5&quot;), Rupture (4+), Breaching (6+), Pinning, Shell Shock (1)</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12000,7 +12064,6 @@ Once all models in the unit have moved onto the battlefield, the Warp Rift marke
             <modifier type="set" value="Large Blast (5&quot;)" field="name"/>
           </modifiers>
         </infoLink>
-        <infoLink id="39be-2e93-8bc1-68e6" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
         <infoLink id="8a6b-a6f2-9a43-b785" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
         <infoLink name="Breaching (X)" id="a887-4906-e29d-2b98" hidden="false" type="rule" targetId="a760-f736-1bf3-fa3c">
           <modifiers>
@@ -12010,6 +12073,11 @@ Once all models in the unit have moved onto the battlefield, the Warp Rift marke
         <infoLink name="Shell Shock (X)" id="4650-54d2-ce38-c500" hidden="false" type="rule" targetId="46b7-63a1-941c-96a5">
           <modifiers>
             <modifier type="set" value="Shell Shock (1)" field="name"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="f926-7316-c921-35ff" name="Rupture (X)" hidden="false" targetId="6696-7d61-870b-c0ee" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Rupture (4+)"/>
           </modifiers>
         </infoLink>
       </infoLinks>
@@ -12053,7 +12121,7 @@ Once all models in the unit have moved onto the battlefield, the Warp Rift marke
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 10, Pinning, Shell Shock (1), Reactor Overload</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 15, Pinning, Shell Shock (1), Twin-Linked</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12064,7 +12132,7 @@ Once all models in the unit have moved onto the battlefield, the Warp Rift marke
             <modifier type="set" value="Shell Shock (1)" field="name"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Reactor Overload" id="287d-f2e8-6cad-d1fe" hidden="false" type="rule" targetId="a073-b86c-7bc1-d3f9"/>
+        <infoLink id="3a55-88e2-9697-4deb" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Beholden to None" hidden="true" id="956a-36dc-217e-63b1">
@@ -12367,7 +12435,7 @@ Where the effects of a Mutable Tactics trait contradict another, Flaws take prio
       <profiles>
         <profile name="Magna-Melta Array" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" hidden="false" id="3ee9-ef0c-02c7-faa6">
           <characteristics>
-            <characteristic name="Range" typeId="95ba-cda7-b831-6066">18</characteristic>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">18&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 6, Armourbane (Melta), Twin-Linked</characteristic>
@@ -12434,7 +12502,7 @@ While making a Chain Fire attack, a model with this special rule may make up to 
       <profiles>
         <profile name="Exterminator Autocannon" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" hidden="false" id="e119-8e39-267d-c5da">
           <characteristics>
-            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48</characteristic>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 6, Rending (5+), Twin-Linked</characteristic>
@@ -12451,7 +12519,6 @@ While making a Chain Fire attack, a model with this special rule may make up to 
         </infoLink>
         <infoLink name="Sunder" id="8e15-cada-99f2-5926" hidden="false" type="rule" targetId="20e2-75cf-bc16-cd8f"/>
         <infoLink name="Blind" id="ce8b-f0d2-94fc-1667" hidden="false" type="rule" targetId="d836-747d-07d6-2b63"/>
-        <infoLink name="Wrecker" id="9631-5a0a-d011-5b2b" hidden="false" type="rule" targetId="ba77-a802-55df-da67"/>
       </infoLinks>
       <profiles>
         <profile name="Conversion Destructor - 0&quot;- 18&quot;" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" hidden="false" id="2c84-b2dd-b687-5f4b">
@@ -12459,7 +12526,7 @@ While making a Chain Fire attack, a model with this special rule may make up to 
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">0&quot;- 18&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5”), Blind</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5&quot;), Blind</characteristic>
           </characteristics>
         </profile>
         <profile name="Conversion Destructor - 18&quot;- 42&quot;" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" hidden="false" id="6003-0d81-37f9-ae07">
@@ -12467,7 +12534,7 @@ While making a Chain Fire attack, a model with this special rule may make up to 
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">18&quot;- 42&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5”), Blind, Sunder</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5&quot;), Blind, Sunder</characteristic>
           </characteristics>
         </profile>
         <profile name="Conversion Destructor - 42&quot;- 80&quot;" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" hidden="false" id="c189-8c90-5208-7f42">
@@ -12475,7 +12542,7 @@ While making a Chain Fire attack, a model with this special rule may make up to 
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">42&quot;- 80&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">12</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5”), Blind, Sunder, Wrecker</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Large Blast (5&quot;), Blind, Sunder</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12487,7 +12554,7 @@ While making a Chain Fire attack, a model with this special rule may make up to 
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot; - 240&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 2, Barrage, Large Blast (5&quot;), Shred, Pinning, Breaching (6+)</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 2, Barrage, Large Blast (5&quot;), Shred, Pinning, Breaching (5+)</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -12502,7 +12569,7 @@ While making a Chain Fire attack, a model with this special rule may make up to 
         <infoLink id="a263-c3bd-4cca-be00" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule"/>
         <infoLink name="Breaching (X)" id="d820-6a5d-3395-a57a" hidden="false" type="rule" targetId="a760-f736-1bf3-fa3c">
           <modifiers>
-            <modifier type="set" value="Breaching (6+)" field="name"/>
+            <modifier type="set" value="Breaching (5+)" field="name"/>
           </modifiers>
         </infoLink>
       </infoLinks>
@@ -13208,6 +13275,202 @@ When any enemy unit is deployed to the battlefield from Reserves, a unit that in
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="148b-00ee-cbbc-758e" name="Arcanite Shock Maul" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="4cc4-9ba4-6541-103a" name="Arcanite Shock Maul" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-Handed, Concussive (2), Haywire, Specialist Weapon</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="ac19-9b53-71e9-c76e" name="Two-handed" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
+        <infoLink id="a61e-8800-ab30-331f" name="Concussive (X)" hidden="false" targetId="7ce5-1bfb-64e6-f826" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Concussive (2)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="627f-670f-85f4-7eaa" name="Haywire" hidden="false" targetId="1dd4-7a75-5c59-8425" type="rule"/>
+        <infoLink id="0abf-9814-fb9e-9988" name="Specialist Weapon" hidden="false" targetId="1a1f-3c9b-b097-5886" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="1cab-1221-9052-7db2" name="Biocore Shatterblade" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="e56a-6412-3588-ed9f" name="Biocore Shatterblade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Brittle, Reach (1), Specialist Weapon</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="affa-780c-a744-fdbe" name="Brittle" hidden="false" targetId="afe4-0349-bf74-79ba" type="rule"/>
+        <infoLink id="fb6f-a5b5-611a-e01f" name="Reach (X)" hidden="false" targetId="19bf-62a2-5737-890b" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Reach (1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="f95d-e90c-345e-a6f1" name="Specialist Weapon" hidden="false" targetId="1a1f-3c9b-b097-5886" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="c348-e105-d93d-85a5" name="Paired Mirrorblades" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="2a91-ce4b-5f7c-3702" name="Paired Mirrorblades" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Riposte (1), Paired Weapons, Two-Handed, Breaching (5+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="7f39-16ff-e1de-e7ae" name="Riposte (X)" hidden="false" targetId="ae5e-d51c-4b35-2e6c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Riposte (1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="0ece-c497-8ebe-4f86" name="Paired Weapons" hidden="false" targetId="6e09-391c-c107-abfa" type="rule"/>
+        <infoLink id="a461-92da-5686-8da6" name="Two-handed" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
+        <infoLink id="067c-aa6b-6a10-ece3" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (5+)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4395-f3fd-ebfa-7ea0" name="Aetheric Whisper-Blade" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="f49e-1ab4-5427-9457" name="Aetheric Whisper-Blade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Dimensional Edge (5+), Specialist Weapon</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="cab6-71e2-ed30-c4dc" name="Dimensional Edge (X)" hidden="false" targetId="e3f4-fb7e-128c-b1bd" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Dimensional Edge (5+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="f692-4f02-a3ba-c1b2" name="Specialist Weapon" hidden="false" targetId="1a1f-3c9b-b097-5886" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="3378-10a4-f767-5914" name="Gyrocyclic Reaper Blade" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="2b22-df02-45d6-1cbe" name="Gyrocyclic Reaper Blade" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Reaping Blow (1), Felling Blow, Specialist Weapon</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="b8ee-edf8-c958-9854" name="Reaping Blow (X)" hidden="false" targetId="bd8c-4f52-d682-1b40" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Reaping Blow (1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="001d-885a-8408-56be" name="Felling Blow" hidden="false" targetId="d2aa-877a-4cd3-93ad" type="rule"/>
+        <infoLink id="3119-e57c-9798-eba2" name="Specialist Weapon" hidden="false" targetId="1a1f-3c9b-b097-5886" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="87e1-fc06-ccb6-a15c" name="Accelerator Hammer" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="0cc4-4569-0719-b03a" name="Accelerator Hammer" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-Handed, Reach (1), Sunder</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="3d15-85e1-7808-e905" name="Two-handed" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
+        <infoLink id="e129-c1bd-fc4b-91d6" name="Reach (X)" hidden="false" targetId="19bf-62a2-5737-890b" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Reach (1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="a11b-1194-d44d-085d" name="Sunder" hidden="false" targetId="20e2-75cf-bc16-cd8f" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="89f6-d722-ae62-c26a" name="Hydragyric Executioner" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="b32b-1706-d263-6a15" name="Hydragyric Executioner" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-Handed, Gyrocoil Charge, Brutal (2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="f34c-ee87-f4a0-05c5" name="Two-handed" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
+        <infoLink id="d277-966d-a8ce-ef2b" name="Gyrocoil Charge" hidden="false" targetId="b697-07e3-cf58-bf07" type="rule"/>
+        <infoLink id="2030-dac9-8880-db07" name="Brutal (X)" hidden="false" targetId="5079-1fec-d32b-8b84" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Brutal (2)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="2188-55c5-6fce-5586" name="Nanofractal Falchion" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="ced4-80b1-56de-8238" name="Nanofractal Falchion" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Murderous Strike (5+), Two-Handed</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="bd60-3c5e-113c-f80d" name="Murderous Strike (X)" hidden="false" targetId="93b9-1454-0e7c-42ae" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Murderous Strike (5+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="f847-3bec-25fb-93af" name="Two-handed" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
       </costs>
     </selectionEntry>
   </sharedSelectionEntries>
@@ -17075,7 +17338,9 @@ Fulgrim Transfigured must be included in a Detachment using this Corrupted Rite 
               <description>Before the start of the first turn, when placing units into Reserves, if Fulgrim Transfigured has not joined a unit and does not have a Retinue Squad, the controlling player may place Fulgrim Transfigured into Reserves and must declare to their opponent a Turn number from Turn 2 - 4, indicating on which of their own turns they will bring Fulgrim Transfigured into play from Reserves. At the start of the declared turn, the controlling player must place Fulgrim Transfigured wholly within 6&quot; of a unit with the Legiones Hereticus (Emperor’s Children) special rule, and not within 1&quot; of any enemy models. If this is not possible, Fulgrim Transfigured cannot be set up this turn, and the controlling player must attempt to deploy Fulgrim Transfigured again at the start of their following turn.
 
 
-Until Fulgrim Transfigured is placed on the battlefield in this manner, all models in a Detachment he is part of have the Stubborn special rule.</description>
+Until Fulgrim Transfigured is placed on the battlefield in this manner, all models in a Detachment he is part of have the Stubborn special rule.
+
+For the purposes of Movement, Shooting Attacks, and Charges, a model deployed via this Special Rule should be treated as though they were deployed via a Deep Strike Assault.</description>
             </rule>
           </rules>
         </selectionEntry>
@@ -17459,8 +17724,7 @@ Limitations
           </constraints>
           <rules>
             <rule id="e36c-1974-5c74-ccc6" name="Legacy of the Great Crusade" publicationId="48c2-d023-0069-001a" page="9" hidden="false">
-              <description>All Imperialis Militia Grenadier Squad, Imperialis Militia Command Cadres, and and units that contain a Discipline Masters or Mounted
-Discipline Master in a Detachment with this Provenance increase their Ballistic Skill by +1 (to a maximum of 4). A Force Commander in a Detachment with this Provenance increases its Initiative to 5.</description>
+              <description>All Imperialis Militia Grenadier Squad, Imperialis Militia Command Cadres, and units that contain a Discipline Master or Mounted Discipline Master in a Detachment with this Provenance increase their Ballistic Skill by +1 (to a maximum of 4). A Force Commander in a Detachment with this Provenance increases its Initiative to 5.</description>
             </rule>
           </rules>
           <costs>
@@ -17474,7 +17738,7 @@ Discipline Master in a Detachment with this Provenance increase their Ballistic 
           </constraints>
           <rules>
             <rule id="8d20-f35d-f6d9-1186" name="Clanfolk Levy" publicationId="48c2-d023-0069-001a" page="9" hidden="false">
-              <description>A Detachment with this Provenance may choose to fill Compulsory Troops choices only with Imperialis Militia Cavalry Squads, Units selected in this manner gain the Line Sub-type. gaining a bonus of +1 to their Leadership Characteristic. In addition, a Detachment with this Provenance may include four additional Fast Attack choices – but these additional choices may only be used to select Imperialis Militia Cavalry Squads.</description>
+              <description>A Detachment with this Provenance may choose to fill Compulsory Troops choices only with Imperialis Militia Cavalry Squads. Units selected in this manner gain the Line Sub-type. In addition, all models in Imperialis Militia Cavalry Squads gain a bonus of +1 to their Leadership Characteristic. In addition, a Detachment with this Provenance may include four additional Fast Attack choices - but these additional choices may only be used to select Imperialis Militia Cavalry Squads.</description>
             </rule>
           </rules>
           <costs>
@@ -17721,7 +17985,7 @@ Option – Chainaxes: Any model eligible to benefit from this Provenance may upg
           </constraints>
           <rules>
             <rule id="b726-7fd3-991b-4752" name="Abhuman Muster" publicationId="48c2-d023-0069-001a" page="11" hidden="false">
-              <description>All eligible units and models receive an increase of +1 to their Strength Characteristic but also lower their Ballistic Skill by -1 (to a minimum of 1) and, if they do not already possess any variant of the Bulky (X) special rule, gain the Bulky (2) special rule. All eligible models in a Detachment with this Provenance and the Character Unit Sub-type gain the Hammer of Wrath (1) special rule, or if they also have the Independent Character special rule or the Monstrous Unit Sub-type gain the Hammer of Wrath (2) special rule instead. This Provenance may not be chosen in conjunction with the Ogryn Conscripts Provenance.</description>
+              <description>All eligible units and models change their Strength and Movement Characteristic to be one higher than its starting value (a Strength characteristic of 3 being changed to 4 on their statline, for example), but also change their Ballistic Skill Characteristic to be one lower than its starting value (in the same way as above) and, if they do not already possess any variant of the Bulky (X) Special Rule, gain the Bulky (2) Special Rule. All eligible models in a Detachment with this Provenance gain the Hammer of Wrath (1) Special Rule. If a model also has the Character Unit Sub-type or the Monstrous Unit Sub-type, they gain the Hammer of Wrath (2) Special Rule instead, or +1 to an existing Hammer of Wrath (X) Special Rule if they already have the Hammer of Wrath (2) Special Rule. This Provenance may not be chosen in conjunction with the Ogryn Conscripts Provenance.</description>
             </rule>
           </rules>
           <costs>
@@ -17941,7 +18205,7 @@ A unit with this special rule that has been joined by a model after or during de
               <description>All eligible models in a Detachment with this Provenance may upgrade lasguns to lasrifles for no additional cost.
 
 
-• Option – Blessed Arms: Eligible models in Imperialis Militia Grenadier Squads and Imperialis Militia Command Cadres may upgrade lasguns to laslocks and may upgrade sniper rifles to arc rifles at a cost of +45 points per unit, regardless of the number of models or types of weapons upgraded in a given unit.
+• Option – Blessed Arms: Eligible models in Imperialis Militia Grenadier Squads and Imperialis Militia Command Cadres may upgrade Lasguns to Las-locks at no additional points cost, and may upgrade Sniper Rifles to Arc Rifles at a cost of +25 points per unit, regardless of the number of models or types of weapons upgraded in a given unit.
 
 
 • Option – Sanctified Weapons: A Force Commander in a Detachment with this Provenance may exchange a close combat weapon for a corposant stave for +5 points and/or a laspistol for a radium pistol for +5 points. A Force Commander may take a servo-arm for +10 points.
@@ -20306,6 +20570,22 @@ Vehicle Unit Type must begin the game in Reserve.</description>
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup id="7f35-d1a9-f688-8fc3" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b018-937e-2f8d-00e8" type="max"/>
+        <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="c7b2-2e5a-734f-8d41" type="max"/>
+      </constraints>
+      <entryLinks>
+        <entryLink id="87be-46dd-10c2-c06f" name="Arcanite Shock Maul" hidden="false" collective="false" import="true" targetId="148b-00ee-cbbc-758e" type="selectionEntry"/>
+        <entryLink id="9294-b788-2abf-d737" name="Biocore Shatterblade" hidden="false" collective="false" import="true" targetId="1cab-1221-9052-7db2" type="selectionEntry"/>
+        <entryLink id="fa0e-a4f2-3b0a-f76b" name="Paired Mirrorblades" hidden="false" collective="false" import="true" targetId="c348-e105-d93d-85a5" type="selectionEntry"/>
+        <entryLink id="bac2-dd5c-7c45-447a" name="Aetheric Whisper-Blade" hidden="false" collective="false" import="true" targetId="4395-f3fd-ebfa-7ea0" type="selectionEntry"/>
+        <entryLink id="5d77-a975-4fbf-1c6f" name="Gyrocyclic Reaper Blade" hidden="false" collective="false" import="true" targetId="3378-10a4-f767-5914" type="selectionEntry"/>
+        <entryLink id="640c-f984-874a-a512" name="Accelerator Hammer" hidden="false" collective="false" import="true" targetId="87e1-fc06-ccb6-a15c" type="selectionEntry"/>
+        <entryLink id="0399-82aa-8412-7496" name="Hydragyric Executioner" hidden="false" collective="false" import="true" targetId="89f6-d722-ae62-c26a" type="selectionEntry"/>
+        <entryLink id="0ec9-cc35-6525-6a55" name="Nanofractal Falchion" hidden="false" collective="false" import="true" targetId="2188-55c5-6fce-5586" type="selectionEntry"/>
+      </entryLinks>
+    </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedRules>
     <rule id="0ac9-fab7-aef3-de1d" name="Rending (X)" publicationId="e77a-823a-da94-16b9" page="246" hidden="false">
@@ -20878,7 +21158,11 @@ In addition, when moving in Hover mode, the controlling player may choose to inf
 Once assigned to a unit, the Legion Techmarine is considered part of that unit and may not leave it under any circumstances – if that unit is removed as a casualty then the Legion Techmarine is removed as well. In battles using Victory points, no Victory points are ever scored for removing a Legion Techmarine as a casualty. When assigned to a unit, a Legion Techmarine gains all of the special rules (with the exception of those that specifically forbid it, such as the Bitter Duty special rule) and Unit Sub-types listed for the unit to which it is attached, but does not gain access to any additional Wargear options available to the unit to which it is assigned.</description>
     </rule>
     <rule id="c503-f5b8-3da0-16e6" name="Void Shields" publicationId="a716-c1c4-7b26-8424" page="127" hidden="false">
-      <description>A model with this special rule has a number of void shields, as listed on its profile. Shooting Attacks which Hit a model with this special rule instead target this model’s void shields while at least one remains active. Void shields have an Armour Value of 12. A successful Glancing Hit, Penetrating Hit or any successful Hit from a Destroyer weapon which targets a void shield causes it to collapse, reducing the number ‘X’ by -1. When the number of void shields is reduced to 0, this special rule has no further effect and subsequent Shooting Attacks target the model instead. Void shields have no effect on close combat attacks, and may not be affected by close combat attacks.</description>
+      <description>A model with this special rule has a number of void shields, as listed on its profile. Shooting Attacks which Hit a model with this special rule instead target this model’s void shields while at least one remains active. Void shields have an Armour Value of 12. A successful Glancing Hit, Penetrating Hit or any successful Hit from a Destroyer weapon which targets a void shield causes it to collapse, reducing the number ‘X’ by -1. When the number of void shields is reduced to 0, this special rule has no further effect and subsequent Shooting Attacks target the model instead. Void shields have no effect on close combat attacks, and may not be affected by close combat attacks.
+
+When resolving a Shooting Attack against a target with any Void Shields active, all shots fired as part of that Shooting Attack are deemed to strike the Void Shields, and not the target unit itself. For example, if the first two shots of a five-shot Shooting Attack successfully remove the target's Void Shields, the remaining three shots do not strike the original target, but are instead discarded.
+
+It should be noted that, as the Void Shields provided by this Special Rule are a separate target, they may not claim the benefits of the Flare Shield wargear item, nor take Saves or Damage Mitigation Rolls of any kind provided by the unit with the Void Shields (X) Special Rule.</description>
     </rule>
     <rule id="0662-8b8d-38e8-60f8" name="Transport Bay" publicationId="a716-c1c4-7b26-8424" page="126" hidden="false">
       <description>A model with this special rule may carry models of the Dreadnought and Automata Unit Types, as well as models with the Cavalry Unit Type but not the Antigrav Sub-type. Each Dreadnought model uses 10 points of Transport Capacity, while each Automata and Cavalry model uses up a number of Transport Capacity points equal to twice its starting Wounds Characteristic.</description>
@@ -21061,18 +21345,11 @@ Maxima :When destroyed, a model with this special rule resolves Hits caused by C
       <description>Penetrating Hits caused by attacks made with weapons or models with this special rule add +1 to the result of any rolls on the Vehicle or Building Damage tables.</description>
     </rule>
     <rule id="97aa-da60-3ccc-7152" name="Sentry Protocols" publicationId="d0df-7166-5cd3-89fd" page="16" hidden="false">
-      <description>Model with this Special Rule must target the closest enemy model as
-per the following limitations and restrictions:
-- Any model armed with a weapon of Strength 7 or more must target
-the nearest enemy model with the Vehicle, Automata, or Dreadnought
-Sub-types.
-- Any model armed with a weapon of Strength 6 or below must target
-the nearest enemy model without the Vehicle, Automata, or
-Dreadnought Sub-types.
-- Any model armed with a weapon with the Skyfire Special Rule must
-target the nearest enemy model with the Flyer Sub-type.
-If no such target is in range, then the Controlling Player may select a
-target as normal.”</description>
+      <description>A model with this Special Rule must target the closest enemy model as per the following limitations and restrictions:
+- Any model armed with a weapon of Strength 7 or more must target the nearest enemy model with the Vehicle, Automata, or Dreadnought Sub-types.
+- Any model armed with a weapon of Strength 6 or below must target the nearest enemy model without the Vehicle, Automata, or Dreadnought Sub-types.
+- Any model armed with a weapon with the Skyfire Special Rule must target the nearest enemy model with the Flyer Sub-type.
+If no such target is in range, then the Controlling Player may select a target as normal.</description>
     </rule>
     <rule id="c036-66e2-4e07-c2b8" name="Automated Artillery Sub-type" publicationId="e77a-823a-da94-16b9" page="16" hidden="false">
       <description>The following rules apply to all models with the Automated Artillery Sub-type
@@ -21088,8 +21365,7 @@ target as normal.”</description>
       <description>A unit that includes at least one model with the Psyker Unit Sub-type or Daemon Unit Type, and which suffers one of more unsaved Wound from a weapon with this special rule also suffers Perils of the Warp (see page 201 of the Horus Heresy: Age of Darkness rulebook). Any given unit may only suffer Perils of the Warp once per Phase due to the effects of this special rule, regardless of how many enemy units attack that unit or how many weapons with this special rule are present in the attacking units.</description>
     </rule>
     <rule id="64ca-719e-b563-e3df" name="Independent Fire Control" publicationId="15a4-fc68-502d-48a9" hidden="false">
-      <description>After a model with this Special Rule (or a unit composed entirely of models with this Special Rule) has resolved a Shooting Attack targeting an enemy unit, any weapons that were not used to attack (either due to being out of line of sight or range of the enemy unit, or because the Controlling Player voluntarily opted not to attack with them) may make a number of Secondary Shooting Attacks using those weapons that did not fire as part of its initial Shooting Attack. Each weapon not fired as part of the initial Shooting Attack may be fired once, either all of them in a single Secondary Shooting Attack, each in a separate Secondary Shooting Attack targeting a different enemy unit or any combination – however, each weapon may only be used to attack once and in no more than one Secondary Shooting Attack. All Secondary Shooting Attacks obey all the normal rules for range and line of sight and are with a modifier of -1 on all To Hit rolls.
-Instead of the above, in a turn in which a model with this Special Rule either remained Stationary or moved at Combat Speed during the Controlling Player’s Movement Phase, then for the duration of the Controlling Player’s following Shooting Phase, it may make Shooting Attacks as if it had the Super Heavy Sub-Type.</description>
+      <description>A model with this Special Rule may remain stationary, move at Combat Speed, or Cruising Speed, and still fire all of its weapons as though it had the Super-Heavy Sub-type. Note that this does not grant any of the other benefits of the Super-Heavy Sub-type.</description>
     </rule>
     <rule id="71fa-da0d-0056-9072" name="Kharash" hidden="false">
       <modifiers>
@@ -21111,7 +21387,7 @@ Scatter dice.
 The penalty to Leadership is ignored by any unit with the Fearless or Stubborn special rules. A Primarch unit, or any unit with the Night Vision special rule ignores both the penalties to Leadership and Ballistic Skill and the restrictions on drawing line of sight to other units.</description>
     </rule>
     <rule id="1cb6-d7f2-0c79-d208" name="Ungainly" publicationId="48c2-d023-0069-001a" page="41" hidden="false">
-      <description>A model may only attack with this weapon on a turn in which it makes a Charge (even if that Charge is Disordered), but does not gain a bonus attack for Charging or from any special rules that would normally grant additional Attacks.</description>
+      <description>A model may only attack with this weapon on a turn in which it makes a successful Charge (even if that Charge is Disordered), but does not gain a bonus attack for Charging or from any Special Rules that would normally grant additional Attacks.</description>
     </rule>
     <rule name="Impale" hidden="false" id="2dfc-b3cc-7ede-2827" publicationId="4934-46f7-208b-b4af" page="132">
       <description>A unit may re-roll Charge Rolls when attempting to Charge an enemy unit that has suffered one or more Hits from a weapon with the Impale special rule caused by one or more models in the unit for which the Charge was declared in the same player turn. This takes effect even if no Wounds are caused by the Hits.
@@ -21285,7 +21561,10 @@ Attacks with this special rule have no effect on models with the Vehicle or Prim
     <rule name="Ejector Blowout" id="f563-36d2-c284-44c9" hidden="false">
       <description>A weapon with this Special Rule counts all Gets Hot results as AP2.</description>
     </rule>
-    <rule name="Rupture (X)" id="6696-7d61-870b-c0ee" hidden="false"/>
+    <rule name="Rupture (X)" id="6696-7d61-870b-c0ee" hidden="false">
+      <description>When rolling To Wound for a model that has the Rupture (X) Special Rule, or is attacking with a weapon that has the Rupture (X) Special Rule, for each To Wound roll equal to or higher than the value listed in brackets, the Controlling Player must resolve these wounds at AP 3 instead of the weapon’s normal AP value.
+For example, a model with the Rupture (5+) Special Rule that rolls To Wound and rolls a result of ‘5’ or higher, the Wound inflicted gains an AP of ‘3’ regardless of the AP value listed on the weapon’s profile. Note that a weapon that has both the Rupture (X) and the Gets Hot Special Rules always uses the base AP of the weapon when rolls of ‘1’ To Hit inflict Wounds on the attacking model.</description>
+    </rule>
     <rule name="Auto-Servo Tracking" id="4c7f-74ed-7427-4841" hidden="false">
       <description>A weapon with this Special Rule can fire at a different target to the other weapons the model is armed with.</description>
     </rule>
@@ -21386,6 +21665,31 @@ In addition, for the purposes of line of sight, a weapon with this Special Rule 
       <description>If a model with this Special Rule has moved at Cruising speed or has otherwise made a Zoom move, passengers may still disembark in spite of the normal restrictions, via the following procedure.
 Nominate any point over which this model moved this turn, and place a single model from the disembarking unit onto that point, then scatter that model. If the unit scatters, every model in the disembarking unit must immediately take a Dangerous Terrain test. In the case of a unit split across multiple transports (such as via the Unified Assault Special Rule) only a single Scatter roll should be made for the entire unit, with the same result applied to the models as a unit.
 Once the final position of the placed model is determined, deploy the rest of the unit in coherency with it. Any models that cannot be placed into coherency and at least 1” away from enemy models are destroyed.</description>
+    </rule>
+    <rule id="afe4-0349-bf74-79ba" name="Brittle" hidden="false">
+      <description>If a model armed with a weapon with this Special Rule hits with all attacks made with this weapon in a single phase, the blade's edge is blunted – at the end of the phase, the weapon's AP value drops to AP 4 and it loses any variant of the Rending (X) Special Rule it possesses for the rest of the battle.</description>
+    </rule>
+    <rule id="ae5e-d51c-4b35-2e6c" name="Riposte (X)" hidden="false">
+      <description>Models making an attack against a model wielding a weapon with this Special Rule must subtract X from their Weapon Skill.</description>
+    </rule>
+    <rule id="e3f4-fb7e-128c-b1bd" name="Dimensional Edge (X)" hidden="false">
+      <description>Weapons with this Special Rule can only ever cause a Wound on the number indicated in brackets. No Saves or Damage Mitigation rolls of any kind may be taken against Wounds caused by this weapon.</description>
+    </rule>
+    <rule id="d2aa-877a-4cd3-93ad" name="Felling Blow" hidden="false">
+      <description>When a model equipped with a weapon with this Special Rule makes a Melee attack, it may choose to halve the number of attacks it makes. If it does so, those attacks gain the Murderous Strike (5+) Special Rule.</description>
+    </rule>
+    <rule id="b697-07e3-cf58-bf07" name="Gyrocoil Charge" hidden="false">
+      <description>Attacks made with a weapon with this Special Rule incur a -2 Initiative Penalty.</description>
+    </rule>
+    <rule id="5954-61f8-4a80-2d2b" name="Countermeasures" hidden="false">
+      <description>A model with this Special Rule has a 5+ Invulnerable Save against any Shooting Attacks which have the Skyfire Special Rule made against it. A model with this Special Rule which does not make a Zoom move in the Controlling Player’s Movement Phase cannot claim the benefit of this Special Rule during the rest of the Controlling Player’s turn, as well as the Opposing Player’s turn.</description>
+    </rule>
+    <rule id="08a6-60e8-b180-dc0f" name="Shattered Legionary" hidden="false">
+      <description>You can include this model in a Shattered Legion Detachment that includes models representing the same Legion as this model's corresponding variant of Legiones Astartes (X). When you do so, replace this model's Legiones Astartes (X) Special Rule with the Legiones Astartes (Shattered Legions) Special Rule. This is an exception to the normal rules for Legiones Astartes (Shattered Legions). When included in a Shattered Legions Detachment, this model must represent the same Legion as the variant of Legiones Astartes (X) that is being replaced.</description>
+    </rule>
+    <rule id="6e09-391c-c107-abfa" name="Paired Weapons" hidden="false">
+      <description>Some weapons require they are used together to achieve full effectiveness.
+A model armed with a weapon with this Special Rule gains an extra Attack.</description>
     </rule>
   </sharedRules>
   <sharedProfiles>

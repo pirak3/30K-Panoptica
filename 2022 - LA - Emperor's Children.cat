@@ -8015,7 +8015,9 @@ At the start of the controlling player’s Movement phase a model with Resplende
 A model with Resplendent Wings may still Run if it would normally be able to Run (this does not allow units that include any models with the Heavy Unit Sub-type to Run). When making a Run move for a model with activated Resplendent Wings, add the Initiative Characteristic of the model to 14 to determine how far it may move – the model ignores terrain and models from other units while making a Run move with Resplendent Wings as previously noted, but may not make Shooting Attacks or declare a Charge in the same turn in which it has Run as per the normal rules for Running.
 
 
-During a Reaction made in any Phase, a player may not choose to activate a model’s Resplendent Wings to gain any bonus to its Movement Characteristic.</description>
+During a Reaction made in any Phase, a player may not choose to activate a model’s Resplendent Wings to gain any bonus to its Movement Characteristic.
+
+Fulgrim Transfigured is counted as having a Legion Warhawk Jump Pack for rules and interactions that affect or require that wargear.</description>
             </rule>
           </rules>
           <infoLinks>

@@ -6454,7 +6454,7 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="45"/>
               </costs>
               <infoLinks>
                 <infoLink name="Dominator" hidden="false" type="profile" id="b214-28df-db9d-a78c" targetId="7afc-5b54-81b0-d809"/>
@@ -6529,17 +6529,12 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="3d65-ee7f-74e6-e11b" name="Dreadclaw Drop Pod" hidden="true" collective="false" import="true" targetId="bbe8-818d-3068-d79c" type="selectionEntry">
+            <entryLink id="3d65-ee7f-74e6-e11b" name="Dreadclaw Drop Pod" hidden="false" collective="false" import="true" targetId="bbe8-818d-3068-d79c" type="selectionEntry">
               <modifiers>
-                <modifier type="set" field="hidden" value="false">
-                  <conditionGroups>
-                    <conditionGroup type="and">
-                      <conditions>
-                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1977-49f2-7910-f177" type="equalTo"/>
-                        <condition field="selections" scope="1bfa-2413-beb9-5f32" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="atMost"/>
-                      </conditions>
-                    </conditionGroup>
-                  </conditionGroups>
+                <modifier type="set" field="hidden" value="true">
+                  <conditions>
+                    <condition field="selections" scope="1bfa-2413-beb9-5f32" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="greaterThan"/>
+                  </conditions>
                 </modifier>
                 <modifier type="set" value="true" field="hidden">
                   <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>

@@ -441,7 +441,7 @@
       </modifiers>
       <categoryLinks>
         <categoryLink id="11f9-5738-0e51-2256" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
-        <categoryLink id="3159-eaff-3539-97e4" name="Lords of War:" hidden="false" targetId="c658-dc6b-727b-c488" primary="true"/>
+        <categoryLink id="3159-eaff-3539-97e4" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="b543-b159-6b24-a64b" name="Stormhammer" hidden="false" collective="false" import="false" targetId="19c9-f8e8-edff-fa8e" type="selectionEntry">
@@ -888,7 +888,7 @@
       </modifiers>
       <categoryLinks>
         <categoryLink id="bebe-feb0-e8f8-09df" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
-        <categoryLink id="0aa1-a534-4cf1-f711" name="Lords of War:" hidden="false" targetId="c658-dc6b-727b-c488" primary="true"/>
+        <categoryLink id="0aa1-a534-4cf1-f711" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="b4a3-983c-1a89-e10f" name="Cults Abominatio" hidden="false" collective="false" import="false" targetId="4a00-03d4-a850-884b" type="selectionEntry">
@@ -1560,6 +1560,66 @@
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
+                <entryLink id="2d17-be1e-7c4b-c009" name="Thunder Hammer" hidden="false" collective="false" import="true" targetId="838c-4002-713d-d7c6" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-Crafted Thunder Hammer">
+                      <conditions>
+                        <condition field="selections" scope="3e04-d00a-bb4a-5f72" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7835-34c0-8253-3fc5" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="a4fa-b86b-916b-fe80" name="Power Fist" hidden="false" collective="false" import="true" targetId="768d-b89b-7328-d749" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-Crafted Power Fist">
+                      <conditions>
+                        <condition field="selections" scope="3e04-d00a-bb4a-5f72" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7835-34c0-8253-3fc5" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="f693-c967-e61e-6d03" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-Crafted Paragon Blade">
+                      <conditions>
+                        <condition field="selections" scope="3e04-d00a-bb4a-5f72" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7835-34c0-8253-3fc5" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="007d-ff5d-083a-f546" name="Charnabal Weapon" hidden="false" collective="false" import="true" targetId="e749-ba9b-bb76-a7d9" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-Crafted Charnabal Weapon">
+                      <conditions>
+                        <condition field="selections" scope="3e04-d00a-bb4a-5f72" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7835-34c0-8253-3fc5" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="3cdf-d933-7165-40cb" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-Crafted Power Weapon">
+                      <conditions>
+                        <condition field="selections" scope="3e04-d00a-bb4a-5f72" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7835-34c0-8253-3fc5" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="060d-d998-a340-70ee" name="May exchange a Close Combat Weapon for one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="506a-61e7-02e4-b9d2">
@@ -1635,6 +1695,83 @@
                   </modifiers>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="9ade-f2fd-309f-a2f0" name="Needle Pistol" hidden="false" collective="false" import="true" targetId="fdd4-06c7-4608-b07f" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-Crafted Needle Pistol">
+                      <conditions>
+                        <condition field="selections" scope="3e04-d00a-bb4a-5f72" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8a84-4890-8103-289c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="c248-be14-9351-3a35" name="Hand Flamer" hidden="false" collective="false" import="true" targetId="e337-adf4-a11f-0280" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-Crafted Hand Flamer">
+                      <conditions>
+                        <condition field="selections" scope="3e04-d00a-bb4a-5f72" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8a84-4890-8103-289c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="69cd-b852-e29f-1c0f" name="Volkite Serpenta" hidden="false" collective="false" import="true" targetId="d535-1da8-290d-69a6" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-Crafted Volkite Serpenta">
+                      <conditions>
+                        <condition field="selections" scope="3e04-d00a-bb4a-5f72" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8a84-4890-8103-289c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="7424-6504-13b7-df84" name="Plasma Pistol" hidden="false" collective="false" import="true" targetId="717f-cf0a-1593-4bd8" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-Crafted Plasma Pistol">
+                      <conditions>
+                        <condition field="selections" scope="3e04-d00a-bb4a-5f72" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8a84-4890-8103-289c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="5165-377c-8c74-41ba" name="Archaeotech Pistol" hidden="false" collective="false" import="true" targetId="c22a-ed4d-af68-bf00" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="a8ac-81ce-4c4a-d951" name="Blast Pistol" hidden="false" collective="false" import="true" targetId="2460-375d-31f4-4bdf" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-Crafted Blast Pistol">
+                      <conditions>
+                        <condition field="selections" scope="3e04-d00a-bb4a-5f72" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8a84-4890-8103-289c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="7363-d66f-cdb5-927c" name="Inferno Pistol" hidden="false" collective="false" import="true" targetId="3f00-1930-8fcb-41c5" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-Crafted Inferno Pistol">
+                      <conditions>
+                        <condition field="selections" scope="3e04-d00a-bb4a-5f72" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8a84-4890-8103-289c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -3354,6 +3491,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                 </modifier>
               </modifiers>
             </infoLink>
+            <infoLink name="Chosen Warriors" id="5ba0-6a03-3820-c20e" hidden="false" type="rule" targetId="13d1-9270-6539-08ed"/>
           </infoLinks>
           <selectionEntries>
             <selectionEntry id="dfa9-eca3-1edb-7732" name="Auxilia Companion" hidden="false" collective="false" import="true" type="model">
@@ -3658,7 +3796,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                     <entryLink id="3772-71f9-6c12-ca51" name="Bolter" hidden="false" collective="false" import="true" targetId="1ade-0c02-5612-252b" type="selectionEntry"/>
                     <entryLink id="0bc6-c9c5-729d-139d" name="Magna Combi-weapon" hidden="false" collective="false" import="true" targetId="4d02-259d-fa50-ef3a" type="selectionEntry">
                       <costs>
-                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                       </costs>
                     </entryLink>
                     <entryLink id="bca6-8ff1-3a59-ab03" name="Minor Combi-weapon" hidden="false" collective="false" import="true" targetId="53c0-b5d7-f001-b816" type="selectionEntry">
@@ -3934,6 +4072,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
               </constraints>
             </entryLink>
             <entryLink id="d74a-b2fd-b61a-00e0" name="Fear (Feral Cohort)" hidden="false" collective="false" import="true" targetId="aefe-eff6-2961-a445" type="selectionEntry"/>
+            <entryLink import="true" name="Close Combat Weapon" hidden="false" id="7619-a15e-bcf2-b256" type="selectionEntry" targetId="3d50-2f85-06ff-6aee"/>
           </entryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -4442,7 +4581,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
               <selectionEntries>
                 <selectionEntry id="0e92-6f2e-8f92-40bf" name="Veletarii w/ Power Sword" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1011-7d26-c096-6d0c" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1011-7d26-c096-6d0c" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="d55c-a815-fca3-ee7a" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4471,7 +4610,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                 </selectionEntry>
                 <selectionEntry id="6e26-de36-1442-bf11" name="Veletarii w/ Power Lance" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ff05-f5f1-0f4d-d019" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ff05-f5f1-0f4d-d019" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="c3fa-1bf1-90fe-5ff3" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4500,7 +4639,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                 </selectionEntry>
                 <selectionEntry id="2ccc-2dc8-9580-f134" name="Veletarii w/ Power Maul" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1af2-bcc2-ec38-96e0" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1af2-bcc2-ec38-96e0" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="e672-dd79-0784-b7ec" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4529,7 +4668,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                 </selectionEntry>
                 <selectionEntry id="c39a-711f-3566-712d" name="Veletarii w/ Volkite Charger" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="60ff-babf-7da4-a70a" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="60ff-babf-7da4-a70a" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="b46b-492a-7e17-61de" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4558,7 +4697,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                 </selectionEntry>
                 <selectionEntry id="0797-e0e8-65b9-9a4a" name="Veletarii w/ Power Axe" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="acd6-dd94-5d41-dfcf" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="acd6-dd94-5d41-dfcf" type="max"/>
                   </constraints>
                   <profiles>
                     <profile id="f81e-a329-ec72-2a89" name="Veletarii" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
@@ -4625,7 +4764,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                     </modifier>
                   </modifiers>
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a240-87f4-1ad8-9ce2" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a240-87f4-1ad8-9ce2" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="d542-cb70-04d1-4169" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4661,7 +4800,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                     </modifier>
                   </modifiers>
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="280a-f343-5c76-96be" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="280a-f343-5c76-96be" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="bea6-1566-1daa-d125" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4697,7 +4836,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                     </modifier>
                   </modifiers>
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="33c4-2ecd-2399-57b3" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="33c4-2ecd-2399-57b3" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="6ff5-6ca2-b290-6622" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4733,7 +4872,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                     </modifier>
                   </modifiers>
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6ad4-ac3d-65f6-873f" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6ad4-ac3d-65f6-873f" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="5dcb-b922-a27e-c565" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4769,7 +4908,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                     </modifier>
                   </modifiers>
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9153-294f-4c90-b9c8" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9153-294f-4c90-b9c8" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="dbae-36d4-0282-452f" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4798,7 +4937,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                 </selectionEntry>
                 <selectionEntry id="24fc-0ad3-767e-b315" name="Veletarii w/ Hot-Shot Lasgun" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e864-e435-62b4-11b5" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e864-e435-62b4-11b5" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="635c-a485-e5c7-6040" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4827,7 +4966,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                 </selectionEntry>
                 <selectionEntry id="9403-81a4-6df0-d102" name="Veletarii w/ Power Weapon and Blast Pistol" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="48d9-5483-a05c-99af" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="48d9-5483-a05c-99af" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="acd1-7acd-d49b-b601" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4857,7 +4996,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                 </selectionEntry>
                 <selectionEntry id="5793-e432-b681-677c" name="Veletarii w/ Power Weapon and Hot-Shot Laspistol" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="924d-2cca-63c0-07a6" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="924d-2cca-63c0-07a6" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="8b9e-15ff-8f35-e415" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -4887,7 +5026,7 @@ A Detachment which uses a Centurion Cohort Doctrine must select a Solar Auxilia 
                 </selectionEntry>
                 <selectionEntry id="20f8-508e-2cfd-41bf" name="Veletarii w/ Storm Axe" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1469-d3b7-bcfb-1128" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1469-d3b7-bcfb-1128" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="9735-4aa8-336c-edcf" name="Veletarii" hidden="false" targetId="f81e-a329-ec72-2a89" type="profile"/>
@@ -7059,7 +7198,7 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                     <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
                     <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+3</characteristic>
                     <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
-                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-handed, Rending (6+), Murderous Strike (6+)</characteristic>
+                    <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-handed, Rending (5+), Murderous Strike (6+)</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -7381,6 +7520,10 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
           <modifiers>
             <modifier type="set" value="Hull (Front) Mounted Heavy Stubber" field="name"/>
           </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6463-884c-958f-b54b" type="max"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="026c-9234-b707-462a" type="min"/>
+          </constraints>
         </entryLink>
       </entryLinks>
       <costs>
@@ -7855,7 +7998,7 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
               <selectionEntries>
                 <selectionEntry id="38fa-8a5c-8183-737e" name="Auxilia Veteran w/ Lasrifle" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c9a5-bdd1-9156-35d0" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c9a5-bdd1-9156-35d0" type="max"/>
                   </constraints>
                   <profiles>
                     <profile id="1588-db82-569c-00c0" name="Auxilia Veteran" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
@@ -7906,7 +8049,7 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                 </selectionEntry>
                 <selectionEntry id="88a5-af55-4a9b-63bf" name="Auxilia Veteran w/ Lasrifle and Bayonet" hidden="false" collective="false" import="true" type="model">
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c02b-237d-2b57-034f" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c02b-237d-2b57-034f" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="3afc-f5af-1577-970a" name="Auxilia Veteran" hidden="false" targetId="1588-db82-569c-00c0" type="profile"/>
@@ -7944,7 +8087,7 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                     </modifier>
                   </modifiers>
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0ed1-5136-f4bf-a5af" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0ed1-5136-f4bf-a5af" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="4f7d-da15-e34f-7825" name="Auxilia Veteran" hidden="false" targetId="1588-db82-569c-00c0" type="profile"/>
@@ -7975,7 +8118,7 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                     </modifier>
                   </modifiers>
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d127-1aa4-adfe-35d8" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d127-1aa4-adfe-35d8" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="c792-4200-5e45-8947" name="Auxilia Veteran" hidden="false" targetId="1588-db82-569c-00c0" type="profile"/>
@@ -8006,7 +8149,7 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                     </modifier>
                   </modifiers>
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c5e1-ac80-a81a-8e6c" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c5e1-ac80-a81a-8e6c" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="5f1e-dade-67d6-13c8" name="Auxilia Veteran" hidden="false" targetId="1588-db82-569c-00c0" type="profile"/>
@@ -8037,7 +8180,7 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                     </modifier>
                   </modifiers>
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8688-4f80-c216-97d9" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8688-4f80-c216-97d9" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="f119-5753-9ded-4a5c" name="Auxilia Veteran" hidden="false" targetId="1588-db82-569c-00c0" type="profile"/>
@@ -8068,7 +8211,7 @@ Once assigned to a unit, the Auxilia Medicae is considered part of that unit and
                     </modifier>
                   </modifiers>
                   <constraints>
-                    <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b5cb-f801-c441-0f24" type="max"/>
+                    <constraint field="selections" scope="parent" value="19" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b5cb-f801-c441-0f24" type="max"/>
                   </constraints>
                   <infoLinks>
                     <infoLink id="a5d1-730e-57e4-45e0" name="Auxilia Veteran" hidden="false" targetId="1588-db82-569c-00c0" type="profile"/>
@@ -9568,7 +9711,7 @@ While at least one model with a Command Vox is present on the battlefield and n
                         </entryLink>
                       </entryLinks>
                       <costs>
-                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="185"/>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="145"/>
                       </costs>
                       <categoryLinks>
                         <categoryLink targetId="e2b6-b770-784c-9e95" id="5c0b-faa9-4959-ae28" name="Vehicle:" primary="false"/>
@@ -9687,9 +9830,9 @@ While at least one model with a Command Vox is present on the battlefield and n
                         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
                       </costs>
                     </selectionEntry>
-                    <selectionEntry id="4472-8cb0-1c2b-90a6" name="Turret Mounted Gravis Lascannons" hidden="false" collective="false" import="true" type="upgrade">
+                    <selectionEntry id="4472-8cb0-1c2b-90a6" name="Turret Mounted Gravis Heavy Lascannon" hidden="false" collective="false" import="true" type="upgrade">
                       <entryLinks>
-                        <entryLink id="85bf-2522-ddd1-409b" name="Gravis Heavy Lascannon" hidden="false" collective="false" import="true" targetId="1fe0-7c96-5200-0e39" type="selectionEntry">
+                        <entryLink id="85bf-2522-ddd1-409b" name="Gravis Heavy Lascannon" hidden="false" collective="false" import="true" targetId="f7d7-1b6a-8c59-b901" type="selectionEntry">
                           <constraints>
                             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="122a-7c8e-e02b-6e6f" type="min"/>
                             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dc68-3087-d760-bef8" type="max"/>
@@ -10764,7 +10907,7 @@ While at least one model with a Command Vox is present on the battlefield and n
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
-                <selectionEntryGroup id="02fc-9b37-07c8-b162" name="2) Every Rapier Carrier in the unit may exchange its Gravis multi-laser battery for one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="7107-f8f9-dc24-4fa0">
+                <selectionEntryGroup id="02fc-9b37-07c8-b162" name="2) Every Rapier Carrier in the unit may exchange its Gravis Multi-Laser for one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="7107-f8f9-dc24-4fa0">
                   <constraints>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="219e-1a07-8045-deb6" type="min"/>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e959-8cd2-b97d-197a" type="max"/>
@@ -11884,7 +12027,6 @@ While at least one model with a Command Vox is present on the battlefield and n
         <categoryLink id="2be0-c1f0-c1aa-8dee" name="Vehicle:" hidden="false" targetId="e2b6-b770-784c-9e95" primary="false"/>
         <categoryLink id="e099-bd75-a34a-7a25" name="Reinforced Sub-type" hidden="false" targetId="9b0d-738c-10e4-4ec1" primary="false"/>
         <categoryLink name="SA or IM Unit" hidden="false" id="3071-4407-8b63-f5bb" targetId="4aca-2849-7f41-0200" primary="false"/>
-        <categoryLink targetId="7031-469a-1aeb-eab0" id="c568-509a-d35b-6d5c" primary="false" name="Heavy Support:"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="12ee-19a7-66a2-2901" name="Malcador Infernus" hidden="false" collective="false" import="true" type="model">
@@ -12405,7 +12547,7 @@ While at least one model with a Command Vox is present on the battlefield and n
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry id="a959-83a9-88ed-8deb" name="Turret Mounted Twin-linked Autocannon" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="a959-83a9-88ed-8deb" name="Turret Mounted Gravis Autocannon" hidden="false" collective="false" import="true" type="upgrade">
               <modifiers>
                 <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
                   <repeats>
@@ -12420,7 +12562,7 @@ While at least one model with a Command Vox is present on the battlefield and n
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="9ae2-70af-2cc6-eef1" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                   </constraints>
                   <modifiers>
-                    <modifier type="set" value="Turret Mounted Twin-linked Gravis Autocannon" field="name"/>
+                    <modifier type="set" value="Turret Mounted Gravis Autocannon" field="name"/>
                   </modifiers>
                 </entryLink>
               </entryLinks>
@@ -12428,7 +12570,7 @@ While at least one model with a Command Vox is present on the battlefield and n
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry id="9f5d-2c09-e44f-6627" name="Turret Mounted Twin-linked Lascannon" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="9f5d-2c09-e44f-6627" name="Turret Mounted Gravis Lascannon" hidden="false" collective="false" import="true" type="upgrade">
               <modifiers>
                 <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="20">
                   <repeats>
@@ -12437,9 +12579,9 @@ While at least one model with a Command Vox is present on the battlefield and n
                 </modifier>
               </modifiers>
               <entryLinks>
-                <entryLink id="d67e-2040-07d8-3877" name="Twin-linked Lascannon" hidden="false" collective="false" import="true" targetId="3adf-7150-9ee6-b2de" type="selectionEntry">
+                <entryLink id="d67e-2040-07d8-3877" name="Gravis Lascannon" hidden="false" collective="false" import="true" targetId="1fe0-7c96-5200-0e39" type="selectionEntry">
                   <modifiers>
-                    <modifier type="set" field="name" value="Turret Mounted Twin-linked Lascannon"/>
+                    <modifier type="set" field="name" value="Turret Mounted Gravis Lascannon"/>
                   </modifiers>
                   <constraints>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="8e42-5c84-41b8-b450" type="max"/>
@@ -12451,18 +12593,15 @@ While at least one model with a Command Vox is present on the battlefield and n
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry id="d822-797e-d15a-435a" name="Turret Mounted Twin-linked Multi-Laser" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="d822-797e-d15a-435a" name="Turret Mounted Gravis Multi-Laser" hidden="false" collective="false" import="true" type="upgrade">
               <entryLinks>
                 <entryLink import="true" name="Gravis Multi-Laser" hidden="false" id="4e99-d3ac-4623-7402" type="selectionEntry" targetId="9938-d8d4-e0cc-b883">
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="false" id="fdca-afcd-066f-98df" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="false" id="c691-0b6c-811b-e74e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                   </constraints>
-                  <infoLinks>
-                    <infoLink name="Twin-linked" id="d548-ce40-586e-d533" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
-                  </infoLinks>
                   <modifiers>
-                    <modifier type="set" value="Turret Mounted Twin-linked Gravis Multi-Laser" field="name"/>
+                    <modifier type="set" value="Turret Mounted Gravis Multi-Laser" field="name"/>
                   </modifiers>
                 </entryLink>
               </entryLinks>
@@ -13251,7 +13390,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
       <categoryLinks>
         <categoryLink id="3cf6-cfb2-9cec-19aa" name="Vehicle Unit:" hidden="false" targetId="23eb-0b9e-0857-e965" primary="false"/>
         <categoryLink id="0894-5a2a-e649-9e11" name="Super-heavy Sub-type" hidden="false" targetId="7381-1130-ca6e-1806" primary="false"/>
-        <categoryLink targetId="7031-469a-1aeb-eab0" id="02aa-68f1-acfb-becb" primary="false" name="Heavy Support:"/>
+        <categoryLink name="SA or IM Unit" hidden="false" id="35ce-6cab-2fda-524b" targetId="4aca-2849-7f41-0200" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="83fd-3959-0a1c-1815" name="Macharius Heavy Tank" hidden="false" collective="false" import="true" type="model">
@@ -13617,7 +13756,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle (Super-heavy)</characteristic>
             <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">10&quot;</characteristic>
             <characteristic name="BS" typeId="51fb-b7d9-aa59-863d">3</characteristic>
-            <characteristic name="Front" typeId="0ef8-a648-01d0-08ee">13</characteristic>
+            <characteristic name="Front" typeId="0ef8-a648-01d0-08ee">14</characteristic>
             <characteristic name="Side" typeId="f150-c0dc-c192-9cb3">13</characteristic>
             <characteristic name="Rear" typeId="8d4e-2aea-fffc-d556">12</characteristic>
             <characteristic name="HP" typeId="a76c-83b1-602f-9e62">12</characteristic>
@@ -13714,6 +13853,15 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7c81-4dc6-673b-4e5a" type="max"/>
           </constraints>
         </entryLink>
+        <entryLink id="5849-d368-8a02-7f20" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" field="name" value="Hull (Front) Mounted Heavy Bolter"/>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="974e-05af-134f-5b7c" type="max"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="03ca-d040-76f8-ad43" type="min"/>
+          </constraints>
+        </entryLink>
         <entryLink id="72d9-9af1-5d5e-a96c" name="Dictatii Marshal" hidden="false" collective="false" import="true" targetId="77e1-43ff-3d87-40b4" type="selectionEntry">
           <modifiers>
             <modifier type="set" field="d2ee-04cb-5f8a-2642" value="0">
@@ -13732,7 +13880,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
         </entryLink>
       </entryLinks>
       <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="650"/>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="475"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="1c10-5772-2e27-1e51" name="Baneblade" hidden="false" collective="false" import="true" type="unit">
@@ -14231,6 +14379,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             <modifier type="set" value="Tank Desant (10)" field="name"/>
           </modifiers>
         </infoLink>
+        <infoLink name="Assault Vehicle" id="3448-9b27-48cf-5393" hidden="false" type="rule" targetId="aa61-11f6-2bb5-7c0e"/>
       </infoLinks>
     </selectionEntry>
     <selectionEntry id="4713-c9ee-2c57-9457" name="Shadowsword" hidden="false" collective="false" import="true" type="unit">
@@ -14602,7 +14751,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             </profile>
             <profile id="a1d4-5e8b-7e97-67b0" name="Praetor Launcher - Foehammer Munitions" page="296" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
               <characteristics>
-                <characteristic name="Range" typeId="95ba-cda7-b831-6066">72&quot;</characteristic>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot; - 72&quot;</characteristic>
                 <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
                 <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
                 <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 12, Guided Fire, Breaching (5+), Ignores Cover</characteristic>
@@ -14874,6 +15023,12 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                   </rules>
                   <infoLinks>
                     <infoLink id="cd55-2970-90c8-cea9" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
+                    <infoLink id="8429-759b-d34f-7097" name="Immobile" hidden="false" targetId="a37b-25ee-9b14-12fa" type="rule"/>
+                    <infoLink id="171c-c6b8-52a4-c85e" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+                      <modifiers>
+                        <modifier type="set" value="Bulky (5)" field="name"/>
+                      </modifiers>
+                    </infoLink>
                   </infoLinks>
                   <selectionEntries>
                     <selectionEntry id="a458-d885-c32a-18f1" name="Auxilia Gunners" hidden="false" collective="true" import="true" type="model">
@@ -14972,6 +15127,12 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                     <infoLink id="61d2-82ad-1e8c-60aa" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
                     <infoLink id="9a1a-2dda-d32f-597c" name="Artillery Platform" targetId="d976-3125-68a5-8ac2" type="profile"/>
                     <infoLink id="e773-78ae-d47c-56e7" name="Auxilia Static Artillerists" targetId="6056-96bf-7e43-8734" type="rule"/>
+                    <infoLink id="2647-ff74-b81f-d5a3" name="Immobile" hidden="false" targetId="a37b-25ee-9b14-12fa" type="rule"/>
+                    <infoLink id="659f-f6ae-d0bd-b5b7" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+                      <modifiers>
+                        <modifier type="set" value="Bulky (5)" field="name"/>
+                      </modifiers>
+                    </infoLink>
                   </infoLinks>
                   <selectionEntries>
                     <selectionEntry id="1efe-49b2-407f-0977" name="Auxilia Gunners" hidden="false" collective="true" import="true" type="model">
@@ -15044,10 +15205,6 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <infoLinks>
-        <infoLink name="Immobile" id="d788-c852-e0a1-92c0" hidden="false" type="rule" targetId="a37b-25ee-9b14-12fa"/>
-        <infoLink name="Bulky (X)" id="7988-ae5e-51f6-28bb" hidden="false" type="rule" targetId="676c-7b75-4b6f-9405"/>
-      </infoLinks>
       <entryLinks>
         <entryLink id="d9e4-d4c0-e4ec-4363" name="Rage (2) and Counter-Attack (1) (Unconventional Conscripts)" hidden="false" collective="false" import="true" targetId="73f6-8675-e79e-d42c" type="selectionEntry"/>
       </entryLinks>
@@ -27224,8 +27381,7 @@ Limitations
           <rules>
             <rule id="a28b-aeef-6d88-8985" name="Armoured Fist Pattern Cohorts" publicationId="15a4-fc68-502d-48a9" page="71" hidden="false">
               <description>Effects
-• A Detachment using this Cohort Doctrine may select Auxilia Armoured Tercios as Troops choices. An Auxilia Armoured Tercio selected as a Troops choice may only consist of a single unit, Auxilia Armoured Tercios selected as Compulsory Troop Choices in a Primary
-Detachment using this Cohort Doctrine gain the Line Unit Sub-type.
+• A Detachment using this Cohort Doctrine may select Auxilia Armoured Tercios as non-Compulsory Troops choices. An Auxilia Armoured Tercio selected as a Troops choice may only consist of a single unit, which must be a Solar Auxilia Leman Russ Strike Squadron. Auxilia Armoured Tercios selected as Compulsory Troop Choices in a Primary Detachment using this Cohort Doctrine gain the Line Unit Sub-type.
 • In a Primary Detachment using this Cohort Doctrine, a single Solar Auxilia Armoured Command Section composed of only a single Leman Russ Command Tank, must be selected as a HQ choice. This Leman Russ Command Tank gains the Cohort Doctrines special rule and must be selected as the army’s Warlord and must use the Armoured Legate Warlord trait (see below). A model with the Vehicle Unit Type must be selected as the Warlord of an army using this Cohort Doctrine, regardless of any rules which would require a model to be selected as the army’s Warlord (note this means that some units and Characters cannot be selected as part of this army):
 
 • The first time in a game that any models with the Infantry Unit Type Disembark from their own Dedicated Transport, they gain the Relentless Special Rule until the end of that turn.
@@ -27248,7 +27404,7 @@ Limitations
             <rule id="dc68-cb01-b862-110a" name="Penal Pattern Cohorts" publicationId="15a4-fc68-502d-48a9" page="72" hidden="false">
               <description>Effects
 • All models in a unit from a Detachment using this Cohort Doctrine that include models with the Tercio special rule also gain the Furious Charge (1) special rule.
-• Any model in a Detachment using this Cohort Doctrine may replace a lasrifle or volkite charger with a lascarbine, lasgun, stubcarbine, autorifle, Laspistol and Close Combat Weapon, or shotgun for no additional points cost. In addition, one Auxilia in any Solar Auxilia Rifle Section may replace a lasrifle with a heavy stubber for +5 points per model.
+• Any model with the Infantry Unit Type in a Detachment using this Cohort Doctrine may replace a lasrifle or volkite charger with a lascarbine, lasgun, stubcarbine, autorifle, Laspistol and Close Combat Weapon, or shotgun for no additional points cost. In addition, one Auxilia in any Solar Auxilia Rifle Section may replace a lasrifle with a heavy stubber for +5 points per model.
 • All models selected as part of a Solar Auxilia Rifle Section gain the Feel No Pain (6+) special rule – this does not stack with any other variant of this special rule and if the unit has access to any other Feel No Pain (X) special rule, the controlling player must select one to use.
 • Any model in a Detachment using this Cohort Doctrine may replace a
 Close Combat Weapon with a Chainsword for +1 point per model.
@@ -27436,6 +27592,7 @@ The 2nd bullet point about Veletaris Assault Squadrons getting Outflank is not i
   <sharedRules>
     <rule id="bf74-20ed-ddc9-8ea1" name="Solar Auxilia Command Tank" publicationId="15a4-fc68-502d-48a9" page="136" hidden="false">
       <description>A model with this special rule is selected as a separate unit, but during deployment must be assigned to another unit and may not be deployed as a separate unit. If multiple appropriate units are available, the controlling player chooses which unit a model with this special rule is assigned to. Once assigned to a unit, a model with this special rule counts as a part of that unit and may not leave the unit during play for any reason. 
+A Leman Russ Command Tank must be assigned to a Leman Russ Strike Squadron or a Leman Russ Assault Squadron.
 A model with this Special Rule must be assigned to another unit made up entirely of models with the Vehicle Unit Type purchased as part of the same Tercio.
 An Armoured Legate may nominate a single Auxilia Armoured Tercio in the same Detachment, and may use their Solar Auxilia Command Tank Special Rule to join squads within that Tercio as if they were purchased as part of it.
 In addition, a model with this Special Rule may still make Shooting Attacks as normal in a turn in which they use their Cognis-Signum to provide +1 Ballistic Skill to all other models in their unit, even though this would normally be prevented by using this Wargear.</description>
@@ -27444,7 +27601,7 @@ In addition, a model with this Special Rule may still make Shooting Attacks as 
       <description>A Solar Auxilia Rapier Battery must have one Auxilia Gunner per Rapier Carrier in order for all Rapier Carriers to make Shooting Attacks in the Shooting phase. If, at the start of any of the controlling player’s Shooting phases, the Solar Auxilia Rapier Battery contains fewer Auxilia Gunners than Rapier Carriers, then only a number of Rapier Carriers equal to the number of  Auxilia Gunners may make Shooting Attacks in that Shooting phase. In addition, as long as there are at least as many Auxilia Gunners in the unit as there are Rapier Carriers, then the unit cannot be Pinned, automatically passing any Pinning tests it is called upon to take without any dice being rolled (this benefit is lost immediately once the number of Auxilia Gunners is reduced to less than the number of Rapier Carriers in the unit).</description>
     </rule>
     <rule id="a217-f49a-7a73-981d" name="Demolition Vehicle" publicationId="15a4-fc68-502d-48a9" page="131" hidden="false">
-      <description>At Initiative step 10, instead of rolling To Hit as normal it instead inflicts one automatic Hit using the profile below on any one enemy model it is in base contact with (chosen by the player that controls the model with this special rule). Once this Hit is resolved, the model with this special rule is automatically removed as a casualty (the removal of this model does not add any Wounds to the total used to determine which side has won the Assault).
+      <description>When a model with this Special Rule is called upon to make attacks during an Assault, At Initiative step 10, instead of rolling To Hit as normal, a model with this Special Rule instead inflicts one automatic Hit using the profile below on any one enemy model it is in base contact with (chosen by the player that controls the model with this Special Rule). Once this Hit is resolved, the model with this special rule is automatically removed as a casualty (the removal of this model does not add any Wounds to the total used to determine which side has won the Assault).
 
 Weapon Range Str AP Type
 Demo charge - 10 1 Melee, Armourbane (Melee), Instant Death, Brutal (2)</description>
@@ -27470,8 +27627,7 @@ For that Shooting Phase only, a unit declared as firing a Blitz Barrage may fire
       <description>Advanced Reaction. This Advanced Reaction may be made whenever any enemy unit makes a Shooting Attack targeting a unit eligible to make this reaction. Once the Active player has resolved all To-Hit rolls, Armour Penetration rolls, Invulnerable Saves and any Damage Mitigation rolls are made, but before effects of any lost Hull Points or Vehicle Damage Chart rolls as a result of the Shooting Attacks made by all weapons in the Active player's unit that made the Shooting Attack are applied, the Reactive player may make a Shooting Attack, targeting the unit that triggered this Reaction and following all the usual rules for Shooting Attacks. Models which are part of a unit which includes a model with this Special Rule attacking as part of this Reaction may attack with all of their Defensive Weapons, and up to one Battle Weapon each. Template weapons may only be used as part of a Concentrated Fire Advanced Reaction if the target unit is within 8" and must use the Wall of Death Special Rule instead of firing normally.</description>
     </rule>
     <rule id="c6fa-5238-dc4d-b294" name="Artillery Spotters" hidden="false">
-      <description>A unit with this Special Rule may grant the benefits of a Cognis Signum it has purchased to a single unit with at least one model within 6” of a model from this unit, instead of using the benefit itself.
-Note that the unit must be from the same Tercio as it to grant it the benefits of the Cognis Signum in this way.</description>
+      <description>A unit with this Special Rule may grant the benefits of a Cognis Signum it has purchased to any unit with at least one model within 6” of a model from this unit, instead of using the benefit itself - though the unit affected must be from the same Tercio as it to grant it the benefits of the Cognis Signum in this way.</description>
     </rule>
     <rule id="a154-87f3-6ffc-417f" name="Auxilia Rangers" hidden="false">
       <description>A unit that includes any models with this Special Rule may not join or be joined by any model that does not also have this Special Rule, and a unit that includes any models with this Special Rule may never count as a Scoring unit or a Denial unit regardless of any other Special Rule or Mission rules in use.

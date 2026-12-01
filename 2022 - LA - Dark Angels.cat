@@ -6322,7 +6322,7 @@ Selenite Shard-bolt Pistol</description>
           <profiles>
             <profile id="dc37-aac1-0329-d898" name="Order Cenobites" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
               <characteristics>
-                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Character, Heavy)</characteristic>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy)</characteristic>
                 <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
                 <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
                 <characteristic name="BS" typeId="74ae-c840-0036-d244">4</characteristic>
@@ -6748,7 +6748,6 @@ Selenite Shard-bolt Pistol</description>
           </infoLinks>
           <categoryLinks>
             <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="6a66-3693-4981-838d" name="Infantry Unit Type" primary="false"/>
-            <categoryLink targetId="f75a-d5c1-59ba-5c5a" id="ed97-3b42-4cfc-a242" name="Character" primary="false"/>
             <categoryLink targetId="9231-183c-b97b-63f9" id="0123-5341-47c5-9948" name="Heavy Sub-type" primary="false"/>
           </categoryLinks>
         </selectionEntry>

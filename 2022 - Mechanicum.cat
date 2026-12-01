@@ -5961,7 +5961,6 @@ Note that this Warlord Trait can affect a unit which Archmagos Anacharis Scoria
           </constraints>
           <infoLinks>
             <infoLink id="b84c-efdc-b281-1bd0" name="Ordnance" hidden="false" targetId="6c55-22c8-1b01-2105" type="rule"/>
-            <infoLink id="c508-3246-c1b7-f9ae" name="Cumbersome" hidden="false" targetId="d89a-c10e-8a7a-92c3" type="rule"/>
             <infoLink id="510a-f0a8-c563-8b9c" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule">
               <modifiers>
                 <modifier type="set" field="name" value="Armourbane (Melee)"/>
@@ -6062,16 +6061,16 @@ Note that this Warlord Trait can affect a unit which Archmagos Anacharis Scoria
               <profiles>
                 <profile name="Volkite Chieorovile - Heat-Blast" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" hidden="false" id="a5c3-63dd-d0d7-4894">
                   <characteristics>
-                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">45</characteristic>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">45&quot;</characteristic>
                     <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
                     <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
                     <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 10, Deflagrate, Breaching (5+), Pinning</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="Volkite Chieorovile - Concentrated-Blast" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" hidden="false" id="b6ed-74a6-c988-6ece">
+                <profile name="Volkite Chieorovile - Concentrated Beam" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" hidden="false" id="b6ed-74a6-c988-6ece">
                   <characteristics>
-                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">45</characteristic>
-                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">7</characteristic>
+                    <characteristic name="Range" typeId="95ba-cda7-b831-6066">30&quot;</characteristic>
+                    <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
                     <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
                     <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Heavy Beam, Deflagrate, Breaching (5+), Pinning, Wrecker</characteristic>
                   </characteristics>

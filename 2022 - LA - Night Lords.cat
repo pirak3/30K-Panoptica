@@ -6636,6 +6636,7 @@ In addition, a Contekar Terminator Squad may be selected as a Retinue Squad in a
         </infoLink>
         <infoLink id="e2be-770c-a8d6-3642" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
         <infoLink id="9783-3fe3-94c2-17fb" name="Deep Strike" hidden="false" targetId="f1e1-986f-c783-ca9e" type="rule"/>
+        <infoLink id="b1fd-ddc5-d22f-5730" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="f392-634b-9bb0-06e9" name="Terminators:" hidden="false" targetId="bab3-f50d-3e5f-2f78" primary="false"/>
@@ -6676,7 +6677,6 @@ In addition, a Contekar Terminator Squad may be selected as a Retinue Squad in a
                 </modifier>
               </modifiers>
             </infoLink>
-            <infoLink name="Stubborn" id="ac0b-934f-491e-96d3" hidden="false" type="rule" targetId="7989-1f2c-a43d-82ae"/>
           </infoLinks>
           <categoryLinks>
             <categoryLink id="b6a9-d248-76ec-f59d" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>

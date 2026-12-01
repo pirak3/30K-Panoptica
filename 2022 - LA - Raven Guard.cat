@@ -5917,7 +5917,7 @@ Corvus Corax may still Run on a turn when the Korvidine Pinions have been activa
       </constraints>
       <rules>
         <rule id="e61b-37aa-0364-68da" name="Corax&apos;s Shame" publicationId="09b3-d525-cdea-260c" page="15" hidden="false">
-          <description>If selected as part of an army with the Loyalist Allegiance, models with this special rule gain the Battle-hardened (1) special rule. If selected as part of an army with the Traitor Allegiance, models with this special rule gain the Hatred (Corvus Corax) special rule. 
+          <description>If selected as part of an army with the Loyalist Allegiance, models with this Special Rule gain the Battle-hardened (1) and Hatred (Horus Lupercal) Special Rules. If selected as part of an army with the Traitor Allegiance, models with this Special Rule gain the Battle-hardened (1) and Hatred (Corvus Corax) Special Rules. 
 
 Additionally, if selected as part of an army that includes Corvus Corax, no models with this special rule may be deployed within 18&quot; of Corvus Corax (including when models from this unit enter play from Reserves) and Corvus Corax may never join a unit that has any models with this special rule.</description>
         </rule>
@@ -5944,11 +5944,6 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
         <infoLink id="38e6-a330-126a-ca5f" name="Battle-Hardened (X)" hidden="false" targetId="5c3b-ed0b-4ad0-d547" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Battle-hardened (1)"/>
-            <modifier type="set" field="hidden" value="true">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d0b6-712f-0b12-a308" type="equalTo"/>
-              </conditions>
-            </modifier>
           </modifiers>
         </infoLink>
         <infoLink id="58ed-b726-cc97-78e3" name="Hatred (X)" hidden="false" targetId="dc0b-fe69-6b71-e0a4" type="rule">
@@ -6726,7 +6721,7 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
       </constraints>
       <rules>
         <rule id="f248-7abc-7aa2-1c87" name="Corax's Shame" hidden="false">
-          <description>If selected as part of an army with the Loyalist Allegiance, models with this special rule gain the Battle-hardened (1) special rule. If selected as part of an army with the Traitor Allegiance, models with this special rule gain the Hatred (Corvus Corax) special rule.
+          <description>If selected as part of an army with the Loyalist Allegiance, models with this Special Rule gain the Battle-hardened (1) and Hatred (Horus Lupercal) Special Rules. If selected as part of an army with the Traitor Allegiance, models with this Special Rule gain the Battle-hardened (1) and Hatred (Corvus Corax) Special Rules.
 
 Additionally, if selected as part of an army that includes Corvus Corax, no models with this special rule may be deployed within 18" of Corvus Corax (including when models from this unit enter play from Reserves) and Corvus Corax may never join a unit that has any models with this special rule.</description>
         </rule>
@@ -6754,11 +6749,6 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
         <infoLink id="1cd3-40de-6a35-1cd3" name="Battle-Hardened (X)" hidden="false" targetId="5c3b-ed0b-4ad0-d547" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Battle-hardened (1)"/>
-            <modifier type="set" field="hidden" value="true">
-              <conditions>
-                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d0b6-712f-0b12-a308" type="equalTo"/>
-              </conditions>
-            </modifier>
           </modifiers>
         </infoLink>
         <infoLink id="45e6-52e7-e653-30a1" name="Hatred (X)" hidden="false" targetId="dc0b-fe69-6b71-e0a4" type="rule">

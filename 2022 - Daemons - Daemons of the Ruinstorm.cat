@@ -412,7 +412,7 @@
         </modifierGroup>
       </modifierGroups>
       <rules>
-        <rule name="Lords of Ruinstorm" id="a9e4-3423-553d-45f2" hidden="false">
+        <rule name="Lords of the Ruinstorm" id="a9e4-3423-553d-45f2" hidden="false">
           <description>Only one model with this Special Rule may be included per 1,500 points in your army.</description>
         </rule>
       </rules>
@@ -1137,7 +1137,7 @@
                     <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
                     <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
                     <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
-                    <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                    <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
                     <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
                     <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
                   </characteristics>
@@ -1531,7 +1531,7 @@
             <modifier type="set" field="name" value="Æthereal Invulnerability (6+)"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Swarm" hidden="false" type="rule" id="eea2-a8c-2c72-49ba" targetId="0bc2-fcb2-dd25-c10a"/>
+        <infoLink name="Daemonic Hordes" hidden="false" type="rule" id="9bbf-d120-71dd-f14b" targetId="f788-6b14-bbba-e1f5"/>
         <infoLink name="Support Squad" hidden="false" type="rule" id="8282-b9ea-e72a-3905" targetId="768e-56d6-ca52-24ae"/>
       </infoLinks>
       <modifiers>
@@ -3446,6 +3446,10 @@ For example, an army with three models with the Herald of Unreality special rule
 The model’s controlling player may then choose to move one of the Daemon units that were placed into Reserves using this special rule onto the battlefield. That unit moves onto the battlefield from any point along the edge of the Blast marker placed to represent the Warp Rift as if it was entering play from Reserves, treating the Warp Rift marker as though it was the controlling player’s battlefield edge (note that it is not treated as the controlling player’s battlefield edge for any other purposes).
 
 Once all models in the selected units have moved onto the battlefield, the Warp Rift marker is removed from play. The Daemon unit brought into play by use of this power may act as normal in the Shooting phase in which it arrives and may declare a Charge in the Assault phase of the turn in which it enters play.</description>
+    </rule>
+    <rule name="Daemonic Hordes" hidden="false" id="f788-6b14-bbba-e1f5">
+      <description>If a model with the Daemonic Hordes Special Rule suffers an unsaved Wound from a Blast (any size) or Template weapon, each unsaved Wound is multiplied to two unsaved Wounds.
+In addition, a model with this Special Rule cannot suffer Instant Death as a result of any Attack which has a Strength value of double its Toughness Characteristic - Though attacks which would otherwise inflict Instant Death in this way may not benefit from the Feel No Pain (X) or Corrupted Resilience Special Rule. Attacks which have the Instant Death Special Rule in their profile are unaffected by this Special Rule and function normally.</description>
     </rule>
   </sharedRules>
   <selectionEntries>

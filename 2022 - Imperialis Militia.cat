@@ -1029,6 +1029,16 @@
                 <condition field="selections" scope="b79a-6c4b-cea3-6732" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ce01-5fca-9d27-590b" type="equalTo"/>
               </conditions>
             </modifier>
+            <modifier type="add" field="category" value="59a4-7b61-600a-c457">
+              <conditions>
+                <condition field="selections" scope="b79a-6c4b-cea3-6732" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ce01-5fca-9d27-590b" type="equalTo"/>
+              </conditions>
+            </modifier>
+            <modifier type="add" field="category" value="bff2-ae16-74a8-8712">
+              <conditions>
+                <condition field="selections" scope="b79a-6c4b-cea3-6732" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ce01-5fca-9d27-590b" type="equalTo"/>
+              </conditions>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="99b7-2304-d9fe-3545" type="min"/>
@@ -1055,7 +1065,7 @@
                   </conditions>
                   <modifiers>
                     <modifier type="set" field="893e-2d76-8f04-44e5" value="14"/>
-                    <modifier type="set" field="ddd7-6f5c-a939-b69e" value="Cavalry (Militia, Character)"/>
+                    <modifier type="set" field="ddd7-6f5c-a939-b69e" value="Cavalry (Militia, Light, Skirmish, Character)"/>
                     <modifier type="set" field="name" value="Mounted Force Commander"/>
                   </modifiers>
                 </modifierGroup>
@@ -2201,6 +2211,16 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <condition field="selections" scope="d621-f543-cdc5-cdc3" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="0173-00e3-8593-2e0a" type="equalTo"/>
               </conditions>
             </modifier>
+            <modifier type="add" field="category" value="59a4-7b61-600a-c457">
+              <conditions>
+                <condition field="selections" scope="d621-f543-cdc5-cdc3" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="0173-00e3-8593-2e0a" type="equalTo"/>
+              </conditions>
+            </modifier>
+            <modifier type="add" field="category" value="bff2-ae16-74a8-8712">
+              <conditions>
+                <condition field="selections" scope="d621-f543-cdc5-cdc3" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="0173-00e3-8593-2e0a" type="equalTo"/>
+              </conditions>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="664c-5e76-1d3d-8263" type="min"/>
@@ -2231,7 +2251,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <condition field="selections" scope="d621-f543-cdc5-cdc3" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="0173-00e3-8593-2e0a" type="equalTo"/>
                   </conditions>
                   <modifiers>
-                    <modifier type="set" field="ddd7-6f5c-a939-b69e" value="Cavalry (Militia, Character)"/>
+                    <modifier type="set" field="ddd7-6f5c-a939-b69e" value="Cavalry (Militia, Light, Skirmish, Character)"/>
                     <modifier type="set" field="893e-2d76-8f04-44e5" value="14"/>
                     <modifier type="set" field="name" value="Mounted Discipline Master"/>
                   </modifiers>
@@ -2281,7 +2301,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
               <description>If a unit that includes a model with this special rule fails a Morale check, a re-roll can be made – if this is done, the unit suffers D3 Wounds at AP -. These Wounds are allocated by the unit’s controlling player, but may not be inflicted on Independent Characters, the Discipline Master themselves or Militia Medicae who have joined the unit.</description>
             </rule>
             <rule id="c4fc-6361-79b1-0c04" name="Among the Ranks" publicationId="48c2-d023-0069-001a" page="13" hidden="false">
-              <description>An Imperialis Militia Discipline Master Cadre is selected like any other unit, using up a single Force Organisation slot and bought in the same manner. However, before the first turn begins and any models are deployed to the battlefield, all models in an Imperialis Militia Discipline Master Cadre must be assigned to another unit from the same Detachment of the army they were selected as part of. Discipline Masters may only be assigned to units composed entirely of models with the Infantry Unit Type and Militia Unit Sub-type, unless upgraded to a Mounted Discipline Master, in which case that model must be assigned to an Imperialis Militia Cavalry Squad. No more than one Discipline Master may be assigned to any given unit. Once assigned to a unit, the Discipline Master is considered part of that unit and may not leave it under any circumstances – if that unit is removed as a casualty then the Discipline Master is removed as well. In battles using Victory points, no Victory points are ever scored for removing a Discipline Master as a casualty. When assigned to a unit, a Discipline Master gains all of the special rules (with the exception of those that specifically forbid it, such as the Bitter Duty special rule) and Unit Sub-types listed for the unit to which it is attached, but does not gain access to any additional Wargear options available to the unit to which it is assigned.</description>
+              <description>An Imperialis Militia Discipline Master Cadre is selected like any other unit, using up a single Force Organisation slot and bought in the same manner. However, before the first turn begins and any models are deployed to the battlefield, all models in an Imperialis Militia Discipline Master Cadre must be assigned to another unit from the same Detachment of the army they were selected as part of. Discipline Masters may only be assigned to units composed entirely of models with the Infantry Unit Type, and either the Militia or Artillery Unit Sub-types, unless upgraded to a Mounted Discipline Master, in which case that model must be assigned to a Unit with the Cavalry Unit Type and the Militia Unit Sub-type. No more than one Discipline Master may be assigned to any given unit. Once assigned to a unit, the Discipline Master is considered part of that unit and may not leave it under any circumstances – if that unit is removed as a casualty then the Discipline Master is removed as well. In battles using Victory points, no Victory points are ever scored for removing a Discipline Master as a casualty. When assigned to a unit, a Discipline Master gains all of the special rules (with the exception of those that specifically forbid it, such as the Bitter Duty special rule) and Unit Sub-types listed for the unit to which it is attached, but does not gain access to any additional Wargear options available to the unit to which it is assigned.</description>
             </rule>
           </rules>
           <infoLinks>
@@ -2963,7 +2983,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
                       <conditions>
-                        <condition field="selections" scope="b179-24bb-a4b0-3eb4" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c607-4d27-5698-4a45" type="equalTo"/>
+                        <condition field="selections" scope="b179-24bb-a4b0-3eb4" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5dee-8cfe-70a8-c720" type="equalTo"/>
                       </conditions>
                     </modifier>
                   </modifiers>
@@ -3194,7 +3214,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
                       <conditions>
-                        <condition field="selections" scope="b179-24bb-a4b0-3eb4" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c607-4d27-5698-4a45" type="equalTo"/>
+                        <condition field="selections" scope="b179-24bb-a4b0-3eb4" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5dee-8cfe-70a8-c720" type="equalTo"/>
                       </conditions>
                     </modifier>
                   </modifiers>
@@ -3263,17 +3283,22 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="b6a8-c9a1-617c-44e3" name="1.4) One Militia bodyguard Special Weapon:" hidden="true" collective="false" import="true">
+            <selectionEntryGroup id="b6a8-c9a1-617c-44e3" name="1.4) For every five models in the unit, one Militia Bodyguard may exchange their Lasgun for one of the following:" hidden="true" collective="false" import="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="false">
                   <conditions>
                     <condition field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ec84-e9c6-027b-855f" type="equalTo"/>
                   </conditions>
                 </modifier>
+                <modifier type="increment" field="bbeb-ca9a-2f61-e78f" value="1">
+                  <repeats>
+                    <repeat field="selections" scope="b179-24bb-a4b0-3eb4" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
               </modifiers>
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6185-2ce4-de63-c9a2" type="max"/>
-                <constraint field="selections" scope="b179-24bb-a4b0-3eb4" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="bbeb-ca9a-2f61-e78f" type="max"/>
+                <constraint field="selections" scope="b179-24bb-a4b0-3eb4" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="bbeb-ca9a-2f61-e78f" type="max"/>
               </constraints>
               <entryLinks>
                 <entryLink id="19b8-9496-4df2-1134" name="Heavy Stubber" hidden="false" collective="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
@@ -3308,7 +3333,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </entryLink>
                 <entryLink id="b568-2222-fb59-33bb" name="Plasma Gun" hidden="false" collective="false" import="true" targetId="f0d1-332b-c719-ede7" type="selectionEntry">
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink id="48eb-3594-90d3-334d" name="Needle Vulnus" hidden="true" collective="false" import="true" targetId="69b0-3b27-e0fc-c87c" type="selectionEntry">
@@ -3347,7 +3372,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
-                <entryLink import="true" name="Arc Rifle" hidden="false" type="selectionEntry" id="4d69-44d6-eb0f-8eb7" targetId="1800-e29f-86a3-6abb">
+                <entryLink import="true" name="Arc Rifle" hidden="true" type="selectionEntry" id="4d69-44d6-eb0f-8eb7" targetId="1800-e29f-86a3-6abb">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
@@ -3384,7 +3409,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             </selectionEntryGroup>
           </selectionEntryGroups>
           <costs>
-            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="8"/>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
           </costs>
           <categoryLinks>
             <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="2d74-1fc2-43ec-963d" name="Infantry Unit Type" primary="false"/>
@@ -5317,7 +5342,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
                       <conditions>
-                        <condition field="selections" scope="c201-6fbc-a792-0509" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c607-4d27-5698-4a45" type="equalTo"/>
+                        <condition field="selections" scope="c201-6fbc-a792-0509" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5dee-8cfe-70a8-c720" type="equalTo"/>
                       </conditions>
                     </modifier>
                   </modifiers>
@@ -5387,7 +5412,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="d90e-7a74-30df-097a" name="1.4) For every ten models in the unit Two Grenadiers may exchange their Lasgun for:" hidden="true" collective="false" import="true">
+            <selectionEntryGroup id="d90e-7a74-30df-097a" name="1.4) For every ten models in the unit, up to two Grenadiers in the squad may exchange their Lasgun for one of the following:" hidden="true" collective="false" import="true">
               <modifiers>
                 <modifier type="set" field="hidden" value="false">
                   <conditions>
@@ -5395,14 +5420,14 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </conditions>
                 </modifier>
                 <modifier type="increment" value="2" field="bab9-fe08-802e-2d96">
-                  <conditions>
-                    <condition type="atLeast" value="1" field="selections" scope="parent" childId="any" shared="true"/>
-                  </conditions>
+                  <repeats>
+                    <repeat field="selections" scope="c201-6fbc-a792-0509" value="10" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
+                  </repeats>
                 </modifier>
               </modifiers>
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4576-af17-1096-2ce3" type="max"/>
-                <constraint field="selections" scope="c201-6fbc-a792-0509" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="bab9-fe08-802e-2d96" type="max"/>
+                <constraint field="selections" scope="c201-6fbc-a792-0509" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="bab9-fe08-802e-2d96" type="max"/>
               </constraints>
               <entryLinks>
                 <entryLink id="8e31-6e10-a126-4db1" name="Heavy Stubber" hidden="false" collective="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
@@ -5750,7 +5775,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
                       <conditions>
-                        <condition field="selections" scope="c201-6fbc-a792-0509" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c607-4d27-5698-4a45" type="equalTo"/>
+                        <condition field="selections" scope="c201-6fbc-a792-0509" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5dee-8cfe-70a8-c720" type="equalTo"/>
                       </conditions>
                     </modifier>
                   </modifiers>
@@ -6218,7 +6243,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     </modifierGroup>
                   </modifierGroups>
                   <characteristics>
-                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy, Militia)</characteristic>
+                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy, Militia, Skirmish)</characteristic>
                     <characteristic name="Move" typeId="893e-2d76-8f04-44e5">4</characteristic>
                     <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
                     <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
@@ -6260,7 +6285,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <categoryLink targetId="66b2-c457-4d5e-8041" id="eb2f-8d44-4b2d-9e59" name="Militia Unit Sub-type" primary="false"/>
               </categoryLinks>
             </selectionEntry>
-            <selectionEntry id="ffb6-7ae4-9f04-7c7d" name="Militia Fire Team w/ Missile Launcher Frag/Krak" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="ffb6-7ae4-9f04-7c7d" name="Militia Fire Team w/ Missile Launcher Frag/Krak/Flak" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="10" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="6e23-e2ff-b69b-193a" type="max"/>
               </constraints>
@@ -6269,14 +6294,18 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <infoLink id="0df7-197e-d848-00be" name="Militia Fire Team" hidden="false" targetId="03bb-2121-1d1b-4555" type="profile"/>
               </infoLinks>
               <selectionEntries>
-                <selectionEntry id="9426-c270-d276-0d3b" name="Missile Launcher w/Frag &amp; Krak Missiles" hidden="false" collective="true" import="true" type="upgrade">
+                <selectionEntry id="9426-c270-d276-0d3b" name="Missile Launcher (with Frag, Krak, and Flak Missiles)" hidden="false" collective="true" import="true" type="upgrade">
                   <constraints>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="c95a-ddfa-df42-fd9b" type="min"/>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="0e48-3572-4603-646e" type="max"/>
                   </constraints>
                   <entryLinks>
-                    <entryLink id="ed51-b42e-16d1-fdb7" name="Missile Launcher - Krak" hidden="false" collective="false" import="true" targetId="9672-5a76-2b33-b481" type="selectionEntry"/>
-                    <entryLink id="2b65-42b8-ec99-1db0" name="Missile Launcher - Frag" hidden="false" collective="false" import="true" targetId="44d5-b79c-b828-a8b1" type="selectionEntry"/>
+                    <entryLink id="16a3-0387-9beb-d808" name="Missile Launcher" hidden="false" collective="false" import="true" targetId="0ec3-6c91-952c-e0ea" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3acd-95c6-7140-77b7" type="min"/>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1d04-89f6-8e19-d947" type="max"/>
+                      </constraints>
+                    </entryLink>
                   </entryLinks>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
@@ -6622,7 +6651,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </modifierGroup>
               </modifierGroups>
               <characteristics>
-                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Light)</characteristic>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Light, Skirmish)</characteristic>
                 <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
                 <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
                 <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
@@ -6692,7 +6721,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </modifierGroup>
               </modifierGroups>
               <characteristics>
-                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Light, Character)</characteristic>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Light, Skirmish, Character)</characteristic>
                 <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
                 <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
                 <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
@@ -6733,6 +6762,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="4ea9-82e2-4394-936b" name="Infantry Unit Type" primary="false"/>
             <categoryLink targetId="66b2-c457-4d5e-8041" id="9f81-b7f4-4619-ade9" name="Militia Unit Sub-type" primary="false"/>
             <categoryLink targetId="bff2-ae16-74a8-8712" id="d5b1-ff57-4159-8820" name="Light Sub-type" primary="false"/>
+            <categoryLink targetId="59a4-7b61-600a-c457" id="f9b6-3b1d-ee49-54a2" primary="false" name="Skirmish Sub-type"/>
           </categoryLinks>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -6823,10 +6853,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup id="bfa4-d7c9-0db4-ab26" name="4) Up to 5 models per unit may exchange their shotguns, lascarbines or stubcarbines for:" hidden="false" collective="false" import="true">
-          <constraints>
-            <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b155-2415-5d6c-b26a" type="max"/>
-          </constraints>
+        <selectionEntryGroup id="bfa4-d7c9-0db4-ab26" name="4) Any model in the unit may exchange their Shotguns, Lascarbines, or Stubcarbines for one of the following:" hidden="false" collective="false" import="true">
           <entryLinks>
             <entryLink id="e723-57e7-a1d3-f0d9" name="Longlas" hidden="false" collective="false" import="true" targetId="4f84-24fa-70bb-0788" type="selectionEntry">
               <modifiers>
@@ -6836,9 +6863,6 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </conditions>
                 </modifier>
               </modifiers>
-              <constraints>
-                <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b473-f34a-2a1f-1d53" type="max"/>
-              </constraints>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
               </costs>
@@ -6851,9 +6875,6 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </conditions>
                 </modifier>
               </modifiers>
-              <constraints>
-                <constraint field="selections" scope="parent" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f61c-0ffb-22e3-82a8" type="max"/>
-              </constraints>
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
               </costs>
@@ -7096,7 +7117,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     </modifierGroup>
                   </modifierGroups>
                   <characteristics>
-                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy, Militia)</characteristic>
+                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy, Militia, Skirmish)</characteristic>
                     <characteristic name="Move" typeId="893e-2d76-8f04-44e5">4</characteristic>
                     <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
                     <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
@@ -7346,6 +7367,15 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
           </constraints>
         </entryLink>
         <entryLink import="true" name="Searchlights" hidden="false" id="f40b-0f5a-a222-4485" type="selectionEntry" targetId="4ae3-79b4-6051-505e"/>
+        <entryLink import="true" name="Heavy Stubber" hidden="false" id="95ad-5485-f9aa-3c36" type="selectionEntry" targetId="f227-a61a-3215-932b">
+          <modifiers>
+            <modifier type="set" value="Hull (Front) Mounted Heavy Stubber" field="name"/>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="daed-f024-3d62-603b" type="max"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9c89-d770-e807-d5a7" type="min"/>
+          </constraints>
+        </entryLink>
       </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>
@@ -7678,7 +7708,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </modifierGroup>
               </modifierGroups>
               <characteristics>
-                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Light, Militia, Character)</characteristic>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Light, Militia, Skirmish, Character)</characteristic>
                 <characteristic name="Move" typeId="893e-2d76-8f04-44e5">14</characteristic>
                 <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
                 <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
@@ -7912,14 +7942,14 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             </entryLink>
             <entryLink id="d279-597c-f7b6-33e2" name="Militia Lance" hidden="false" collective="false" import="true" targetId="2304-c98f-01a8-f0c1" type="selectionEntry">
               <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
+                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="2">
                   <repeats>
                     <repeat field="selections" scope="ffb1-4b4b-b88c-832c" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                   </repeats>
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
             </entryLink>
             <entryLink id="09d1-445a-d176-914e" name="Shotgun" hidden="false" collective="false" import="true" targetId="f0aa-947f-f493-f566" type="selectionEntry">
@@ -7933,10 +7963,22 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup id="1d96-081c-a63d-229b" name="2) One Militia Outrider in the unit may take one of the following:" hidden="false" collective="false" import="true">
+        <selectionEntryGroup id="1d96-081c-a63d-229b" name="2) For every five models in the unit, one Militia Outrider in the unit may take one of the following:" hidden="false" collective="false" import="true">
+          <modifiers>
+            <modifier type="increment" field="9479-cc12-2df3-8251" value="1">
+              <repeats>
+                <repeat field="selections" scope="ffb1-4b4b-b88c-832c" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+            <modifier type="increment" field="7333-6de7-5cb5-9399" value="1">
+              <repeats>
+                <repeat field="selections" scope="ffb1-4b4b-b88c-832c" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
           <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9479-cc12-2df3-8251" type="max"/>
-            <constraint field="selections" scope="ffb1-4b4b-b88c-832c" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="7333-6de7-5cb5-9399" type="max"/>
+            <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9479-cc12-2df3-8251" type="max"/>
+            <constraint field="selections" scope="ffb1-4b4b-b88c-832c" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="7333-6de7-5cb5-9399" type="max"/>
           </constraints>
           <entryLinks>
             <entryLink id="bae9-887f-1478-9194" name="Grenade Launcher" hidden="false" collective="false" import="true" targetId="e0f3-3743-a9d0-f5f1" type="selectionEntry">
@@ -8059,7 +8101,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     </modifierGroup>
                   </modifierGroups>
                   <characteristics>
-                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Light, Militia)</characteristic>
+                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Light, Militia, Skirmish)</characteristic>
                     <characteristic name="Move" typeId="893e-2d76-8f04-44e5">14</characteristic>
                     <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
                     <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
@@ -10069,9 +10111,9 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
               </costs>
             </selectionEntry>
-            <selectionEntry id="e3b5-d8ed-5651-5a34" name="Turret Mounted Gravis Autocannons" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="e3b5-d8ed-5651-5a34" name="Turret Mounted Exterminator Autocannon" hidden="false" collective="false" import="true" type="upgrade">
               <entryLinks>
-                <entryLink id="708d-23d9-2423-6b39" name="Gravis Autocannon" hidden="false" collective="false" import="true" targetId="8a23-e57d-b4a8-14a9" type="selectionEntry">
+                <entryLink id="708d-23d9-2423-6b39" name="Exterminator Autocannon" hidden="false" collective="false" import="true" targetId="8642-8259-aab5-4f9e" type="selectionEntry">
                   <constraints>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="75c9-1817-3cfb-581a" type="min"/>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2717-fa93-bbc2-eae9" type="max"/>
@@ -10164,7 +10206,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
               <profiles>
                 <profile id="5f6a-4688-67cf-c9ee" name="Earthshaker Gun Carriage" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
                   <characteristics>
-                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Artillery, Heavy)</characteristic>
+                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Static Artillery, Heavy)</characteristic>
                     <characteristic name="Move" typeId="893e-2d76-8f04-44e5">-</characteristic>
                     <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">-</characteristic>
                     <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
@@ -10195,10 +10237,10 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                       <profiles>
                         <profile id="90f1-a1ab-4577-abbc" name="Earthshaker cannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
                           <characteristics>
-                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">240&quot;</characteristic>
+                            <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot; - 240&quot;</characteristic>
                             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
                             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
-                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Barrage, Large Blast (5&quot;), Shred, Pinning</characteristic>
+                            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Barrage, Large Blast (5&quot;), Shred, Pinning, Breaching (5+)</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -10211,6 +10253,11 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                         </infoLink>
                         <infoLink id="9b6c-55a3-bc76-e076" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
                         <infoLink id="b70c-47fe-ac15-4e47" name="Shred" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule"/>
+                        <infoLink id="0ab6-1168-5de7-6fac" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+                          <modifiers>
+                            <modifier type="set" field="name" value="Breaching (5+)"/>
+                          </modifiers>
+                        </infoLink>
                       </infoLinks>
                       <costs>
                         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -10272,7 +10319,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
               <profiles>
                 <profile id="a57a-049b-e64e-6da7" name="Medusa Gun Carriage" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
                   <characteristics>
-                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Artillery, Heavy)</characteristic>
+                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Static Artillery, Heavy)</characteristic>
                     <characteristic name="Move" typeId="893e-2d76-8f04-44e5">-</characteristic>
                     <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">-</characteristic>
                     <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
@@ -10300,7 +10347,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                         <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
                         <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
                         <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
-                        <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Barrage, Large Blast (5&quot;), Pinning, Rending (6+)</characteristic>
+                        <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Ordnance 1, Barrage, Large Blast (5&quot;), Pinning, Rending (5+), Brutal (2)</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -10314,7 +10361,12 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <infoLink id="8b46-e709-1ff1-1022" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
                     <infoLink id="923a-6fa0-d14b-cb17" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
                       <modifiers>
-                        <modifier type="set" field="name" value="Rending (6+)"/>
+                        <modifier type="set" field="name" value="Rending (5+)"/>
+                      </modifiers>
+                    </infoLink>
+                    <infoLink id="4c59-e351-014b-f1a1" name="Brutal (X)" hidden="false" targetId="5079-1fec-d32b-8b84" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Brutal (2)"/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -10712,7 +10764,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             <characteristic name="Front" typeId="0ef8-a648-01d0-08ee">14</characteristic>
             <characteristic name="Side" typeId="f150-c0dc-c192-9cb3">13</characteristic>
             <characteristic name="Rear" typeId="8d4e-2aea-fffc-d556">12</characteristic>
-            <characteristic name="HP" typeId="a76c-83b1-602f-9e62">9</characteristic>
+            <characteristic name="HP" typeId="a76c-83b1-602f-9e62">12</characteristic>
             <characteristic name="Transport Capacity" typeId="0c90-79e2-f768-e547">-</characteristic>
             <characteristic name="Access Points" typeId="e217-1b1e-9494-3e3e">-</characteristic>
           </characteristics>
@@ -11167,6 +11219,9 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </costs>
                 </entryLink>
                 <entryLink id="4bdb-22e5-ea96-f338" name="Boarding Shield" hidden="false" collective="false" import="true" targetId="0c0f-f751-cc4e-4951" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="add" value="9231-183c-b97b-63f9" field="category" scope="e6d5-9f6a-b62b-c477"/>
+                  </modifiers>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
@@ -12299,7 +12354,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
           <characteristics>
             <characteristic name="Description" typeId="347e-ee4a-764f-6be3">A unit that includes at least one model with a Militia standard adds +1 to the Wounds score used to decide if they win a Combat in the Assault phase and gains the Stubborn special rule.
 
-A unit that includes at least one model with a Militia Standard gains the Line Sub-type for as long as that model is part of the unit.”</characteristic>
+A unit that includes at least one model with a Militia Standard gains the Line Sub-type for as long as that model is part of the unit.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -13854,7 +13909,7 @@ A unit that includes at least one model with a Militia Standard gains the Line 
         </profile>
         <profile id="f1d1-0416-6f3b-7aef" name="Praetor Launcher - Foehammer Munitions" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
           <characteristics>
-            <characteristic name="Range" typeId="95ba-cda7-b831-6066">72"</characteristic>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">12" - 72"</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 12, Guided Fire, Breaching (5+), Ignores Cover</characteristic>
@@ -24398,7 +24453,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
           </costs>
         </selectionEntry>
-        <selectionEntry id="c607-4d27-5698-4a45" name="Blessed Arms (AotO)" hidden="true" collective="false" import="true" type="upgrade">
+        <selectionEntry id="c607-4d27-5698-4a45" name="Blessed Arms: Arc Rifles (AotO)" hidden="true" collective="false" import="true" type="upgrade">
           <modifiers>
             <modifier type="set" field="hidden" value="false">
               <conditionGroups>
@@ -24422,7 +24477,34 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1540-d7eb-83b4-3a90" type="max"/>
           </constraints>
           <costs>
-            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="45"/>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="5dee-8cfe-70a8-c720" name="Blessed Arms: Las-locks (AotO)" hidden="true" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b4f0-1668-4106-7bd1" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f749-e923-c2b4-2c91" type="max"/>
+          </constraints>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </costs>
         </selectionEntry>
         <selectionEntry id="93fc-3457-77eb-1d73" name="Power Pack (Kinfolk Helots)" hidden="false" collective="false" import="true" type="upgrade">
@@ -25413,7 +25495,7 @@ If a Kelaino Sky-Talon suffers the Crash and Burn damage result whilst it is car
       <description>When deployed onto the battlefield (either at the start of the battle or when arriving from Reserves) all models in a unit with this Special Rule must be placed within unit coherency, but afterwards operate independently and are not treated as a single unit. Once a unit with this Special Rule has separated, each model counts as its own unit for the purposes of Units Destroyed or similar rules.</description>
     </rule>
     <rule name="Psychic Mastery (X)" hidden="false" id="b681-e411-9f28-4836">
-      <description>A model with this Special Rule may cast an amount of Psychic Powers per phase, up to the number indicated in brackets, in spite of the normal limitations on doing so. Note that a Psychic Power counted as a Shooting Attack counts as a single power for the purposes of this Special Rule.</description>
+      <description>A model with this Special Rule may cast an amount of Psychic Powers per phase, up to the number indicated in brackets, in spite of the normal limitations on doing so. Note that a Psychic Power counted as a Shooting Attack counts as a single power for the purposes of this Special Rule, and that this Special Rule does not allow a model to cast the same power multiple times per phase.</description>
     </rule>
     <rule name="Regenerating Horror" hidden="false" id="8580-66fe-ef69-f282">
       <description>Any model with this Special Rule and a Wounds Characteristic which suffers an Unsaved Wound with the Instant Death Special Rule is not immediately removed as a casualty, but instead loses 3 Wounds instead of 1 for each Unsaved Wound with the Instant Death Special Rule inflicted upon it.</description>
@@ -25476,6 +25558,9 @@ A model with this Special Rule may not join a unit containing any models with th
     </rule>
     <rule id="6f2c-de58-3e8b-3310" name="Household Retinue" page="204" hidden="false">
       <description>This unit may be selected as a Retinue for an Imperialis Militia Force Commander.</description>
+    </rule>
+    <rule id="823a-8e3c-4c92-2942" name="Close-Quarters Boarding Protocol" page="127" hidden="false">
+      <description>A unit with this Special Rule may be chosen as part of a detachment using the Zone Mortalis Engagement Force Organisation Chart despite having more than 15 models. However, this unit cannot be expanded above its starting size.</description>
     </rule>
   </sharedRules>
   <catalogueLinks>

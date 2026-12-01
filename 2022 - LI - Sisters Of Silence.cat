@@ -840,6 +840,107 @@
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
+                <entryLink id="44ce-80f5-3d19-06e6" name="Hand Flamer" hidden="false" collective="false" import="true" targetId="e337-adf4-a11f-0280" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Hand Flamer">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="242a-f8b0-21dc-b14a" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2b6a-8c79-a025-3b73" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="3d48-1306-670b-b368" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="242a-f8b0-21dc-b14a" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                </entryLink>
+                <entryLink id="dc95-71c2-2a65-4ed7" name="Needle Pistol" hidden="false" collective="false" import="true" targetId="fdd4-06c7-4608-b07f" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Needle Pistol">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="242a-f8b0-21dc-b14a" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7584-48a6-e7fa-63c8" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="7c44-d8e4-6767-203d" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="242a-f8b0-21dc-b14a" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="525b-cae8-c709-a8ac" name="Plasma Pistol" hidden="false" collective="false" import="true" targetId="717f-cf0a-1593-4bd8" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Plasma Pistol">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="242a-f8b0-21dc-b14a" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="35a3-c13a-9533-aeb8" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="72c9-ec89-e94a-1e20" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="242a-f8b0-21dc-b14a" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="44d8-7edc-1e04-be22" name="Archaeotech Pistol" hidden="false" collective="false" import="true" targetId="c22a-ed4d-af68-bf00" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Archaeotech Pistol">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="242a-f8b0-21dc-b14a" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e6fe-a7cd-4abd-0a0f" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="75a5-4309-67aa-9983" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="242a-f8b0-21dc-b14a" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="e4ea-0dcf-667c-14a9" name="2) Weapon 2" hidden="false" collective="false" import="true" defaultSelectionEntryId="e26f-47fb-d98a-7b69">
@@ -963,6 +1064,240 @@
                         <modifier type="set" field="hidden" value="true">
                           <conditions>
                             <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="242a-f8b0-21dc-b14a" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="2d04-7994-4821-07c9" name="Power Axe" hidden="false" collective="false" import="true" targetId="c066-2ace-f68c-e440" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Power Axe">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9b27-746a-0e2e-962d" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="c3ed-a369-dd32-5f2a" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="e59e-e8d0-6258-c852" name="Power Lance" hidden="false" collective="false" import="true" targetId="a4c8-c8ff-87f2-1ac9" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Power Lance">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2107-caf6-67f1-b153" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="b425-fc4b-559f-5797" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="6e06-d2cb-71a6-d43a" name="Power Maul" hidden="false" collective="false" import="true" targetId="0df4-c67e-cf64-82e0" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Power Maul">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c20e-7a99-2407-039e" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="ba1e-096a-8d83-6dc9" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="546a-2a27-63da-4a64" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Power Sword">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d3c5-e376-95e1-e14a" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="2cf4-9169-9fe4-4a4f" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="d524-06df-97c5-804b" name="Charnabal Glaive" hidden="false" collective="false" import="true" targetId="c07c-35e6-4616-ef25" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Charnabal Glaive">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3211-7c7b-e308-cc28" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="ca83-928b-4c41-92d7" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="fabe-5a5b-03f0-da51" name="Proteus Neuro-lash" hidden="false" collective="false" import="true" targetId="4d36-dac5-86a1-46cc" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Proteus Neuro-lash">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fbbd-54b4-97e3-fa57" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="49d8-221c-cb77-6d03" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="14f4-43a8-c1a4-86ea" name="Charnabal Sabre" hidden="false" collective="false" import="true" targetId="30c2-57eb-5bbe-be0b" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Charnabal Sabre">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6e83-38bc-9d6d-04d1" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="0d7b-9d17-4bbb-914d" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="32e6-0107-4d8c-c6aa" name="Charnabal Tabar" hidden="false" collective="false" import="true" targetId="4611-c33e-f360-7246" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Charnabal Tabar">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="68cb-bb19-0497-ca37" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="ec84-897d-208c-d0ac" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="b970-602d-8e57-e161" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Paragon Blade">
+                      <conditions>
+                        <condition field="selections" scope="6be2-d4b9-2a64-f164" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4eed-336c-da8e-b323" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="7f08-e9a5-8ef3-f51f" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="6be2-d4b9-2a64-f164" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="302c-f277-671c-512c" type="equalTo"/>
                           </conditions>
                         </modifier>
                       </modifiers>
@@ -1754,7 +2089,7 @@
           <profiles>
             <profile id="715c-8943-4b28-4923" name="Silent Fury" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
               <characteristics>
-                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Character, Light, Skirmish, Anathema)</characteristic>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Character, Light, Skirmish, Antigrav, Anathema)</characteristic>
                 <characteristic name="Move" typeId="893e-2d76-8f04-44e5">18</characteristic>
                 <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
                 <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
@@ -2350,110 +2685,6 @@
         <categoryLink id="5526-deb2-d4aa-dff7" name="Anathema Sub-type" hidden="false" targetId="7e5d-d73e-8ff4-7345" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="63c8-c778-befe-4cb5" name="The entire unit may exchange their Vratine bolters for:" hidden="false" collective="false" import="true" defaultSelectionEntryId="129a-c1a9-4c42-49c2">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c532-dc0a-182a-b57c" type="max"/>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="82cf-0de9-a9c2-814a" type="min"/>
-          </constraints>
-          <selectionEntries>
-            <selectionEntry id="ed01-9d1d-6827-68bc" name="Two Pistols (default Bolt Pistols)" hidden="false" collective="false" import="true" type="upgrade">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8f7c-9941-e2d1-00b4" type="max"/>
-              </constraints>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-              </costs>
-            </selectionEntry>
-          </selectionEntries>
-          <entryLinks>
-            <entryLink id="9094-b7f2-a68e-dc3a" name="Assault Needler" hidden="false" collective="false" import="true" targetId="e017-f671-bcf1-0179" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="f611-cb6b-d269-2dcf" name="Flamer" hidden="false" collective="false" import="true" targetId="9f41-82e2-90f6-973a" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="2cc0-f036-4545-8565" name="Power Axe" hidden="false" collective="false" import="true" targetId="c066-2ace-f68c-e440" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="181f-1c11-f7ed-1942" name="Power Maul" hidden="false" collective="false" import="true" targetId="0df4-c67e-cf64-82e0" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="2f90-3c24-59e8-4a25" name="Power Lance" hidden="false" collective="false" import="true" targetId="a4c8-c8ff-87f2-1ac9" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="31a1-b9e1-2fd9-a7c5" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="f9bb-0d1b-2fcc-8031" name="Charnabal Glaive" hidden="false" collective="false" import="true" targetId="c07c-35e6-4616-ef25" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="74f6-2aa1-4a52-57c8" name="Charnabal Sabre" hidden="false" collective="false" import="true" targetId="30c2-57eb-5bbe-be0b" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="fb22-cfd0-73c4-7877" name="Charnabal Tabar" hidden="false" collective="false" import="true" targetId="4611-c33e-f360-7246" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="129a-c1a9-4c42-49c2" name="Vratine Bolter" hidden="false" collective="false" import="true" targetId="b48a-f5cb-983d-3832" type="selectionEntry">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0dfe-c54d-977a-dcd5" type="max"/>
-              </constraints>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
         <selectionEntryGroup id="eb84-e14a-dc5b-9bcd" name="Questora" hidden="false" collective="false" import="true" defaultSelectionEntryId="687d-f5f7-0bf4-a89f">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6363-347a-80a0-a798" type="min"/>
@@ -2465,61 +2696,56 @@
             </rule>
           </rules>
           <selectionEntries>
-            <selectionEntry id="687d-f5f7-0bf4-a89f" name="1) Questora w/ Unit option" hidden="false" collective="false" import="true" type="model">
+            <selectionEntry id="687d-f5f7-0bf4-a89f" name="1) Questora" hidden="false" collective="false" import="true" type="model">
               <modifiers>
                 <modifier type="set" field="name" value="Questora w/ Charnabal Sabre">
                   <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="30c2-57eb-5bbe-be0b" type="equalTo"/>
+                    <condition field="selections" scope="687d-f5f7-0bf4-a89f" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="30c2-57eb-5bbe-be0b" type="equalTo"/>
                   </conditions>
                 </modifier>
                 <modifier type="set" field="name" value="Questora w/ Power Axe">
                   <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c066-2ace-f68c-e440" type="equalTo"/>
+                    <condition field="selections" scope="687d-f5f7-0bf4-a89f" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c066-2ace-f68c-e440" type="equalTo"/>
                   </conditions>
                 </modifier>
                 <modifier type="set" field="name" value="Questora w/ Vratine Bolter">
                   <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b48a-f5cb-983d-3832" type="equalTo"/>
+                    <condition field="selections" scope="687d-f5f7-0bf4-a89f" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b48a-f5cb-983d-3832" type="equalTo"/>
                   </conditions>
                 </modifier>
                 <modifier type="set" field="name" value="Questora w/ Power Lance">
                   <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a4c8-c8ff-87f2-1ac9" type="equalTo"/>
+                    <condition field="selections" scope="687d-f5f7-0bf4-a89f" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a4c8-c8ff-87f2-1ac9" type="equalTo"/>
                   </conditions>
                 </modifier>
                 <modifier type="set" field="name" value="Questora w/ Charnabal Tabar">
                   <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4611-c33e-f360-7246" type="equalTo"/>
+                    <condition field="selections" scope="687d-f5f7-0bf4-a89f" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4611-c33e-f360-7246" type="equalTo"/>
                   </conditions>
                 </modifier>
                 <modifier type="set" field="name" value="Questora w/ Assault Needler">
                   <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e017-f671-bcf1-0179" type="equalTo"/>
+                    <condition field="selections" scope="687d-f5f7-0bf4-a89f" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e017-f671-bcf1-0179" type="equalTo"/>
                   </conditions>
                 </modifier>
                 <modifier type="set" field="name" value="Questora w/ Charnabal Glaive">
                   <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c07c-35e6-4616-ef25" type="equalTo"/>
+                    <condition field="selections" scope="687d-f5f7-0bf4-a89f" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c07c-35e6-4616-ef25" type="equalTo"/>
                   </conditions>
                 </modifier>
                 <modifier type="set" field="name" value="Questora w/ Power Sword">
                   <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a3cd-aa97-a148-2309" type="equalTo"/>
+                    <condition field="selections" scope="687d-f5f7-0bf4-a89f" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a3cd-aa97-a148-2309" type="equalTo"/>
                   </conditions>
                 </modifier>
                 <modifier type="set" field="name" value="Questora w/ Power Maul">
                   <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="0df4-c67e-cf64-82e0" type="equalTo"/>
+                    <condition field="selections" scope="687d-f5f7-0bf4-a89f" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="0df4-c67e-cf64-82e0" type="equalTo"/>
                   </conditions>
                 </modifier>
                 <modifier type="set" field="name" value="Questora w/ Flamer">
                   <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9f41-82e2-90f6-973a" type="equalTo"/>
-                  </conditions>
-                </modifier>
-                <modifier type="set" field="hidden" value="true">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="ed01-9d1d-6827-68bc" type="equalTo"/>
+                    <condition field="selections" scope="687d-f5f7-0bf4-a89f" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9f41-82e2-90f6-973a" type="equalTo"/>
                   </conditions>
                 </modifier>
               </modifiers>
@@ -2565,6 +2791,66 @@
                 <infoLink id="1df0-8be1-1f79-b7c0" name="Retinue" hidden="false" targetId="6b79-ac44-4d89-2124" type="rule"/>
                 <infoLink id="5d6c-dd41-ae42-edf3" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
               </infoLinks>
+              <selectionEntryGroups>
+                <selectionEntryGroup id="63c8-c778-befe-4cb5" name="May exchange their Vratine bolter for one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="129a-c1a9-4c42-49c2">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c532-dc0a-182a-b57c" type="max"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="82cf-0de9-a9c2-814a" type="min"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="9094-b7f2-a68e-dc3a" name="Assault Needler" hidden="false" collective="false" import="true" targetId="e017-f671-bcf1-0179" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="f611-cb6b-d269-2dcf" name="Flamer" hidden="false" collective="false" import="true" targetId="9f41-82e2-90f6-973a" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="2cc0-f036-4545-8565" name="Power Axe" hidden="false" collective="false" import="true" targetId="c066-2ace-f68c-e440" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="181f-1c11-f7ed-1942" name="Power Maul" hidden="false" collective="false" import="true" targetId="0df4-c67e-cf64-82e0" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="2f90-3c24-59e8-4a25" name="Power Lance" hidden="false" collective="false" import="true" targetId="a4c8-c8ff-87f2-1ac9" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="31a1-b9e1-2fd9-a7c5" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="f9bb-0d1b-2fcc-8031" name="Charnabal Glaive" hidden="false" collective="false" import="true" targetId="c07c-35e6-4616-ef25" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="74f6-2aa1-4a52-57c8" name="Charnabal Sabre" hidden="false" collective="false" import="true" targetId="30c2-57eb-5bbe-be0b" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="fb22-cfd0-73c4-7877" name="Charnabal Tabar" hidden="false" collective="false" import="true" targetId="4611-c33e-f360-7246" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="129a-c1a9-4c42-49c2" name="Vratine Bolter" hidden="false" collective="false" import="true" targetId="b48a-f5cb-983d-3832" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0dfe-c54d-977a-dcd5" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
               <entryLinks>
                 <entryLink id="e386-c8b0-8d48-9daf" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="4fd8-9e1f-ae28-3004" type="selectionEntry">
                   <constraints>
@@ -2603,13 +2889,6 @@
               </categoryLinks>
             </selectionEntry>
             <selectionEntry id="ab3d-ff19-d1d7-5aee" name="1) Questora w/ Pistols" hidden="false" collective="false" import="true" type="model">
-              <modifiers>
-                <modifier type="set" field="hidden" value="true">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ed01-9d1d-6827-68bc" type="equalTo"/>
-                  </conditions>
-                </modifier>
-              </modifiers>
               <constraints>
                 <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="185e-b4cd-9ca0-db2b" type="max"/>
               </constraints>
@@ -2734,13 +3013,6 @@
               </categoryLinks>
             </selectionEntry>
             <selectionEntry id="ee7c-6dad-729c-2139" name="2) Questora w/ Options" hidden="false" collective="false" import="true" type="model">
-              <modifiers>
-                <modifier type="set" field="hidden" value="true">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="ed01-9d1d-6827-68bc" type="equalTo"/>
-                  </conditions>
-                </modifier>
-              </modifiers>
               <constraints>
                 <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8ba8-996c-d2ae-cc55" type="max"/>
               </constraints>
@@ -4184,7 +4456,7 @@
         <categoryLink id="c81b-2a93-d091-3f92" name="Light Sub-type" hidden="false" targetId="bff2-ae16-74a8-8712" primary="false"/>
         <categoryLink id="a8ad-9b44-f397-f115" name="Line Sub-type" hidden="false" targetId="6399-5c65-7833-1025" primary="false"/>
         <categoryLink id="d300-24f4-6452-4ad4" name="Anathema Sub-type" hidden="false" targetId="7e5d-d73e-8ff4-7345" primary="false"/>
-        <categoryLink id="2e13-4669-f5a8-771a" name="Silent Sisterhood (Chamber of Oblivion)" hidden="false" targetId="a7e3-4559-7267-8bf6" primary="false"/>
+        <categoryLink id="2e13-4669-f5a8-771a" name="Silent Sisterhood (Chamber of Vigilance)" hidden="false" targetId="b6d7-6924-37fb-dd32" primary="false"/>
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="cc46-771e-9470-f9e9" name="Vigilator Mistress" hidden="false" collective="false" import="true" type="model">
@@ -4722,7 +4994,7 @@
                 <entryLink id="2d50-9e7a-dea2-5788" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry"/>
                 <entryLink id="3594-9ff8-50e4-f721" name="Execution Blade" hidden="false" collective="false" import="true" targetId="adc6-3519-204d-2921" type="selectionEntry">
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -5008,7 +5280,7 @@
                 <infoLink id="a119-a66d-364e-dabb" name="Cyber Caiman" targetId="c82e-5a60-81e3-ce3b" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
               </costs>
               <entryLinks>
                 <entryLink import="true" name="Execution Blade" hidden="false" type="selectionEntry" id="494e-9730-210c-1a02" targetId="b902-5e27-e3ec-18ca">
@@ -5037,7 +5309,7 @@
                 <infoLink id="1948-674a-38d9-e6d3" name="Cyber Felidae" targetId="fa66-ffb8-0dad-a440" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
               </costs>
               <entryLinks>
                 <entryLink import="true" name="Execution Blade" hidden="false" type="selectionEntry" id="c408-aebd-32d9-ecd6" targetId="b902-5e27-e3ec-18ca">
@@ -5066,7 +5338,7 @@
                 <infoLink id="402e-4691-6c14-e47b" name="Cyber Mastiff" targetId="e45b-ea6f-ab43-210c" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
               </costs>
               <entryLinks>
                 <entryLink import="true" name="Execution Blade" hidden="false" type="selectionEntry" id="79f4-a961-88dc-e10c" targetId="b902-5e27-e3ec-18ca">
@@ -5095,7 +5367,7 @@
                 <infoLink id="d43b-9a71-dc7b-f9f9" name="Cyber Raptor" targetId="c73f-4494-0dec-e5ee" type="profile"/>
               </infoLinks>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
               </costs>
               <entryLinks>
                 <entryLink import="true" name="Execution Blade" hidden="false" type="selectionEntry" id="2cdf-bfdc-56e3-a77c" targetId="b902-5e27-e3ec-18ca">
@@ -6934,15 +7206,15 @@ In addition, any model equipped with an Erinyes Jetbike sets its Movement Chara
         <categoryLink id="529d-3432-2c61-6c5a" name="Transport Sub-type" hidden="false" targetId="7b0a-a743-a8da-3a39" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="e5ea-5a84-b7d2-eadd" name="1) Hull (Front) Mounted Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="1962-701d-5052-32ab">
+        <selectionEntryGroup id="e5ea-5a84-b7d2-eadd" name="1) Hull (Front) Mounted Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="dbf6-e4ef-fd88-cadb">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d34e-7fa7-b921-fb5c" type="min"/>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d732-3008-0d8e-c711" type="max"/>
           </constraints>
           <entryLinks>
-            <entryLink id="4249-7465-c325-e974" name="Multi-Melta" hidden="false" collective="false" import="true" targetId="9332-3834-cf3a-56b4" type="selectionEntry">
+            <entryLink import="true" name="Hellion Heavy Cannon Array" hidden="false" id="dbf6-e4ef-fd88-cadb" type="selectionEntry" targetId="a17e-c567-c602-892e">
               <modifiers>
-                <modifier type="set" value="Hull (Front) Mounted multi-melta" field="name"/>
+                <modifier type="set" value="Hull (Front) Mounted Hellion Heavy Cannon Array" field="name"/>
               </modifiers>
             </entryLink>
             <entryLink import="true" name="Gravis Melta Cannon" hidden="false" id="3c13-f761-ad42-ebf5" type="selectionEntry" targetId="ef6c-f656-171a-03e1">
@@ -7103,7 +7375,7 @@ In addition, any model equipped with an Erinyes Jetbike sets its Movement Chara
             <infoLink id="5723-b67b-9c61-4c71" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
           </infoLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup id="212f-b3d9-ce1b-7664" name="1) Melee Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="3785-36e1-67cc-e4fe">
+            <selectionEntryGroup id="212f-b3d9-ce1b-7664" name="1) Weapon 1" hidden="false" collective="false" import="true" defaultSelectionEntryId="3785-36e1-67cc-e4fe">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d498-1991-0083-fea4" type="max"/>
               </constraints>
@@ -7339,9 +7611,92 @@ In addition, any model equipped with an Erinyes Jetbike sets its Movement Chara
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
+                <entryLink id="f112-d53f-8136-f3c6" name="Hand Flamer" hidden="false" collective="false" import="true" targetId="e337-adf4-a11f-0280" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Hand Flamer">
+                      <conditions>
+                        <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="72cc-351b-909a-9129" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d32c-c85b-9553-c336" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="1f58-c6c4-6f9e-fb99" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="72cc-351b-909a-9129" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                </entryLink>
+                <entryLink id="b877-398c-d2dd-adce" name="Needle Pistol" hidden="false" collective="false" import="true" targetId="fdd4-06c7-4608-b07f" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Needle Pistol">
+                      <conditions>
+                        <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="72cc-351b-909a-9129" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1f32-b00b-bb8b-877c" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="bc02-fe13-c0e0-cd13" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="72cc-351b-909a-9129" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="72d5-6052-20ff-6c31" name="Plasma Pistol" hidden="false" collective="false" import="true" targetId="717f-cf0a-1593-4bd8" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Plasma Pistol">
+                      <conditions>
+                        <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="72cc-351b-909a-9129" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e6d9-1a25-52b0-6fc8" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="0b9d-5d27-a8ad-76fe" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="72cc-351b-909a-9129" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="0593-de03-0fa0-4ab1" name="Archaeotech Pistol" hidden="false" collective="false" import="true" targetId="c22a-ed4d-af68-bf00" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="39b4-f98b-e7fd-ed50" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="8dd9-c968-38a1-7dcf" name="2) Ranged Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="6ad1-0048-0f7c-df8b">
+            <selectionEntryGroup id="8dd9-c968-38a1-7dcf" name="2) Weapon 2" hidden="false" collective="false" import="true" defaultSelectionEntryId="6ad1-0048-0f7c-df8b">
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="825b-68a7-27ed-70c3" type="max"/>
               </constraints>
@@ -7450,6 +7805,214 @@ In addition, any model equipped with an Erinyes Jetbike sets its Movement Chara
                   </constraints>
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="7ee1-3925-4ce7-30ae" name="Power Axe" hidden="false" collective="false" import="true" targetId="c066-2ace-f68c-e440" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Power Axe">
+                      <conditions>
+                        <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dfac-2fe4-aee6-ced1" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="b478-9242-3019-6171" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="78a8-cbe0-8a38-91fe" name="Power Lance" hidden="false" collective="false" import="true" targetId="a4c8-c8ff-87f2-1ac9" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Power Lance">
+                      <conditions>
+                        <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a859-a1f7-416d-cf53" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="b792-bd01-13d8-36b7" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="e8fc-523f-e72a-2b8c" name="Power Maul" hidden="false" collective="false" import="true" targetId="0df4-c67e-cf64-82e0" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Power Maul">
+                      <conditions>
+                        <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0c0a-a921-32be-5468" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="dccf-f539-2bd7-81d3" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="4285-311a-36b2-16e8" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Power Sword">
+                      <conditions>
+                        <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dde2-c9c5-b5bd-9c08" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="d514-3e21-38fb-3249" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="eb60-0ee4-dccd-d366" name="Charnabal Glaive" hidden="false" collective="false" import="true" targetId="c07c-35e6-4616-ef25" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Charnabal Glaive">
+                      <conditions>
+                        <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b673-9ba1-33be-2ed8" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="4ec7-4fad-d4eb-699e" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="3bc4-cafe-12bd-ff7a" name="Proteus Neuro-lash" hidden="false" collective="false" import="true" targetId="4d36-dac5-86a1-46cc" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Proteus Neuro-lash">
+                      <conditions>
+                        <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e7a6-2349-e724-196d" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="b0b1-02af-9afe-7ab5" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="18ba-62c0-8039-e05a" name="Charnabal Sabre" hidden="false" collective="false" import="true" targetId="30c2-57eb-5bbe-be0b" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Charnabal Sabre">
+                      <conditions>
+                        <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2f00-e661-2042-289f" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="1692-d440-fbb3-b564" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="4ca4-1519-58e7-5a3c" name="Charnabal Tabar" hidden="false" collective="false" import="true" targetId="4611-c33e-f360-7246" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Master-crafted Charnabal Tabar">
+                      <conditions>
+                        <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0307-6ff5-081f-d68c" type="max"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink id="8af1-82a8-7558-83cc" name="Master-crafted" hidden="false" targetId="6de0-55b0-bf21-48b9" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="hidden" value="true">
+                          <conditions>
+                            <condition field="selections" scope="a46b-9c18-a39f-0ca8" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2104-864a-02fa-f9da" type="equalTo"/>
+                          </conditions>
+                        </modifier>
+                      </modifiers>
+                    </infoLink>
+                  </infoLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -7869,12 +8432,7 @@ In addition, any model equipped with an Erinyes Jetbike sets its Movement Chara
                 </selectionEntryGroup>
               </selectionEntryGroups>
               <entryLinks>
-                <entryLink id="5b45-adfb-af67-bbca" name="Vratine Armour" hidden="false" collective="false" import="true" targetId="91c6-82e2-3c3e-fe76" type="selectionEntry">
-                  <constraints>
-                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d073-a30c-a29c-cc62" type="max"/>
-                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c914-68b0-e44d-c340" type="min"/>
-                  </constraints>
-                </entryLink>
+                <entryLink import="true" name="Artificer Armour" hidden="false" id="a38c-bdf6-b636-913c" type="selectionEntry" targetId="583e-62cb-53f1-f952"/>
                 <entryLink id="a548-192f-125c-562c" name="Voidsheen Cloak" hidden="false" collective="false" import="true" targetId="9449-eb87-30c1-43c0" type="selectionEntry">
                   <constraints>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b824-5372-80c3-77eb" type="max"/>

@@ -7324,7 +7324,7 @@
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">18&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">4</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">5</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 2, Harrower, Breachint (6+)</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 2, Harrower, Breaching (6+)</characteristic>
           </characteristics>
         </profile>
         <profile id="4c5f-0d5f-5423-fc0f" name="Harrower" hidden="false" typeId="b46c-270c-d29e-f0ff" typeName="Ability">
