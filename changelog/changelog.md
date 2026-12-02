@@ -182,6 +182,7 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[Pallas Attack Speeder Squadron]`: no longer counts each Pallas model as a separate unit
   - `[Legio Custodes]` Custodes vehicle units now carry the `[Vehicle Unit:]` category, so vehicles are counted once per unit
   - `[Coronus Grav-carrier]`: as a Dedicated Transport it is now hidden for Custodian Guard, Sentinel Guard and Sagittarum Guard Squads of more than 6 models (Transport Capacity 18, Bulky (3))
+  - `[Mechanicum]` `[Skitarii Unit Sub-Type]`: the Skitarii limit is now unlimited with a Skitarii HQ (Sicarian Clademaster or Skitarii Centurius) instead of showing a maximum of 100
 - **Imperialis Militia**:
   - `[IM - Command Cadre]`: Militia Lieutenant BS no longer goes above 4 with Legacy of the Great Crusade
   - `[IM - Rogue Psyker]`: Force weapons removed from the pistol exchange

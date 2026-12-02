@@ -133,7 +133,7 @@ declare Charges as normal regardless of any Shooting Attacks made in the same tu
             <repeat childId="0e88-0a7e-b04c-d6c3" field="selections" includeChildSelections="true" repeats="1" roundUp="false" scope="force" shared="true" value="1"/>
           </repeats>
         </modifier>
-        <modifier field="ae6a-3cce-04ff-a4f6" type="set" value="100">
+        <modifier field="ae6a-3cce-04ff-a4f6" type="set" value="-1">
           <conditions>
             <condition childId="6c45-e6e0-74fb-6b9d" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
           </conditions>
