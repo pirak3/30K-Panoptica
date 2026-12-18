@@ -61,14 +61,14 @@
         <categoryLink id="9a96-bf4b-af79-395a" name="Allegiance:" hidden="false" targetId="e90d-e5a8-f42d-da84" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="83e5-d5f8-7d98-4c9d" name="IM - Force Commander" hidden="false" collective="false" import="false" targetId="aa19-eda7-e81e-9868" type="selectionEntry">
+    <entryLink id="83e5-d5f8-7d98-4c9d" name="Force Commander" hidden="false" collective="false" import="false" targetId="aa19-eda7-e81e-9868" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="edca-4045-c7b8-8722" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="2781-27ba-9156-0753" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
         <categoryLink id="3557-09ac-2957-8b34" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="e34a-7eb9-2025-b2c5" name="IM - Discipline Master Cadre" hidden="false" collective="false" import="false" targetId="9ead-c344-29c6-43aa" type="selectionEntry">
+    <entryLink id="e34a-7eb9-2025-b2c5" name="Discipline Master Cadre" hidden="false" collective="false" import="false" targetId="9ead-c344-29c6-43aa" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditionGroups>
@@ -86,7 +86,7 @@
         <categoryLink id="6731-195b-b6ef-3b16" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="f98c-1bc5-80c1-1630" name="IM - Rogue Psyker" hidden="true" collective="false" import="false" targetId="5fd6-8371-e5e5-7f0f" type="selectionEntry">
+    <entryLink id="f98c-1bc5-80c1-1630" name="Rogue Psyker" hidden="true" collective="false" import="false" targetId="5fd6-8371-e5e5-7f0f" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditionGroups>
@@ -103,7 +103,7 @@
         <categoryLink id="4371-0ca0-6365-bb11" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="ec7c-fc7c-6fc7-5547" name="IM - Command Cadre" hidden="false" collective="false" import="false" targetId="b179-24bb-a4b0-3eb4" type="selectionEntry">
+    <entryLink id="ec7c-fc7c-6fc7-5547" name="Command Cadre" hidden="false" collective="false" import="false" targetId="b179-24bb-a4b0-3eb4" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditionGroups>
@@ -120,7 +120,7 @@
         <categoryLink id="7aa8-f1a5-1797-fa25" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="8e6c-5309-5d14-3883" name="IM - Infantry Squad" hidden="false" collective="false" import="false" targetId="b4a8-0824-b604-3277" type="selectionEntry">
+    <entryLink id="8e6c-5309-5d14-3883" name="Infantry Squad" hidden="false" collective="false" import="false" targetId="b4a8-0824-b604-3277" type="selectionEntry">
       <modifiers>
         <modifier type="remove" field="category" value="8f42-a824-fb5f-8fea">
           <conditionGroups>
@@ -138,7 +138,7 @@
         <categoryLink id="32d7-380a-3ef4-f929" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="fc24-a2e8-66c8-ccf2" name="IM - Levy Squad" hidden="false" collective="false" import="false" targetId="1ff9-d83a-2a15-8815" type="selectionEntry">
+    <entryLink id="fc24-a2e8-66c8-ccf2" name="Levy Squad" hidden="false" collective="false" import="false" targetId="1ff9-d83a-2a15-8815" type="selectionEntry">
       <modifiers>
         <modifier type="remove" field="category" value="8f42-a824-fb5f-8fea">
           <conditionGroups>
@@ -156,7 +156,7 @@
         <categoryLink id="30cb-17ba-6fad-04bc" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="c96b-175c-3119-025f" name="IM - Grenadier Squad" hidden="false" collective="false" import="false" targetId="c201-6fbc-a792-0509" type="selectionEntry">
+    <entryLink id="c96b-175c-3119-025f" name="Grenadier Squad" hidden="false" collective="false" import="false" targetId="c201-6fbc-a792-0509" type="selectionEntry">
       <modifiers>
         <modifier type="add" field="category" value="8f42-a824-fb5f-8fea">
           <conditionGroups>
@@ -183,13 +183,13 @@
         <categoryLink id="21e3-0a32-7c80-32f3" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="c6ce-6efe-316d-8a99" name="IM - Fire Support Squad" hidden="false" collective="false" import="false" targetId="3f92-41db-02f5-d0cd" type="selectionEntry">
+    <entryLink id="c6ce-6efe-316d-8a99" name="Fire Support Squad" hidden="false" collective="false" import="false" targetId="3f92-41db-02f5-d0cd" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="5dcb-b81f-abb1-094c" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="82f2-f006-84cb-bd20" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="489d-ddd5-565d-659e" name="IM - Reconnaissance Squad" hidden="false" collective="false" import="false" targetId="6a90-6dc5-1e0b-9eaf" type="selectionEntry">
+    <entryLink id="489d-ddd5-565d-659e" name="Reconnaissance Squad" hidden="false" collective="false" import="false" targetId="6a90-6dc5-1e0b-9eaf" type="selectionEntry">
       <modifiers>
         <modifier type="add" field="category" value="8f42-a824-fb5f-8fea">
           <conditions>
@@ -202,37 +202,37 @@
         <categoryLink id="0915-da10-e519-d165" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="1c69-43b8-dd54-7cb0" name="IM - Medicae Detachment" hidden="false" collective="false" import="false" targetId="64e6-42ff-959d-02a1" type="selectionEntry">
+    <entryLink id="1c69-43b8-dd54-7cb0" name="Medicae Detachment" hidden="false" collective="false" import="false" targetId="64e6-42ff-959d-02a1" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="7eaa-e280-55f0-90e3" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="9b60-9e5c-040b-76cd" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="0769-58d8-b5e6-2c8d" name="IM - Ogryn Brute Squad" hidden="false" collective="false" import="false" targetId="e6d5-9f6a-b62b-c477" type="selectionEntry">
+    <entryLink id="0769-58d8-b5e6-2c8d" name="Ogryn Brute Squad" hidden="false" collective="false" import="false" targetId="e6d5-9f6a-b62b-c477" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="7ab3-6772-b87b-a387" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="125f-a3a7-f2c3-1e96" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="bd91-feb9-0a20-a55c" name="IM - Field Gun Battery" hidden="false" collective="false" import="false" targetId="69d4-e221-a0cb-e428" type="selectionEntry">
+    <entryLink id="bd91-feb9-0a20-a55c" name="Field Gun Battery" hidden="false" collective="false" import="false" targetId="69d4-e221-a0cb-e428" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="1ca9-75de-6be8-942e" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="87c6-b510-1983-334f" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="be47-b7f2-625b-94f8" name="IM - Arvus Transport" hidden="false" collective="false" import="false" targetId="6b4b-8295-b434-a7d4" type="selectionEntry">
+    <entryLink id="be47-b7f2-625b-94f8" name="Arvus Transport" hidden="false" collective="false" import="false" targetId="6b4b-8295-b434-a7d4" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="aeea-a03d-1d1f-ca2f" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="06d5-8cc9-cc1f-d4d3" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="68fb-6589-6260-a6b6" name="IM - Cargo-8 Hauler Squadron" hidden="false" collective="false" import="false" targetId="866a-ed8e-0c2c-c030" type="selectionEntry">
+    <entryLink id="68fb-6589-6260-a6b6" name="Cargo-8 Hauler Squadron" hidden="false" collective="false" import="false" targetId="866a-ed8e-0c2c-c030" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="c3d3-2cf6-60eb-0400" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="f110-465e-3402-d431" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="e911-ccb2-4ce3-01d6" name="IM - Cavalry Squad" hidden="false" collective="false" import="false" targetId="ffb1-4b4b-b88c-832c" type="selectionEntry">
+    <entryLink id="e911-ccb2-4ce3-01d6" name="Cavalry Squad" hidden="false" collective="false" import="false" targetId="ffb1-4b4b-b88c-832c" type="selectionEntry">
       <modifiers>
         <modifier type="add" field="category" value="d3bb-bdf9-4478-9553">
           <conditions>
@@ -254,37 +254,37 @@
         <categoryLink id="ebb2-5ae2-5949-8018" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="4de9-1451-51a2-1627" name="IM - Beastmasters" hidden="false" collective="false" import="false" targetId="173c-2148-c3ce-9c5c" type="selectionEntry">
+    <entryLink id="4de9-1451-51a2-1627" name="Beastmasters" hidden="false" collective="false" import="false" targetId="173c-2148-c3ce-9c5c" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="dde7-11fc-3a51-06c8" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="6df1-a768-a117-6010" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="40e4-5d89-29b2-b49f" name="IM - Sentinel Squadron" hidden="false" collective="false" import="false" targetId="987d-3f99-2c52-3da4" type="selectionEntry">
+    <entryLink id="40e4-5d89-29b2-b49f" name="Sentinel Squadron" hidden="false" collective="false" import="false" targetId="987d-3f99-2c52-3da4" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="80cf-d97b-424f-924b" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="e79a-48cd-7065-3448" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="50bd-d720-acbd-a7ee" name="IM - Thunderbolt Fighter" hidden="false" collective="false" import="false" targetId="d7d4-da56-01e2-7b38" type="selectionEntry">
+    <entryLink id="50bd-d720-acbd-a7ee" name="Thunderbolt Fighter" hidden="false" collective="false" import="false" targetId="d7d4-da56-01e2-7b38" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="9ffb-8060-1013-9e47" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="20cb-9306-d6aa-6ff2" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="b698-2fac-d94d-bf40" name="IM - Rapier Battery" hidden="false" collective="false" import="false" targetId="fbb6-c597-3edb-1506" type="selectionEntry">
+    <entryLink id="b698-2fac-d94d-bf40" name="Rapier Battery" hidden="false" collective="false" import="false" targetId="fbb6-c597-3edb-1506" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="e42c-6550-8a80-dc03" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="a6f3-de9f-f708-8eb8" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="ce95-16aa-4152-83c5" name="IM - Malcador Heavy Tank" hidden="false" collective="false" import="false" targetId="37f6-34e9-4938-0ff6" type="selectionEntry">
+    <entryLink id="ce95-16aa-4152-83c5" name="Malcador Heavy Tank" hidden="false" collective="false" import="false" targetId="37f6-34e9-4938-0ff6" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="d462-6e61-33e2-64a8" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="6eb0-60b6-0f8d-a18b" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="3acf-9101-eb88-9fb1" name="IM - Leman Russ" hidden="false" collective="false" import="false" targetId="4f35-c44e-4456-31f4" type="selectionEntry">
+    <entryLink id="3acf-9101-eb88-9fb1" name="Leman Russ" hidden="false" collective="false" import="false" targetId="4f35-c44e-4456-31f4" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -304,25 +304,25 @@
         <categoryLink id="af5d-d29f-0415-cd2f" name="Vehicle Unit:" hidden="false" targetId="23eb-0b9e-0857-e965" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="cd09-4199-817a-53b3" name="IM - Heavy Ordnance Battery" hidden="false" collective="false" import="false" targetId="413b-1304-f079-9875" type="selectionEntry">
+    <entryLink id="cd09-4199-817a-53b3" name="Heavy Ordnance Battery" hidden="false" collective="false" import="false" targetId="413b-1304-f079-9875" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="3df5-775b-83aa-01ff" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="da7c-9810-7f78-390c" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="e090-6b04-112a-363a" name="IM - Gorgon Heavy Transporter" hidden="false" collective="false" import="false" targetId="0651-5f5f-43cc-9ca1" type="selectionEntry">
+    <entryLink id="e090-6b04-112a-363a" name="Gorgon Heavy Transporter" hidden="false" collective="false" import="false" targetId="0651-5f5f-43cc-9ca1" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="f2da-da6b-e65a-fd34" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="de34-8380-836e-7aac" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="c2ed-5b56-c0b1-ddf5" name="IM - Baneblade Super-heavy Battle Tank" hidden="false" collective="false" import="false" targetId="ecd4-2b5f-a98a-5093" type="selectionEntry">
+    <entryLink id="c2ed-5b56-c0b1-ddf5" name="Baneblade Super-heavy Battle Tank" hidden="false" collective="false" import="false" targetId="ecd4-2b5f-a98a-5093" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="91a7-5fe4-ac91-3b29" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="b435-056f-aa48-f3a1" name="Lords of War:" hidden="false" targetId="c658-dc6b-727b-c488" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="eb78-29b8-e7bb-7295" name="IM - Cavalry Squad" hidden="true" collective="false" import="false" targetId="ffb1-4b4b-b88c-832c" type="selectionEntry">
+    <entryLink id="eb78-29b8-e7bb-7295" name="Cavalry Squad" hidden="true" collective="false" import="false" targetId="ffb1-4b4b-b88c-832c" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditionGroups>
@@ -344,7 +344,7 @@
         <categoryLink id="c6b4-d14c-c268-8111" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="e2dc-87fa-2c76-eb60" name="IM - Ogryn Brute Squad" hidden="true" collective="false" import="false" targetId="e6d5-9f6a-b62b-c477" type="selectionEntry">
+    <entryLink id="e2dc-87fa-2c76-eb60" name="Ogryn Brute Squad" hidden="true" collective="false" import="false" targetId="e6d5-9f6a-b62b-c477" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditionGroups>
@@ -361,7 +361,7 @@
         <categoryLink id="16ea-3da4-2540-9d42" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="4017-636f-0edf-fc1f" name="IM - Grenadier Squad" hidden="true" collective="false" import="false" targetId="c201-6fbc-a792-0509" type="selectionEntry">
+    <entryLink id="4017-636f-0edf-fc1f" name="Grenadier Squad" hidden="true" collective="false" import="false" targetId="c201-6fbc-a792-0509" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditionGroups>
@@ -378,7 +378,7 @@
         <categoryLink id="b222-9213-415f-a15b" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="3311-49ec-8f04-8706" name="IM - Leman Russ Squadron (Industrial Stronghold)" hidden="true" collective="false" import="false" targetId="a04d-8354-e71b-02f3" type="selectionEntry">
+    <entryLink id="3311-49ec-8f04-8706" name="Leman Russ Squadron (Industrial Stronghold)" hidden="true" collective="false" import="false" targetId="a04d-8354-e71b-02f3" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditions>
@@ -653,7 +653,7 @@
         <categoryLink targetId="58b3-196a-9732-2165" id="def6-c366-c90c-291a" primary="false" name="Rogue Psyker Daemons Restriction"/>
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="IM - Krios Tank Squadron" hidden="false" type="selectionEntry" id="a2a-5b12-d262-89e1" targetId="299e-7ad4-c391-87ac">
+    <entryLink import="true" name="Krios Tank Squadron" hidden="false" type="selectionEntry" id="a2a-5b12-d262-89e1" targetId="299e-7ad4-c391-87ac">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -668,13 +668,13 @@
         <categoryLink targetId="36c3-e85e-97cc-c503" id="702b-bf97-e225-211d" primary="false" name="Unit:"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="579a-bf13-463d-84c8" name="IM - Astropath" hidden="false" collective="false" import="false" targetId="3b3a-6dbb-5f82-d136" type="selectionEntry">
+    <entryLink id="579a-bf13-463d-84c8" name="Astropath" hidden="false" collective="false" import="false" targetId="3b3a-6dbb-5f82-d136" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="7363-93a8-b119-e9b6" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="837b-9bd8-2f6e-0f9a" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="a2d3-6e82-63e9-b0f7" name="IM - Ascendant Rogue Psyker" hidden="true" collective="false" import="false" targetId="72a6-56c6-63ae-2371" type="selectionEntry">
+    <entryLink id="a2d3-6e82-63e9-b0f7" name="Ascendant Rogue Psyker" hidden="true" collective="false" import="false" targetId="72a6-56c6-63ae-2371" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditionGroups>
@@ -694,7 +694,7 @@
         <categoryLink id="8458-939d-449c-23d0" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="1574-8079-24ef-52c4" name="IM - Mounted Command Cadre" hidden="false" collective="false" import="false" targetId="94fd-f991-61bc-0da4" type="selectionEntry">
+    <entryLink id="1574-8079-24ef-52c4" name="Mounted Command Cadre" hidden="false" collective="false" import="false" targetId="94fd-f991-61bc-0da4" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditionGroups>
@@ -711,19 +711,19 @@
         <categoryLink id="3a6c-b349-2b23-0bb3" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="eef9-34b5-950f-9ad7" name="IM - Demagogue Cadre" hidden="false" collective="false" import="false" targetId="32ec-076d-1fe3-768f" type="selectionEntry">
+    <entryLink id="eef9-34b5-950f-9ad7" name="Demagogue Cadre" hidden="false" collective="false" import="false" targetId="32ec-076d-1fe3-768f" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="d21d-c150-6031-8f5a" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="6321-7b31-c124-9522" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="a90d-46f5-febd-af7c" name="IM - Ratling Squad" hidden="false" collective="false" import="false" targetId="6829-27b3-3634-83d9" type="selectionEntry">
+    <entryLink id="a90d-46f5-febd-af7c" name="Ratling Squad" hidden="false" collective="false" import="false" targetId="6829-27b3-3634-83d9" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="b49c-0b4f-66e3-daea" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="e1d0-8897-2c9c-387a" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="d37e-7a18-f1f9-1240" name="IM - Ratling Squad" hidden="true" collective="false" import="false" targetId="6829-27b3-3634-83d9" type="selectionEntry">
+    <entryLink id="d37e-7a18-f1f9-1240" name="Ratling Squad" hidden="true" collective="false" import="false" targetId="6829-27b3-3634-83d9" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditionGroups>
@@ -740,7 +740,7 @@
         <categoryLink id="e057-1eeb-22e7-1ca6" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="3281-5d0e-169d-e6ef" name="IM - Voidjumpers" hidden="true" collective="false" import="false" targetId="b51e-e15f-fef5-c5b1" type="selectionEntry">
+    <entryLink id="3281-5d0e-169d-e6ef" name="Voidjumpers" hidden="true" collective="false" import="false" targetId="b51e-e15f-fef5-c5b1" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditions>
@@ -759,13 +759,13 @@
         <categoryLink id="a531-828d-6af5-e5d7" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="8a97-cbf2-546a-cc19" name="IM - Enginseer Auxilia Detachment" hidden="false" collective="false" import="false" targetId="72e4-9765-24b5-9dd2" type="selectionEntry">
+    <entryLink id="8a97-cbf2-546a-cc19" name="Enginseer Auxilia Detachment" hidden="false" collective="false" import="false" targetId="72e4-9765-24b5-9dd2" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="e6b8-9baf-ce87-b616" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="713e-0eaa-8593-27be" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="1a55-fb1e-285b-86ba" name="IM - Mutated Spawn" hidden="false" collective="false" import="false" targetId="90ed-985f-413a-4a7a" type="selectionEntry">
+    <entryLink id="1a55-fb1e-285b-86ba" name="Mutated Spawn" hidden="false" collective="false" import="false" targetId="90ed-985f-413a-4a7a" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="17e6-853e-6757-1fb2" value="-1">
           <conditions>
@@ -781,26 +781,26 @@
         <categoryLink id="17a7-15da-791d-dede" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="f45d-c59e-f981-5258" name="IM - Hellhound Flame Tank Squadron" hidden="false" collective="false" import="false" targetId="13bd-ce9f-62b9-e8de" type="selectionEntry">
+    <entryLink id="f45d-c59e-f981-5258" name="Hellhound Flame Tank Squadron" hidden="false" collective="false" import="false" targetId="13bd-ce9f-62b9-e8de" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="ed9e-f6f1-fbfc-11af" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="c505-dc0a-b459-b2ff" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="f65b-02c1-8b43-5a38" name="IM - Centaur Combat Tractor Squadron" hidden="false" collective="false" import="false" targetId="608e-0d1a-6153-aa23" type="selectionEntry">
+    <entryLink id="f65b-02c1-8b43-5a38" name="Centaur Combat Tractor Squadron" hidden="false" collective="false" import="false" targetId="608e-0d1a-6153-aa23" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="fa91-b7cf-a01c-e00a" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="e893-03d8-b7cd-45de" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="e2dc-2a56-bde2-2921" name="IM - Salamander Scout Squadron" hidden="false" collective="false" import="false" targetId="998a-05df-16c0-1945" type="selectionEntry">
+    <entryLink id="e2dc-2a56-bde2-2921" name="Salamander Scout Squadron" hidden="false" collective="false" import="false" targetId="998a-05df-16c0-1945" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="8461-d00d-3783-8c7f" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="e0ab-0977-e0df-ec27" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
         <categoryLink id="8483-411c-8d67-974d" name="Vehicle Unit:" hidden="false" targetId="23eb-0b9e-0857-e965" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="c1dc-39b4-a4a4-e30e" name="IM - Pegasus Assault Squadron" hidden="false" collective="false" import="false" targetId="9c5d-fed8-5288-3861" type="selectionEntry">
+    <entryLink id="c1dc-39b4-a4a4-e30e" name="Pegasus Assault Squadron" hidden="false" collective="false" import="false" targetId="9c5d-fed8-5288-3861" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -815,7 +815,7 @@
         <categoryLink id="9b42-f4c9-d3c6-ae86" name="Vehicle Unit:" hidden="false" targetId="23eb-0b9e-0857-e965" primary="false"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="d0ce-bf36-7ee3-90c4" name="IM - Kelaino Squadron" hidden="false" collective="false" import="false" targetId="8d3f-9bf2-d464-1427" type="selectionEntry">
+    <entryLink id="d0ce-bf36-7ee3-90c4" name="Kelaino Squadron" hidden="false" collective="false" import="false" targetId="8d3f-9bf2-d464-1427" type="selectionEntry">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Not available in a Mortalis Assault force organisation chart</comment>
@@ -835,13 +835,13 @@
         <categoryLink id="dd7f-f0c6-8357-4f5e" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="62b0-a135-dc17-c305" name="IM - Kelaino Sky-Talon Squadron" hidden="false" collective="false" import="false" targetId="b0ec-58bf-0c5e-77fd" type="selectionEntry">
+    <entryLink id="62b0-a135-dc17-c305" name="Kelaino Sky-Talon Squadron" hidden="false" collective="false" import="false" targetId="b0ec-58bf-0c5e-77fd" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="bf77-2d40-75bf-2d76" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="04a4-b6a6-2adc-74be" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="cc0c-9791-f2e2-29bd" name="IM - Wolf Rapid Response Section" hidden="false" collective="false" import="false" targetId="a8fe-f0c4-e932-f465" type="selectionEntry">
+    <entryLink id="cc0c-9791-f2e2-29bd" name="Wolf Rapid Response Section" hidden="false" collective="false" import="false" targetId="a8fe-f0c4-e932-f465" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditionGroups>
@@ -858,145 +858,145 @@
         <categoryLink id="7c0f-82be-6ad4-0346" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="3c5e-5be2-2e34-feda" name="IM - Achilles Light Vehicle Squadron" hidden="false" collective="false" import="false" targetId="b24f-5ef4-d268-68fa" type="selectionEntry">
+    <entryLink id="3c5e-5be2-2e34-feda" name="Achilles Light Vehicle Squadron" hidden="false" collective="false" import="false" targetId="b24f-5ef4-d268-68fa" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="89bd-16e6-340a-a9e0" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="07fd-0f79-24e8-9034" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="da2e-e610-3e90-0792" name="IM - Venator Medium Vehicle Squadron" hidden="false" collective="false" import="false" targetId="b9e1-c77f-80b9-38b9" type="selectionEntry">
+    <entryLink id="da2e-e610-3e90-0792" name="Venator Medium Vehicle Squadron" hidden="false" collective="false" import="false" targetId="b9e1-c77f-80b9-38b9" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="befe-2210-efd8-6e07" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="ccb4-436a-9549-b610" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="d877-3932-15f2-011a" name="IM - Carnodon Squadron" hidden="false" collective="false" import="false" targetId="bab9-ae40-c795-1060" type="selectionEntry">
+    <entryLink id="d877-3932-15f2-011a" name="Carnodon Squadron" hidden="false" collective="false" import="false" targetId="bab9-ae40-c795-1060" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="7114-2107-db3b-2837" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="d7fd-10f5-e5a0-a4b2" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="27db-7cee-f8f6-e73c" name="IM - Hades Breaching Drill" hidden="false" collective="false" import="false" targetId="1a38-4226-197a-2b4b" type="selectionEntry">
+    <entryLink id="27db-7cee-f8f6-e73c" name="Hades Breaching Drill" hidden="false" collective="false" import="false" targetId="1a38-4226-197a-2b4b" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="473a-8e6c-4db0-c78b" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="21fd-b862-51ec-d701" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="2de3-4215-cba0-e1bc" name="IM - Greater Mutated Spawn" hidden="false" collective="false" import="false" targetId="4165-b216-bc24-ce03" type="selectionEntry">
+    <entryLink id="2de3-4215-cba0-e1bc" name="Greater Mutated Spawn" hidden="false" collective="false" import="false" targetId="4165-b216-bc24-ce03" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="0a19-5a3d-092b-5b54" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="f79d-27ae-fe24-2066" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="e1bb-0bee-3652-2709" name="IM - Macharius Heavy Tank Squadron" hidden="false" collective="false" import="false" targetId="d497-ba60-f4a9-69f2" type="selectionEntry">
+    <entryLink id="e1bb-0bee-3652-2709" name="Macharius Heavy Tank Squadron" hidden="false" collective="false" import="false" targetId="d497-ba60-f4a9-69f2" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="963d-dc6b-ea7d-bed0" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="1533-2e68-cf05-dc1b" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="d8ef-0fa6-06ab-29c6" name="IM - Sabre Battery" hidden="false" collective="false" import="false" targetId="6e78-eae4-c62f-6e75" type="selectionEntry">
+    <entryLink id="d8ef-0fa6-06ab-29c6" name="Sabre Battery" hidden="false" collective="false" import="false" targetId="6e78-eae4-c62f-6e75" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="925f-926a-62a9-3228" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="f211-d602-afc7-2826" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="5cde-c34f-a078-bc6b" name="IM - Macharius Omega Heavy Tank" hidden="false" collective="false" import="false" targetId="5015-a275-f62a-e24c" type="selectionEntry">
+    <entryLink id="5cde-c34f-a078-bc6b" name="Macharius Omega Heavy Tank" hidden="false" collective="false" import="false" targetId="5015-a275-f62a-e24c" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="f7a2-a376-0be9-6207" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="8413-24c9-bc0c-354b" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="3fff-e4c3-90ab-7d2a" name="IM - Hydra Flak Tank Squadron" hidden="false" collective="false" import="false" targetId="591c-ef32-385f-497f" type="selectionEntry">
+    <entryLink id="3fff-e4c3-90ab-7d2a" name="Hydra Flak Tank Squadron" hidden="false" collective="false" import="false" targetId="591c-ef32-385f-497f" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="5db2-e82a-24a4-6a24" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="618a-c9eb-1686-fd5c" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="1a53-7e14-b950-2c57" name="IM - Minotaur Battery" hidden="false" collective="false" import="false" targetId="a2de-543f-d84f-9dba" type="selectionEntry">
+    <entryLink id="1a53-7e14-b950-2c57" name="Minotaur Battery" hidden="false" collective="false" import="false" targetId="a2de-543f-d84f-9dba" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="cf69-8aa5-a69b-e87d" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="609c-c288-714b-4479" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="6720-43d7-a27d-5777" name="IM - Praetorian Heavy Tank" hidden="false" collective="false" import="false" targetId="a267-e48f-7711-f26f" type="selectionEntry">
+    <entryLink id="6720-43d7-a27d-5777" name="Praetorian Heavy Tank" hidden="false" collective="false" import="false" targetId="a267-e48f-7711-f26f" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="204c-bcba-1e11-07ae" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="639c-c58b-986b-a03d" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="8503-f3b7-a030-d031" name="IM - Malcador Defensor Heavy Tank Squadron" hidden="false" collective="false" import="false" targetId="4e0b-d2aa-ab5c-9ae5" type="selectionEntry">
+    <entryLink id="8503-f3b7-a030-d031" name="Malcador Defensor Heavy Tank Squadron" hidden="false" collective="false" import="false" targetId="4e0b-d2aa-ab5c-9ae5" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="9648-7f77-353d-e178" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="8d24-6abc-fe89-f1a6" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="abf6-e150-94d2-1b56" name="IM - Helios Ordnance Carrier Squadron" hidden="false" collective="false" import="false" targetId="418c-8f3c-1c98-2703" type="selectionEntry">
+    <entryLink id="abf6-e150-94d2-1b56" name="Helios Ordnance Carrier Squadron" hidden="false" collective="false" import="false" targetId="418c-8f3c-1c98-2703" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="89a1-35d7-bc05-a397" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="a65b-da51-3865-02c3" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="4de5-6133-6978-b5b0" name="IM - Artillery Battery" hidden="false" collective="false" import="false" targetId="34b6-fbd5-94f0-e1b0" type="selectionEntry">
+    <entryLink id="4de5-6133-6978-b5b0" name="Artillery Battery" hidden="false" collective="false" import="false" targetId="34b6-fbd5-94f0-e1b0" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="7d20-7940-a410-7dc8" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="250d-24ce-d82c-35f1" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="01d9-746a-817c-babb" name="IM - Manticore Missile Tank Battery" hidden="false" collective="false" import="false" targetId="d022-0139-8094-3ed5" type="selectionEntry">
+    <entryLink id="01d9-746a-817c-babb" name="Manticore Missile Tank Battery" hidden="false" collective="false" import="false" targetId="d022-0139-8094-3ed5" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="2db6-76f3-1b8b-ed62" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="8cf6-b954-7bd6-ab1c" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="323d-de3a-96c1-67b3" name="IM - Goliath Heavy Vehicle Squadron" hidden="false" collective="false" import="false" targetId="467d-d46c-6939-95c5" type="selectionEntry">
+    <entryLink id="323d-de3a-96c1-67b3" name="Goliath Heavy Vehicle Squadron" hidden="false" collective="false" import="false" targetId="467d-d46c-6939-95c5" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="132a-e6e7-1392-23b1" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="794f-bef8-bc64-8daa" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="2f38-3350-ec99-7665" name="IM - Ironcrawler Squadron" hidden="false" collective="false" import="false" targetId="f467-0053-f88a-120c" type="selectionEntry">
+    <entryLink id="2f38-3350-ec99-7665" name="Ironcrawler Squadron" hidden="false" collective="false" import="false" targetId="f467-0053-f88a-120c" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="9516-d659-8f25-9206" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="49dc-f25a-df92-14f3" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="286d-31bf-79ef-cf13" name="IM - Marauder Bomber" hidden="false" collective="false" import="false" targetId="28bf-c20f-dbb1-dfe6" type="selectionEntry">
+    <entryLink id="286d-31bf-79ef-cf13" name="Marauder Bomber" hidden="false" collective="false" import="false" targetId="28bf-c20f-dbb1-dfe6" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="a7ff-0ed8-0c0b-1fec" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="443c-37b2-f8a8-1053" name="Lords of War:" hidden="false" targetId="c658-dc6b-727b-c488" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="d0af-29e4-a6f4-9250" name="IM - Marauder Destroyer" hidden="false" collective="false" import="false" targetId="8424-4059-bd03-2ed5" type="selectionEntry">
+    <entryLink id="d0af-29e4-a6f4-9250" name="Marauder Destroyer" hidden="false" collective="false" import="false" targetId="8424-4059-bd03-2ed5" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="4cc1-f2b4-a29a-f45d" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="4153-a8bf-a366-02c1" name="Lords of War:" hidden="false" targetId="c658-dc6b-727b-c488" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="488e-bb62-7f9d-f0de" name="IM - Praetor Armoured Assault Launcher" hidden="false" collective="false" import="false" targetId="20cc-bbbb-2f8a-5d48" type="selectionEntry">
+    <entryLink id="488e-bb62-7f9d-f0de" name="Praetor Armoured Assault Launcher" hidden="false" collective="false" import="false" targetId="20cc-bbbb-2f8a-5d48" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="7584-98f8-9236-c6a2" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="a6b5-02e8-f7ff-3c1a" name="Lords of War:" hidden="false" targetId="c658-dc6b-727b-c488" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="f26b-c414-4cc3-bbfa" name="IM - Crassus Armoured Assault Transport" hidden="false" collective="false" import="false" targetId="0ea2-0e60-42be-5b76" type="selectionEntry">
+    <entryLink id="f26b-c414-4cc3-bbfa" name="Crassus Armoured Assault Transport" hidden="false" collective="false" import="false" targetId="0ea2-0e60-42be-5b76" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="b53b-42b2-df9b-7673" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="a339-c49d-8059-cc4a" name="Lords of War:" hidden="false" targetId="c658-dc6b-727b-c488" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="7982-f194-6f03-087f" name="IM - Kinfolk Exo-Driller Team" hidden="false" collective="false" import="false" targetId="60f3-7716-504b-d2cd" type="selectionEntry">
+    <entryLink id="7982-f194-6f03-087f" name="Kinfolk Exo-Driller Team" hidden="false" collective="false" import="false" targetId="60f3-7716-504b-d2cd" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="e7db-6123-cd23-ebcb" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="97b1-c7fb-5008-73dc" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="71a3-5957-775c-4d89" name="IM - Ogryn Beastmasters" hidden="false" collective="false" import="false" targetId="7de7-264b-a606-e7f3" type="selectionEntry">
+    <entryLink id="71a3-5957-775c-4d89" name="Ogryn Beastmasters" hidden="false" collective="false" import="false" targetId="7de7-264b-a606-e7f3" type="selectionEntry">
       <categoryLinks>
         <categoryLink id="5ee9-44b9-f134-c625" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="46a5-9421-a451-b5c8" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
       </categoryLinks>
     </entryLink>
-    <entryLink id="b4d6-8d0d-b49a-9ccb" name="IM - Ogryn Beastmasters" hidden="true" collective="false" import="false" targetId="7de7-264b-a606-e7f3" type="selectionEntry">
+    <entryLink id="b4d6-8d0d-b49a-9ccb" name="Ogryn Beastmasters" hidden="true" collective="false" import="false" targetId="7de7-264b-a606-e7f3" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="false">
           <conditionGroups>
@@ -1015,7 +1015,7 @@
     </entryLink>
   </entryLinks>
   <sharedSelectionEntries>
-    <selectionEntry id="aa19-eda7-e81e-9868" name="IM - Force Commander" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="aa19-eda7-e81e-9868" name="Force Commander" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <selectionEntries>
         <selectionEntry id="b79a-6c4b-cea3-6732" name="1) Force Commander" hidden="false" collective="false" import="true" type="model">
           <modifiers>
@@ -1706,8 +1706,8 @@ Unless noted, the effects of any rules featured in the Provenance’s descriptio
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7264-5558-8905-18ad" type="max"/>
           </constraints>
           <entryLinks>
-            <entryLink id="a550-1780-2c45-b77f" name="IM - Command Cadre" hidden="false" collective="false" import="true" targetId="b179-24bb-a4b0-3eb4" type="selectionEntry"/>
-            <entryLink id="e08b-bb11-2ce0-54f3" name="IM - Mounted Command Cadre" hidden="false" collective="false" import="true" targetId="94fd-f991-61bc-0da4" type="selectionEntry"/>
+            <entryLink id="a550-1780-2c45-b77f" name="Command Cadre" hidden="false" collective="false" import="true" targetId="b179-24bb-a4b0-3eb4" type="selectionEntry"/>
+            <entryLink id="e08b-bb11-2ce0-54f3" name="Mounted Command Cadre" hidden="false" collective="false" import="true" targetId="94fd-f991-61bc-0da4" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -1718,7 +1718,7 @@ Unless noted, the effects of any rules featured in the Provenance’s descriptio
         <categoryLink name="SA or IM Unit" hidden="false" id="d890-6760-a8c1-f0e4" targetId="4aca-2849-7f41-0200" primary="false"/>
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry id="64e6-42ff-959d-02a1" name="IM - Medicae Detachment" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="64e6-42ff-959d-02a1" name="Medicae Detachment" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="SA or IM Unit" hidden="false" id="cf46-a352-12a9-3bd8" targetId="4aca-2849-7f41-0200" primary="false"/>
       </categoryLinks>
@@ -2193,7 +2193,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="4"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="9ead-c344-29c6-43aa" name="IM - Discipline Master Cadre" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="9ead-c344-29c6-43aa" name="Discipline Master Cadre" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="ba2e-8166-a724-49db" name="Militia Unit Sub-type" hidden="false" targetId="66b2-c457-4d5e-8041" primary="false"/>
         <categoryLink name="SA or IM Unit" hidden="false" id="719d-165d-868e-acef" targetId="4aca-2849-7f41-0200" primary="false"/>
@@ -2587,7 +2587,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="b179-24bb-a4b0-3eb4" name="IM - Command Cadre" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="b179-24bb-a4b0-3eb4" name="Command Cadre" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="2249-4571-3bca-3d15" name="Feel No Pain (X)" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
           <modifiers>
@@ -3520,7 +3520,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="027b-54b0-7647-72ed" name="IM - Hades Breaching Drill" hidden="false" collective="false" import="true" targetId="1a38-4226-197a-2b4b" type="selectionEntry">
+            <entryLink id="027b-54b0-7647-72ed" name="Hades Breaching Drill" hidden="false" collective="false" import="true" targetId="1a38-4226-197a-2b4b" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -3529,7 +3529,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="b46b-4b5a-853b-3a74" name="IM - Goliath Heavy Vehicle Squadron" hidden="false" collective="false" import="true" targetId="467d-d46c-6939-95c5" type="selectionEntry">
+            <entryLink id="b46b-4b5a-853b-3a74" name="Goliath Heavy Vehicle Squadron" hidden="false" collective="false" import="true" targetId="467d-d46c-6939-95c5" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -3560,7 +3560,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="13"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="b4a8-0824-b604-3277" name="IM - Infantry Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="b4a8-0824-b604-3277" name="Infantry Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="2035-e100-fb21-d53a" name="Militia Unit Sub-type" hidden="false" targetId="66b2-c457-4d5e-8041" primary="false"/>
       </categoryLinks>
@@ -4357,7 +4357,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="1ff9-d83a-2a15-8815" name="IM - Levy Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="1ff9-d83a-2a15-8815" name="Levy Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="3c9f-1c42-611f-999c" name="Militia Unit Sub-type" hidden="false" targetId="66b2-c457-4d5e-8041" primary="false"/>
       </categoryLinks>
@@ -5084,7 +5084,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="c201-6fbc-a792-0509" name="IM - Grenadier Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="c201-6fbc-a792-0509" name="Grenadier Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="0a28-2b4c-520e-8d97" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule">
           <modifiers>
@@ -6001,7 +6001,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="0b49-1871-4d58-495e" name="IM - Hades Breaching Drill" hidden="false" collective="false" import="true" targetId="1a38-4226-197a-2b4b" type="selectionEntry">
+            <entryLink id="0b49-1871-4d58-495e" name="Hades Breaching Drill" hidden="false" collective="false" import="true" targetId="1a38-4226-197a-2b4b" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -6010,7 +6010,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink id="3f56-f9c2-0064-4514" name="IM - Goliath Heavy Vehicle Squadron" hidden="false" collective="false" import="true" targetId="467d-d46c-6939-95c5" type="selectionEntry">
+            <entryLink id="3f56-f9c2-0064-4514" name="Goliath Heavy Vehicle Squadron" hidden="false" collective="false" import="true" targetId="467d-d46c-6939-95c5" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
                   <conditions>
@@ -6047,7 +6047,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="21"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="3f92-41db-02f5-d0cd" name="IM - Fire Support Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3f92-41db-02f5-d0cd" name="Fire Support Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="a0bd-bf62-1424-15f3" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
           <modifiers>
@@ -6508,7 +6508,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="6a90-6dc5-1e0b-9eaf" name="IM - Reconnaissance Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="6a90-6dc5-1e0b-9eaf" name="Reconnaissance Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="0b13-e404-3a2e-1a86" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule">
           <modifiers>
@@ -6969,7 +6969,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="69d4-e221-a0cb-e428" name="IM - Field Gun Battery" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="69d4-e221-a0cb-e428" name="Field Gun Battery" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="b4f0-2854-3bad-3b9d" name="Feel No Pain (X)" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
           <modifiers>
@@ -7256,7 +7256,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="6b4b-8295-b434-a7d4" name="IM - Arvus Transport" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="6b4b-8295-b434-a7d4" name="Arvus Transport" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -7381,7 +7381,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="866a-ed8e-0c2c-c030" name="IM - Cargo-8 Hauler Squadron" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="866a-ed8e-0c2c-c030" name="Cargo-8 Hauler Squadron" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -7571,7 +7571,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="ffb1-4b4b-b88c-832c" name="IM - Cavalry Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="ffb1-4b4b-b88c-832c" name="Cavalry Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="0b05-02b9-3e1e-d061" name="Slow and Purposeful" hidden="false" targetId="d69a-cfb3-db43-32c5" type="rule">
           <modifiers>
@@ -8245,7 +8245,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="18"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="173c-2148-c3ce-9c5c" name="IM - Beastmasters" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="173c-2148-c3ce-9c5c" name="Beastmasters" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <selectionEntryGroups>
         <selectionEntryGroup id="bde6-309c-ecbe-8a2e" name="2) War Beasts" hidden="false" collective="false" import="true">
           <modifiers>
@@ -9163,7 +9163,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <entryLink import="true" name="Provenance Options" hidden="false" id="d424-2660-1a6e-ae95" collective="false" targetId="5fb4-282e-7957-1492" type="selectionEntryGroup"/>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry id="987d-3f99-2c52-3da4" name="IM - Sentinel Squadron" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="987d-3f99-2c52-3da4" name="Sentinel Squadron" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="8ddc-34ec-2e49-d605" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
         <categoryLink id="3fe5-3a52-1b7a-a0fe" name="Militia Unit Sub-type" hidden="false" targetId="66b2-c457-4d5e-8041" primary="false"/>
@@ -9373,7 +9373,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="d7d4-da56-01e2-7b38" name="IM - Thunderbolt Fighter" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="d7d4-da56-01e2-7b38" name="Thunderbolt Fighter" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -9469,7 +9469,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         </rule>
       </rules>
     </selectionEntry>
-    <selectionEntry id="fbb6-c597-3edb-1506" name="IM - Rapier Battery" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="fbb6-c597-3edb-1506" name="Rapier Battery" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <selectionEntries>
         <selectionEntry id="0f40-258b-c404-87ab" name="1) Rapier Battery" hidden="false" collective="false" import="true" type="model">
           <modifiers>
@@ -9765,7 +9765,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <categoryLink name="SA or IM Unit" hidden="false" id="8112-4e4b-d684-1d04" targetId="4aca-2849-7f41-0200" primary="false"/>
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry id="37f6-34e9-4938-0ff6" name="IM - Malcador Heavy Tank" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="37f6-34e9-4938-0ff6" name="Malcador Heavy Tank" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -9979,7 +9979,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="4f35-c44e-4456-31f4" name="IM - Leman Russ" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="4f35-c44e-4456-31f4" name="Leman Russ" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -10183,7 +10183,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="120"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="413b-1304-f079-9875" name="IM - Heavy Ordnance Battery" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="413b-1304-f079-9875" name="Heavy Ordnance Battery" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <selectionEntryGroups>
         <selectionEntryGroup id="6d6c-1876-d699-e60b" name="Gun Carrages" hidden="false" collective="false" import="true" defaultSelectionEntryId="5c2f-c8b4-babf-3290">
           <modifiers>
@@ -10544,7 +10544,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         </infoLink>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry id="0651-5f5f-43cc-9ca1" name="IM - Gorgon Heavy Transporter" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="0651-5f5f-43cc-9ca1" name="Gorgon Heavy Transporter" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -10554,7 +10554,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         </modifier>
       </modifiers>
       <profiles>
-        <profile id="6556-3594-ad88-8594" name="IM - Gorgon Heavy Transporter" publicationId="48c2-d023-0069-001a" page="37" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle">
+        <profile id="6556-3594-ad88-8594" name="Gorgon Heavy Transporter" publicationId="48c2-d023-0069-001a" page="37" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle">
           <characteristics>
             <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle (Third-line, Super-heavy, Transport)</characteristic>
             <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">8</characteristic>
@@ -10746,7 +10746,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <infoLink name="Assault Vehicle" id="1b60-2815-e260-93dd" hidden="false" type="rule" targetId="aa61-11f6-2bb5-7c0e"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry id="ecd4-2b5f-a98a-5093" name="IM - Baneblade Super-heavy Battle Tank" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="ecd4-2b5f-a98a-5093" name="Baneblade Super-heavy Battle Tank" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -10992,7 +10992,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="400"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="e6d5-9f6a-b62b-c477" name="IM - Ogryn Brute Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="e6d5-9f6a-b62b-c477" name="Ogryn Brute Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="add" field="category" value="8f42-a824-fb5f-8fea">
           <conditions>
@@ -11872,7 +11872,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="5fd6-8371-e5e5-7f0f" name="IM - Rogue Psyker" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="5fd6-8371-e5e5-7f0f" name="Rogue Psyker" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="0e99-08f5-7d3c-ec17" name="Slow and Purposeful" hidden="false" targetId="d69a-cfb3-db43-32c5" type="rule">
           <modifiers>
@@ -12887,7 +12887,7 @@ A unit that includes at least one model with a Militia Standard gains the Line 
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="175"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="a04d-8354-e71b-02f3" name="IM - Leman Russ Squadron (Industrial Stronghold)" hidden="false" collective="false" import="true" type="upgrade">
+    <selectionEntry id="a04d-8354-e71b-02f3" name="Leman Russ Squadron (Industrial Stronghold)" hidden="false" collective="false" import="true" type="upgrade">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -12901,7 +12901,7 @@ A unit that includes at least one model with a Militia Standard gains the Line 
         <categoryLink id="a7d0-218e-0bbb-816d" name="Industrial Stronghold - Leman Russ Squadron" hidden="false" targetId="76cd-5c38-ceac-a2b4" primary="false"/>
       </categoryLinks>
       <entryLinks>
-        <entryLink id="1280-40d0-c89a-08d7" name="IM - Leman Russ" hidden="false" collective="false" import="true" targetId="4f35-c44e-4456-31f4" type="selectionEntry">
+        <entryLink id="1280-40d0-c89a-08d7" name="Leman Russ" hidden="false" collective="false" import="true" targetId="4f35-c44e-4456-31f4" type="selectionEntry">
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="164c-7dfd-ee83-f619" type="min"/>
             <constraint field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="788a-82cb-6d73-a6f0" type="max"/>
@@ -13409,7 +13409,7 @@ A unit that includes at least one model with a Militia Standard gains the Line 
         <categoryLink targetId="cdaa-645b-fda7-8556" id="c450-86c5-9e4c-f82d" primary="false" name="Third-line Unit Sub-type"/>
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="IM - Krios Tank Squadron" hidden="false" id="299e-7ad4-c391-87ac">
+    <selectionEntry type="upgrade" import="true" name="Krios Tank Squadron" hidden="false" id="299e-7ad4-c391-87ac">
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Militia Krios" hidden="false" id="7ca9-9eae-7f93-79fa" defaultAmount="1">
           <infoLinks>
@@ -14229,7 +14229,7 @@ A model with this Special Rule may not activate its Towing Cable if it moves Fla
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="3b3a-6dbb-5f82-d136" name="IM - Astropath" page="202" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="3b3a-6dbb-5f82-d136" name="Astropath" page="202" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="4f4f-d97d-3428-e60f" name="Slow and Purposeful" hidden="false" targetId="d69a-cfb3-db43-32c5" type="rule">
           <modifiers>
@@ -14441,7 +14441,7 @@ A model with this Special Rule may not activate its Towing Cable if it moves Fla
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="72a6-56c6-63ae-2371" name="IM - Ascendant Rogue Psyker" page="203" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="72a6-56c6-63ae-2371" name="Ascendant Rogue Psyker" page="203" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="20eb-1eac-9f56-2152" name="Slow and Purposeful" hidden="false" targetId="d69a-cfb3-db43-32c5" type="rule">
           <modifiers>
@@ -14960,7 +14960,7 @@ A model with this Special Rule may not activate its Towing Cable if it moves Fla
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="94fd-f991-61bc-0da4" name="IM - Mounted Command Cadre" page="204" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="94fd-f991-61bc-0da4" name="Mounted Command Cadre" page="204" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="2f6f-72f8-1a42-c424" name="Feel No Pain (X)" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
           <modifiers>
@@ -15713,7 +15713,7 @@ A model with this Special Rule may not activate its Towing Cable if it moves Fla
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="-5"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="32ec-076d-1fe3-768f" name="IM - Demagogue Cadre" page="208" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="32ec-076d-1fe3-768f" name="Demagogue Cadre" page="208" hidden="false" collective="false" import="true" type="unit">
       <selectionEntries>
         <selectionEntry id="dfbb-2fbf-ef3f-041a" name="Demagogue" hidden="false" collective="false" import="true" type="model">
           <modifiers>
@@ -16138,7 +16138,7 @@ A model with this Special Rule may not activate its Towing Cable if it moves Fla
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="6829-27b3-3634-83d9" name="IM - Ratling Squad" page="209" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="6829-27b3-3634-83d9" name="Ratling Squad" page="209" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="c827-52a8-58bc-5041" name="Scout" hidden="false" targetId="aacf-9a7e-982d-b793" type="rule"/>
         <infoLink id="6d0e-1a59-c41c-ba1f" name="Infiltrate" hidden="false" targetId="0e32-5b92-a95a-8464" type="rule"/>
@@ -16351,7 +16351,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="b51e-e15f-fef5-c5b1" name="IM - Voidjumpers" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="b51e-e15f-fef5-c5b1" name="Voidjumpers" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="53ab-5d60-425a-f82a" name="Provenance (X)" hidden="false" targetId="e626-c3b1-e724-c6fc" type="rule">
           <modifiers>
@@ -17379,7 +17379,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="65"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="72e4-9765-24b5-9dd2" name="IM - Enginseer Auxilia Detachment" page="210" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="72e4-9765-24b5-9dd2" name="Enginseer Auxilia Detachment" page="210" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="42b5-68d6-d742-b8f2" name="Feel No Pain (X)" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
           <modifiers>
@@ -17771,7 +17771,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <categoryLink name="SA or IM Unit" hidden="false" id="d10a-da95-9e8c-3294" targetId="4aca-2849-7f41-0200" primary="false"/>
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry id="90ed-985f-413a-4a7a" name="IM - Mutated Spawn" page="229" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="90ed-985f-413a-4a7a" name="Mutated Spawn" page="229" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -17855,7 +17855,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="13bd-ce9f-62b9-e8de" name="IM - Hellhound Flame Tank Squadron" page="230" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="13bd-ce9f-62b9-e8de" name="Hellhound Flame Tank Squadron" page="230" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -18030,7 +18030,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="608e-0d1a-6153-aa23" name="IM - Centaur Combat Tractor Squadron" page="231" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="608e-0d1a-6153-aa23" name="Centaur Combat Tractor Squadron" page="231" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -18195,7 +18195,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="998a-05df-16c0-1945" name="IM - Salamander Scout Squadron" page="232" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="998a-05df-16c0-1945" name="Salamander Scout Squadron" page="232" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -18384,7 +18384,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="9c5d-fed8-5288-3861" name="IM - Pegasus Assault Squadron" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="9c5d-fed8-5288-3861" name="Pegasus Assault Squadron" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -18541,7 +18541,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="8d3f-9bf2-d464-1427" name="IM - Kelaino Squadron" hidden="false" collective="false" import="true" type="unit" page="234">
+    <selectionEntry id="8d3f-9bf2-d464-1427" name="Kelaino Squadron" hidden="false" collective="false" import="true" type="unit" page="234">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -18691,7 +18691,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="b0ec-58bf-0c5e-77fd" name="IM - Kelaino Sky-Talon Squadron" hidden="false" collective="false" import="true" type="unit" page="235">
+    <selectionEntry id="b0ec-58bf-0c5e-77fd" name="Kelaino Sky-Talon Squadron" hidden="false" collective="false" import="true" type="unit" page="235">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -18852,7 +18852,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="a8fe-f0c4-e932-f465" name="IM - Wolf Rapid Response Section" page="236" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="a8fe-f0c4-e932-f465" name="Wolf Rapid Response Section" page="236" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="d262-84c5-4d49-0996" name="Feel No Pain (X)" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
           <modifiers>
@@ -19594,7 +19594,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="b24f-5ef4-d268-68fa" name="IM - Achilles Light Vehicle Squadron" page="237" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="b24f-5ef4-d268-68fa" name="Achilles Light Vehicle Squadron" page="237" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -19791,7 +19791,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="b9e1-c77f-80b9-38b9" name="IM - Venator Medium Vehicle Squadron" page="238" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="b9e1-c77f-80b9-38b9" name="Venator Medium Vehicle Squadron" page="238" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -20113,7 +20113,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="bab9-ae40-c795-1060" name="IM - Carnodon Squadron" page="239" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="bab9-ae40-c795-1060" name="Carnodon Squadron" page="239" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -20446,7 +20446,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="1a38-4226-197a-2b4b" name="IM - Hades Breaching Drill" hidden="false" collective="false" import="true" type="unit" page="240">
+    <selectionEntry id="1a38-4226-197a-2b4b" name="Hades Breaching Drill" hidden="false" collective="false" import="true" type="unit" page="240">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
@@ -20521,7 +20521,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="65"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="4165-b216-bc24-ce03" name="IM - Greater Mutated Spawn" page="244" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="4165-b216-bc24-ce03" name="Greater Mutated Spawn" page="244" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <comment>Provenance (Tainted Flesh): only in a Traitor detachment with the Tainted Flesh Provenance</comment>
@@ -20608,7 +20608,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="d497-ba60-f4a9-69f2" name="IM - Macharius Heavy Tank Squadron" page="246" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="d497-ba60-f4a9-69f2" name="Macharius Heavy Tank Squadron" page="246" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -20906,7 +20906,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="6e78-eae4-c62f-6e75" name="IM - Sabre Battery" page="245" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="6e78-eae4-c62f-6e75" name="Sabre Battery" page="245" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="9745-ba61-402a-4181" name="Immobile" hidden="false" targetId="a37b-25ee-9b14-12fa" type="rule"/>
         <infoLink id="1028-0ba8-c346-2824" name="Feel No Pain (X)" hidden="false" targetId="ec46-ff29-32e0-c2aa" type="rule">
@@ -21100,7 +21100,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="5015-a275-f62a-e24c" name="IM - Macharius Omega Heavy Tank" page="247" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="5015-a275-f62a-e24c" name="Macharius Omega Heavy Tank" page="247" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -21296,7 +21296,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="591c-ef32-385f-497f" name="IM - Hydra Flak Tank Squadron" page="251" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="591c-ef32-385f-497f" name="Hydra Flak Tank Squadron" page="251" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -21421,7 +21421,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="a2de-543f-d84f-9dba" name="IM - Minotaur Battery" page="249" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="a2de-543f-d84f-9dba" name="Minotaur Battery" page="249" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -21541,7 +21541,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="a267-e48f-7711-f26f" name="IM - Praetorian Heavy Tank" page="250" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="a267-e48f-7711-f26f" name="Praetorian Heavy Tank" page="250" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -21837,7 +21837,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="4e0b-d2aa-ab5c-9ae5" name="IM - Malcador Defensor Heavy Tank Squadron" page="248" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="4e0b-d2aa-ab5c-9ae5" name="Malcador Defensor Heavy Tank Squadron" page="248" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -22043,7 +22043,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="418c-8f3c-1c98-2703" name="IM - Helios Ordnance Carrier Squadron" page="253" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="418c-8f3c-1c98-2703" name="Helios Ordnance Carrier Squadron" page="253" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -22229,7 +22229,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="34b6-fbd5-94f0-e1b0" name="IM - Artillery Battery" page="256" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="34b6-fbd5-94f0-e1b0" name="Artillery Battery" page="256" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -22369,7 +22369,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="d022-0139-8094-3ed5" name="IM - Manticore Missile Tank Battery" page="252" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="d022-0139-8094-3ed5" name="Manticore Missile Tank Battery" page="252" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -22488,7 +22488,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="467d-d46c-6939-95c5" name="IM - Goliath Heavy Vehicle Squadron" page="254" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="467d-d46c-6939-95c5" name="Goliath Heavy Vehicle Squadron" page="254" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -22777,7 +22777,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="f467-0053-f88a-120c" name="IM - Ironcrawler Squadron" page="255" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="f467-0053-f88a-120c" name="Ironcrawler Squadron" page="255" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -23224,7 +23224,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="28bf-c20f-dbb1-dfe6" name="IM - Marauder Bomber" page="260" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="28bf-c20f-dbb1-dfe6" name="Marauder Bomber" page="260" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -23332,7 +23332,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="385"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="8424-4059-bd03-2ed5" name="IM - Marauder Destroyer" page="261" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="8424-4059-bd03-2ed5" name="Marauder Destroyer" page="261" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -23455,7 +23455,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="370"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="20cc-bbbb-2f8a-5d48" name="IM - Praetor Armoured Assault Launcher" page="262" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="20cc-bbbb-2f8a-5d48" name="Praetor Armoured Assault Launcher" page="262" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -23567,7 +23567,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="385"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="0ea2-0e60-42be-5b76" name="IM - Crassus Armoured Assault Transport" page="263" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="0ea2-0e60-42be-5b76" name="Crassus Armoured Assault Transport" page="263" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" value="true" field="hidden">
           <comment>Centurion Game Mode: no Vehicles other than the allowed transports</comment>
@@ -23726,7 +23726,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="60f3-7716-504b-d2cd" name="IM - Kinfolk Exo-Driller Team" page="211" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="60f3-7716-504b-d2cd" name="Kinfolk Exo-Driller Team" page="211" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <comment>Provenance (Kinfolk Helots): only in a detachment with the Kinfolk Helots Provenance</comment>
@@ -23930,7 +23930,7 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry id="7de7-264b-a606-e7f3" name="IM - Ogryn Beastmasters" page="212" hidden="false" collective="false" import="true" type="unit">
+    <selectionEntry id="7de7-264b-a606-e7f3" name="Ogryn Beastmasters" page="212" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
         <infoLink id="b147-e10b-cc26-acd8" name="Slow and Purposeful" hidden="false" targetId="d69a-cfb3-db43-32c5" type="rule">
           <modifiers>
