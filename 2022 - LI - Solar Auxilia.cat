@@ -1596,6 +1596,18 @@
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
                   </costs>
                 </entryLink>
+                <entryLink id="fe5a-c6ed-d634-d9ab" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup">
+                  <modifiers>
+                    <modifier type="set" field="2c73-c243-164b-61de" value="0">
+                      <conditions>
+                        <condition field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2ab9-0e45-405e-056b" type="atLeast"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2c73-c243-164b-61de" type="max"/>
+                  </constraints>
+                </entryLink>
                 <entryLink id="007d-ff5d-083a-f546" name="Charnabal Weapon" hidden="false" collective="false" import="true" targetId="e749-ba9b-bb76-a7d9" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="name" value="Master-Crafted Charnabal Weapon">
@@ -1663,6 +1675,18 @@
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
                   </costs>
+                </entryLink>
+                <entryLink id="aba3-1e77-7747-16de" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup">
+                  <modifiers>
+                    <modifier type="set" field="4804-4c8b-172b-6c3f" value="0">
+                      <conditions>
+                        <condition field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2ab9-0e45-405e-056b" type="atLeast"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4804-4c8b-172b-6c3f" type="max"/>
+                  </constraints>
                 </entryLink>
                 <entryLink id="506a-61e7-02e4-b9d2" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
                   <modifiers>
@@ -11230,12 +11254,12 @@ While at least one model with a Command Vox is present on the battlefield and n
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
-                <entryLink id="3388-068b-9209-4592" name="Gravis Lascannon" hidden="false" collective="false" import="true" targetId="1fe0-7c96-5200-0e39" type="selectionEntry">
+                <entryLink id="3388-068b-9209-4592" name="Gravis Heavy Lascannon" hidden="false" collective="false" import="true" targetId="f7d7-1b6a-8c59-b901" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                   <modifiers>
-                    <modifier type="set" value="Twin-Linked Gravis Lascannon" field="name"/>
+                    <modifier type="set" value="Twin-Linked Gravis Heavy Lascannon" field="name"/>
                   </modifiers>
                   <infoLinks>
                     <infoLink name="Twin-linked" id="fc35-3798-557c-b896" hidden="false" type="rule" targetId="8542-ee9d-e2fa-52fe"/>
@@ -13329,7 +13353,7 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
                 </entryLink>
                 <entryLink id="120b-e5ac-6dfc-aed7" name="Hunter-Killer Missile" hidden="false" collective="false" import="true" targetId="1bf8-72f8-c331-6900" type="selectionEntry">
                   <modifiers>
-                    <modifier type="set" field="name" value="Hull (Front) Mounted hunter-killer missile"/>
+                    <modifier type="set" field="name" value="Hull (Rear) Mounted hunter-killer missile"/>
                   </modifiers>
                   <constraints>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a153-39e5-ec1f-597f" type="max"/>
@@ -13342,9 +13366,9 @@ If a Weapon Destroyed result is repaired, that weapon may not be used to attack 
             </selectionEntryGroup>
           </selectionEntryGroups>
           <entryLinks>
-            <entryLink id="7e5e-e884-86c6-16e7" name="Earthshaker cannon" hidden="false" collective="false" import="true" targetId="cc2e-df5f-1778-29d8" type="selectionEntry">
+            <entryLink id="7e5e-e884-86c6-16e7" name="Earthshaker Battery" hidden="false" collective="false" import="true" targetId="fffa-bf79-adda-9a21" type="selectionEntry">
               <modifiers>
-                <modifier type="set" field="name" value="Hull Centreline (Rear) Mounted twin-linked Earthshaker cannon"/>
+                <modifier type="set" field="name" value="Centreline (Rear) Mounted Earthshaker Battery"/>
               </modifiers>
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4bd0-da2f-cfc6-1ef9" type="min"/>
@@ -16072,24 +16096,6 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
             <modifier type="set" field="name" value="Armourbane (Melee)"/>
           </modifiers>
         </infoLink>
-      </infoLinks>
-      <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-      </costs>
-    </selectionEntry>
-    <selectionEntry id="f7d7-1b6a-8c59-b901" name="Gravis Heavy Lascannon" hidden="false" collective="false" import="true" type="upgrade">
-      <profiles>
-        <profile id="b0a3-6081-d54f-c54f" name="Gravis Heavy Lascannon" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <characteristics>
-            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48"</characteristic>
-            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Sunder</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <infoLinks>
-        <infoLink id="5181-4a87-c251-b441" name="Sunder" hidden="false" targetId="20e2-75cf-bc16-cd8f" type="rule"/>
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
@@ -18962,14 +18968,24 @@ In addition, a model with a Psi-Jammer and any unit they have joined gains the A
             <entryLink id="234f-db4c-aa5b-54a7" name="Bayonet" hidden="false" collective="false" import="true" targetId="6904-6936-d6ca-a0eb" type="selectionEntry">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
-                  <conditions>
-                    <condition field="selections" scope="dbdb-066b-0f5a-20c1" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="15f9-817e-275b-c13d" type="equalTo"/>
-                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="dbdb-066b-0f5a-20c1" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="15f9-817e-275b-c13d" type="equalTo"/>
+                        <condition field="selections" scope="dbdb-066b-0f5a-20c1" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="376e-c5d6-99c3-49c9" type="equalTo"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
                 </modifier>
                 <modifier type="set" field="fc78-010a-e19f-1b2f" value="0">
-                  <conditions>
-                    <condition field="selections" scope="dbdb-066b-0f5a-20c1" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="15f9-817e-275b-c13d" type="equalTo"/>
-                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="dbdb-066b-0f5a-20c1" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="15f9-817e-275b-c13d" type="equalTo"/>
+                        <condition field="selections" scope="dbdb-066b-0f5a-20c1" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="376e-c5d6-99c3-49c9" type="equalTo"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
                 </modifier>
               </modifiers>
               <constraints>
@@ -27635,9 +27651,6 @@ In addition, models with this Special Rule may re-roll all failed Shrouded Damag
     </rule>
     <rule id="e43e-24b3-20a5-0ecd" name="Battle Psyker" hidden="false">
       <description>An Auxilia Battle Psyker may select a single Core Psychic Discipline from the following list: Biomancy, Divination, Pyromancy, Telekinesis, Telepathy, Thaumaturgy (see the Horus Heresy: Age of Darkness Core Rulebook, page 322).</description>
-    </rule>
-    <rule id="d487-f0fd-c286-5e73" name="Crew-Served Weapon" hidden="false">
-      <description>A model with this Special Rule may Embark on models with the Transport Unit Sub-Type and Infantry Transport Special Rule, contrary to the restriction on models with the Bulky (X) Special Rule rule, but still must take into account their size due to the Bulky (X) Special Rule.</description>
     </rule>
     <rule id="8833-8852-b765-8a6f" name="Emplaced Position" hidden="false">
       <description>A unit that includes any models with this Special Rule may only make the Return Fire or Overwatch Core Reactions, or the Interceptor Advanced Reaction – no other Reaction of any kind may be made.</description>

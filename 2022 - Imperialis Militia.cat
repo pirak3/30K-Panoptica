@@ -1471,6 +1471,15 @@ Unless noted, the effects of any rules featured in the Provenance’s descriptio
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
                   </costs>
                 </entryLink>
+                <entryLink id="e730-b2e3-e78a-0076" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="true">
+                      <conditions>
+                        <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4bcd-7022-cefc-04da" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
                 <entryLink import="true" name="Corposant Stave" hidden="false" type="selectionEntry" id="9cda-21f4-a67a-4b17" targetId="cfc3-0ca2-ebdc-e6b0">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
@@ -2979,6 +2988,18 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     </modifier>
                   </modifiers>
                 </entryLink>
+                <entryLink id="c072-93cb-35e3-64fc" name="Lasrifle with Bayonet" hidden="true" collective="false" import="true" targetId="291f-47f1-4d22-814e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4bcd-7022-cefc-04da" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="1"/>
+                  </costs>
+                </entryLink>
                 <entryLink id="abb1-9aab-8cc5-f3d9" name="Las-lock" hidden="true" collective="false" import="true" targetId="6491-5e10-ba7e-e0d3" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
@@ -3209,6 +3230,23 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                       </conditionGroups>
                     </modifier>
                   </modifiers>
+                </entryLink>
+                <entryLink id="9877-8265-4329-27e9" name="Lasrifle with Bayonet" hidden="true" collective="false" import="true" targetId="291f-47f1-4d22-814e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4bcd-7022-cefc-04da" type="equalTo"/>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b4f0-1668-4106-7bd1" type="equalTo"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="1"/>
+                  </costs>
                 </entryLink>
                 <entryLink id="52d1-3494-cb91-5807" name="Las-lock" hidden="true" collective="false" import="true" targetId="6491-5e10-ba7e-e0d3" type="selectionEntry">
                   <modifiers>
@@ -4375,7 +4413,9 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
               </constraints>
               <rules>
                 <rule id="e5da-18a3-fb79-318f" name="Expendable" publicationId="48c2-d023-0069-001a" page="18" hidden="false">
-                  <description>The opposing player never gains Victory points for removing a unit that includes any models with this special rule as casualties. However, if a unit that includes any models with this special rule fails a Morale check, it does not Fall Back, but instead all models in the unit are removed from play as casualties immediately.</description>
+                  <description>The opposing player never gains Victory points for removing a unit that includes any models with this special rule as casualties. However, if a unit that includes any models with this special rule fails a Morale check, it does not Fall Back, but instead all models in the unit are removed from play as casualties immediately.
+
+A Warlord which joins a unit containing any models with the Expendable Special Rule still gives Victory Points for Slay the Warlord, First Strike, or any other Primary or Secondary Mission Objectives as normal when slain.</description>
                 </rule>
               </rules>
               <infoLinks>
@@ -5337,6 +5377,23 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     </modifier>
                   </modifiers>
                 </entryLink>
+                <entryLink id="bbce-c53b-358b-dfdc" name="Lasrifle with Bayonet" hidden="true" collective="false" import="true" targetId="291f-47f1-4d22-814e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4bcd-7022-cefc-04da" type="equalTo"/>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b4f0-1668-4106-7bd1" type="equalTo"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="1"/>
+                  </costs>
+                </entryLink>
                 <entryLink id="9535-6df0-392e-bf0a" name="Shotgun" hidden="false" collective="false" import="true" targetId="f0aa-947f-f493-f566" type="selectionEntry"/>
                 <entryLink id="916f-148f-6379-93b9" name="Las-lock" hidden="true" collective="false" import="true" targetId="6491-5e10-ba7e-e0d3" type="selectionEntry">
                   <modifiers>
@@ -5771,6 +5828,23 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     </modifier>
                   </modifiers>
                 </entryLink>
+                <entryLink id="001f-e79b-e686-04a1" name="Lasrifle with Bayonet" hidden="true" collective="false" import="true" targetId="291f-47f1-4d22-814e" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4bcd-7022-cefc-04da" type="equalTo"/>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b4f0-1668-4106-7bd1" type="equalTo"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="1"/>
+                  </costs>
+                </entryLink>
                 <entryLink id="8a30-f4f3-edc9-9948" name="Las-lock" hidden="true" collective="false" import="true" targetId="6491-5e10-ba7e-e0d3" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
@@ -6117,6 +6191,7 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             <modifier type="set" field="name" value="Furious Charge (1)"/>
           </modifiers>
         </infoLink>
+        <infoLink id="fa32-531e-7e49-7afe" name="Crew-Served Weapon" hidden="false" targetId="d487-f0fd-c286-5e73" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="544a-d5de-ad24-ccf1" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -7230,6 +7305,11 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <infoLink id="2260-5a25-1a11-bbcb" name="Blast" hidden="false" targetId="1d9a-73ef-5f4f-8bd8" type="rule"/>
                     <infoLink id="625b-f65d-b2f0-94a5" name="Barrage" hidden="false" targetId="7255-b5ee-c3f4-3037" type="rule"/>
                     <infoLink id="68f8-b59e-2a35-7ead" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+                    <infoLink id="7675-934d-bf0c-33a9" name="Rupture (X)" hidden="false" targetId="6696-7d61-870b-c0ee" type="rule">
+                      <modifiers>
+                        <modifier type="set" field="name" value="Rupture (5+)"/>
+                      </modifiers>
+                    </infoLink>
                     <infoLink id="2ad9-1523-e6b1-936a" name="Thunderblast Cannon" hidden="false" targetId="f07f-46e5-bb68-ff74" type="profile"/>
                   </infoLinks>
                   <costs>
@@ -7366,7 +7446,12 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5c16-a692-1008-296b" type="min"/>
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Searchlights" hidden="false" id="f40b-0f5a-a222-4485" type="selectionEntry" targetId="4ae3-79b4-6051-505e"/>
+        <entryLink import="true" name="Searchlights" hidden="false" id="f40b-0f5a-a222-4485" type="selectionEntry" targetId="4ae3-79b4-6051-505e">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5f53-2eaf-2f66-37db" type="max"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0a28-84ef-13c8-dfd3" type="min"/>
+          </constraints>
+        </entryLink>
         <entryLink import="true" name="Heavy Stubber" hidden="false" id="95ad-5485-f9aa-3c36" type="selectionEntry" targetId="f227-a61a-3215-932b">
           <modifiers>
             <modifier type="set" value="Hull (Front) Mounted Heavy Stubber" field="name"/>
@@ -9824,10 +9909,16 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
-                <entryLink id="2e66-ab8b-9d9a-4c8e" name="Gravis Lascannon" hidden="false" collective="false" import="true" targetId="1fe0-7c96-5200-0e39" type="selectionEntry">
+                <entryLink id="2e66-ab8b-9d9a-4c8e" name="Gravis Heavy Lascannon" hidden="false" collective="false" import="true" targetId="f7d7-1b6a-8c59-b901" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
+                  <modifiers>
+                    <modifier type="set" value="Twin-Linked Gravis Heavy Lascannon" field="name"/>
+                  </modifiers>
+                  <infoLinks>
+                    <infoLink name="Twin-linked" id="8f9f-8188-f8df-3322" hidden="false" type="rule" targetId="8542-ee9d-e2fa-52fe"/>
+                  </infoLinks>
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
@@ -10124,9 +10215,9 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
               </costs>
             </selectionEntry>
-            <selectionEntry id="43ef-8220-97f6-530e" name="Turret Mounted Gravis Lascannons" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="43ef-8220-97f6-530e" name="Turret Mounted Gravis Heavy Lascannon" hidden="false" collective="false" import="true" type="upgrade">
               <entryLinks>
-                <entryLink id="637d-6160-842a-f400" name="Gravis Lascannon" hidden="false" collective="false" import="true" targetId="1fe0-7c96-5200-0e39" type="selectionEntry">
+                <entryLink id="637d-6160-842a-f400" name="Gravis Heavy Lascannon" hidden="false" collective="false" import="true" targetId="f7d7-1b6a-8c59-b901" type="selectionEntry">
                   <constraints>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f52a-34fb-9b25-4e21" type="min"/>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1f17-f646-62e6-5d54" type="max"/>
@@ -10535,14 +10626,6 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
       <categoryLinks>
         <categoryLink name="SA or IM Unit" hidden="false" id="ccce-802b-e988-49a8" targetId="4aca-2849-7f41-0200" primary="false"/>
       </categoryLinks>
-      <infoLinks>
-        <infoLink name="Immobile" id="9d4f-9e66-6e30-83d0" hidden="false" type="rule" targetId="a37b-25ee-9b14-12fa"/>
-        <infoLink name="Bulky (X)" id="c947-5c01-4c1f-e045" hidden="false" type="rule" targetId="676c-7b75-4b6f-9405">
-          <modifiers>
-            <modifier type="set" value="Bulky (5)" field="name"/>
-          </modifiers>
-        </infoLink>
-      </infoLinks>
     </selectionEntry>
     <selectionEntry id="0651-5f5f-43cc-9ca1" name="Gorgon Heavy Transporter" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <modifiers>
@@ -12412,6 +12495,25 @@ A unit that includes at least one model with a Militia Standard gains the Line 
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5ee0-556e-97c2-8f89" type="min"/>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f11a-29b6-f8c5-fe12" type="max"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="291f-47f1-4d22-814e" name="Lasrifle with Bayonet" hidden="false" collective="false" import="true" type="upgrade">
+      <entryLinks>
+        <entryLink id="9eeb-b73b-53a2-d35a" name="Lasrifle" hidden="false" collective="false" import="true" targetId="2449-dc45-3441-b471" type="selectionEntry">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="90df-a703-2502-59f4" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ed12-95c4-37cb-0b1a" type="max"/>
+          </constraints>
+        </entryLink>
+        <entryLink id="48f8-2bd5-5b14-68f0" name="Bayonet" hidden="false" collective="false" import="true" targetId="8413-55c8-60ce-e9bf" type="selectionEntry">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f1f1-f0a7-f761-14ea" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e6f7-bc7a-0b6b-d154" type="max"/>
           </constraints>
         </entryLink>
       </entryLinks>

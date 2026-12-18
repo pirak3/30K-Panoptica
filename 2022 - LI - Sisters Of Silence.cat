@@ -840,6 +840,18 @@
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
+                <entryLink id="a2d3-0ebb-586a-fec0" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup">
+                  <modifiers>
+                    <modifier type="set" field="7bd6-4525-3d0a-2eb6" value="0">
+                      <conditions>
+                        <condition field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2ab9-0e45-405e-056b" type="atLeast"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7bd6-4525-3d0a-2eb6" type="max"/>
+                  </constraints>
+                </entryLink>
                 <entryLink id="44ce-80f5-3d19-06e6" name="Hand Flamer" hidden="false" collective="false" import="true" targetId="e337-adf4-a11f-0280" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="name" value="Master-crafted Hand Flamer">
@@ -1306,6 +1318,18 @@
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
+                </entryLink>
+                <entryLink id="17ec-2593-dfae-b615" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup">
+                  <modifiers>
+                    <modifier type="set" field="218b-7d91-4f30-8785" value="0">
+                      <conditions>
+                        <condition field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2ab9-0e45-405e-056b" type="atLeast"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="218b-7d91-4f30-8785" type="max"/>
+                  </constraints>
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
@@ -6501,14 +6525,14 @@
           <entryLinks>
             <entryLink id="90b8-aff7-0f92-1403" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry"/>
             <entryLink id="fc01-2529-ac53-3132" name="Snare Cannon" hidden="false" collective="false" import="true" targetId="d267-639b-ec89-95e2" type="selectionEntry"/>
-            <entryLink id="d9ad-fc98-bfca-6a83" name="Adrathic Destructor" hidden="false" collective="false" import="true" targetId="8339-4003-fe88-b536" type="selectionEntry">
+            <entryLink id="d9ad-fc98-bfca-6a83" name="Adrathic Devastator" hidden="false" collective="false" import="true" targetId="7bd8-c2b4-b888-f3df" type="selectionEntry">
               <modifiers>
                 <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="20">
                   <repeats>
                     <repeat field="selections" scope="d748-5878-98f6-b592" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                   </repeats>
                 </modifier>
-                <modifier type="set" value="Adrathic Destructor (with Suspensor Web)" field="name"/>
+                <modifier type="set" value="Adrathic Devastator (with Suspensor Web)" field="name"/>
               </modifiers>
               <entryLinks>
                 <entryLink import="true" name="Suspensor Web" hidden="false" id="e24f-d352-1050-ce82" type="selectionEntry" targetId="6472-db7f-08b0-d7c7"/>
@@ -6535,9 +6559,9 @@
               <modifierGroups>
                 <modifierGroup>
                   <modifiers>
-                    <modifier type="set" field="name" value="Expurgator w/ Adrathic Destructor">
+                    <modifier type="set" field="name" value="Expurgator w/ Adrathic Devastator">
                       <conditions>
-                        <condition field="selections" scope="d748-5878-98f6-b592" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8339-4003-fe88-b536" type="equalTo"/>
+                        <condition field="selections" scope="d748-5878-98f6-b592" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7bd8-c2b4-b888-f3df" type="equalTo"/>
                       </conditions>
                     </modifier>
                     <modifier type="set" field="name" value="Expurgator w/ Snare Cannon">

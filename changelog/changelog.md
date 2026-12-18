@@ -112,6 +112,13 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[Imperialis Militia]` Added 7 Provenances of War: `[Acolytes of the Saviour Emperor]`, `[Knight World]`, `[Mark of the Aeldari]`, `[Mining Colony]`, `[Ratling Enclave]`, `[Trailblazers]`, `[Voidborne Raiders]` (their options, slot changes and bans where the data can express them)
   - `[Imperialis Militia]` Added special rules `[Alpha Psyker]`, `[Among the Flock]`, `[Armies of Dark Compliance]`, `[Astra Telepathica]`, `[Astropathic Communication]`, `[Bunker Drop]`, `[Engine Overcharge]`, `[Exposed Compartment]`, `[Feeding Frenzy]`, `[Household Retinue]`, `[Inspiring Rhetoric]`, `[It's Dark In Dere!]`, `[Militia Venetaris]`, `[Mindless Aggression]`, `[Power Pack]`, `[Psychic Mastery (X)]`, `[Regenerating Horror]`, `[Resonance (X)]`, `[Restricted Trajectory]`, `[Shoot Sharp and Scarper]`, `[The Warmaster's Due]`, `[Titanic Weight]`, `[Underground Advance]`, `[Unrestrained Power]`
   - `[Horus Heresy]` Added special rule `[Rapid Insertion]`; `[Mech Library]` Added special rule `[Open-Topped (X)]`
+- **Liber Panoptica v5.3 (pp.104-144)**:
+  - `[Horus Heresy]` Added the `[Extrinsica Melee Weapons]`: `[Accelerator Hammer]`, `[Aetheric Whisper-Blade]`, `[Arcanite Shock Maul]`, `[Biocore Shatterblade]`, `[Gyrocyclic Reaper Blade]`, `[Hydragyric Executioner]`, `[Nanofractal Falchion]`, `[Paired Mirrorblades]` (army-wide max 1; available wherever a Paragon Blade can be bought)
+  - `[Horus Heresy]` Added special rules `[Brittle]`, `[Countermeasures]`, `[Dimensional Edge (X)]`, `[Felling Blow]`, `[Gyrocoil Charge]`, `[Riposte (X)]`, `[Shattered Legionary]`
+  - `[Legiones Astartes]` Added special rules `[Consul (X)]`, `[Legiones Astartes Command Tank]`, `[The Black Shield]`
+  - `[Imperialis Militia]` Added special rule `[Close-Quarters Boarding Protocol]`
+  - `[Daemons of the Ruinstorm]` Added special rule `[Daemonic Hordes]`
+  - `[Mechanicum]` Added `[Arlatax Power Claw]` (-, +2, AP2, Melee, Shred)
 
 ### Changed
 - **Units / Points**:
@@ -121,9 +128,7 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[Sagittarum Guard Squad]`: added the Solarite Power Gauntlet option (+30)
   - Centurion: the one-Custodian-Shield-Captain limit now covers the five new Shield Captains too
 - **Weapons & Profiles** (Liber Imperatus reprints):
-  - `[Adrathic Devastator]`: Type now Heavy 2, Instant Death, Armourbane (Ranged), Gets Hot, Breaching (5+); Ejector Blowout removed
-  - `[Adrathic Destructor]`: Breaching (4+) changed to Breaching (5+); Ejector Blowout removed
-  - `[Twin-Linked Adrathic Destructor]`, `[Twin-linked Adrathic Devastator]`: added Breaching (5+)
+  - `[Twin-Linked Adrathic Destructor]`, `[Twin-linked Adrathic Devastator]`: added Breaching (4+) and Ejector Blowout
   - `[Infernus Firepike]`: AP changed from 6 to 4
 - **Solar Auxilia units** (Liber Imperatus v1.2):
   - `[Aethon Heavy Sentinel Squadron]`: updated to the Liber Imperatus reprint, now Fast Attack; now carries the "SA or IM Unit" category
@@ -166,12 +171,91 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[Corrupted]` sub-type rule and `[Independent Fire Control]`: updated text
   - `[Omega-pattern Plasma Blastgun]`: range 36" → 48", Breaching changed to Rending (4+)
   - `[Hellhound]` turret now uses the vehicle `[Melta Cannon]` instead of the Knight weapon
-  - `[Earthshaker Battery]`, `[Earthshaker Cannon]`: Breaching (5+) changed to Breaching (6+)
-  - `[Macharius Battlecannon]`: Rupture (4+) removed
   - `[Mars-Colossus Bombard]`: AP 4 changed to AP 3
   - `[Destructor]`, `[Combat Transporter]`, `[Mindless Aggression]`: Liber Imperatus wording
+- **Liber Panoptica v5.3 errata/balance (pp.104-144)**:
+  - `[Abhuman Muster]`: Strength and Movement +1, BS -1, Hammer of Wrath wording
+  - `[Arms of the Omnissiah]`: Blessed Arms text updated (Las-locks free, Arc Rifles +25)
+  - `[Clanfolk Levy]`: Leadership +1 for all Cavalry Squad models
+  - `[Daemon Primarch Unit Type]`: Hit allocation / separate Wound Pool text added
+  - `[Independent Fire Control]`: rule text updated
+  - `[Void Shields]`: FAQ text added
+  - `[Ungainly]`: "a Charge" -> "a successful Charge"
+  - `[Strength in Numbers]`: last paragraph replaced
+  - `[Tercio]`: Reaction clarification added
+  - `[Children of the Maraviglia]` `[The Stage is Set]`: Deep Strike Assault sentence added
+  - `[Tank Desant (X)]`: rule text updated
+  - `[Imperialis Militia]` `[Expendable]`: a Warlord joining an Expendable unit still gives VPs
+  - `[Solar Auxilia]` `[Artillery Spotters]`: now any unit within 6" from the same Tercio
+  - `[Solar Auxilia]` `[Armoured Fist Pattern Cohorts]`: first effect rewritten (non-Compulsory Troops must be Leman Russ Strike Squadrons)
+  - `[Solar Auxilia]` `[Penal Pattern Cohorts]`: second effect limited to Infantry models
+  - `[Solar Auxilia]` `[Demolition Vehicle]`: first sentence reworded
+  - `[Solar Auxilia]` `[Command Tank]`: must be assigned to a Leman Russ Strike or Assault Squadron
+  - `[Solar Auxilia]` `[Arvus Transport]`: Hull (Front) Heavy Stubber now fixed wargear
+  - `[Solar Auxilia]` `[Artillery Battery]`: Immobile and Bulky (5) now on the Artillery Platforms (not the unit)
+  - `[Solar Auxilia]` `[Stormblade]`: 650 -> 475 pts, Front Armour 13 -> 14, Hull (Front) Heavy Bolter added
+  - `[Solar Auxilia]` `[Stormlord]`: Assault Vehicle added
+  - `[Solar Auxilia]` `[Carnodon Strike Squadron]`: turret options now Gravis Multi-Laser / Autocannon / Lascannon
+  - `[Solar Auxilia]` `[Companion Section]`: Chosen Warriors and Close Combat Weapon added; Magna Combi-weapon +5 -> +10
+  - `[Solar Auxilia]` `[Legate Marshal]`: melee and pistol option lists merged (both slots offer both)
+  - `[Solar Auxilia]` `[Line Command Section]`, `[Veletaris Command Section]`: each Veteran/Veletarii option max 9 -> 19
+  - `[Solar Auxilia]` `[Leman Russ Assault Squadron]`: 185 -> 145 pts per tank
+  - `[Solar Auxilia]` `[Leman Russ Strike Squadron]`: Turret Gravis Lascannons -> Gravis Heavy Lascannon
+  - `[Solar Auxilia]` `[Macharius Heavy Tank Squadron]`: Lords of War -> Heavy Support
+  - `[Solar Auxilia]` `[Malcador Heavy Tank Squadron]`: front Gravis Lascannon -> Twin-Linked Gravis Heavy Lascannon
+  - `[Solar Auxilia]` `[Minotaur Battery]`: now a Centreline (Rear) Mounted Earthshaker Battery; Hunter-Killer Missile now Hull (Rear)
+  - `[Imperialis Militia]` `[Arvus Transport]`: Searchlights now fixed wargear
+  - `[Imperialis Militia]` `[Heavy Ordnance Battery]`: Immobile and Bulky (5) no longer apply to the Gunners
+  - `[Imperialis Militia]` `[Fire Support Squad]`: Crew-Served Weapon added
+  - `[Imperialis Militia]` `[Leman Russ]`: Turret Gravis Lascannons -> Gravis Heavy Lascannon
+  - `[Imperialis Militia]` `[Malcador Heavy Tank]`: front Gravis Lascannon -> Twin-Linked Gravis Heavy Lascannon
+  - `[Legio Custodes]` `[Custodian Shield Captain]`: Paragon Blade 25 -> free, Meridian Swords free -> +35, Paragon Glaive 30 -> +10
+  - `[Legio Custodes]` `[Caladius Grav-Tank]`: turret now Iliastus Accelerator Cannon Arrays
+  - `[Legio Custodes]` `[Gyrfalcon Jetbike]`: Skilled Rider added
+  - `[Legio Custodes]` `[Praesidium Shield]`: v5.3 wording
+  - `[Legio Custodes]` `[Telemon Cestus]`: AP 2 -> 1
+  - `[Sisters of Silence]` `[Expurgator Cadre]`: Adrathic Destructor -> Adrathic Devastator (with Suspensor Web), +20 per model
+  - `[Sisters of Silence]` `[Knight Abyssal]`, `[Knight Centura]`: both weapon slots offer the full melee and pistol list
+  - `[Sisters of Silence]` `[Pursuer Cadre]`: Mistress Execution Blade 10 -> 5; Pursuit Beasts with Execution Blade 5 pts cheaper (Caiman 20 -> 15, others 15 -> 10)
+  - `[Sisters of Silence]` `[Questora Cadre]`: bolter exchange now per model (+5)
+  - `[Sisters of Silence]` `[Raptora Cadre]`: Raptora with Options has Artificer Armour (was Vratine Armour)
+  - `[Daemons of the Ruinstorm]` `[Ruinstorm Daemon Beasts]`: A 3 -> 4 with Daemon Armaments
+  - `[Daemons of the Ruinstorm]` `[Ruinstorm Daemon Swarms]`: Swarm -> Daemonic Hordes
+  - `[Mechanicum]` `[Arlatax Battle-Automata Maniple]`: Power Blade Arrays -> Arlatax Power Claws (same costs); +1 Attack with two claws (was footnote only)
+  - `[Imperialis Militia]` `[Command Cadre]`, `[Grenadier Squad]`: Lasrifle with Bayonet option (+1), so a Lasrifle swap keeps the bayonet
+  - `[Raven Guard]` `[Nykona Sharrowkyn]`: may exchange the Power Sword for an Extrinsica Melee Weapon
+  - `[Assassins]` `[Clade Culexus Assassin]`: WS 4 -> 5
+  - `[Assassins]` `[Clade Vanus Infocyte Assassin]`: Autotomic Servo-limbs text updated
+  - `[Dark Angels]` `[Inner Circle Knights Cenobium - Order of the Broken Claws]`: Cenobites now Infantry (Heavy), no longer Characters
+  - `[Emperor's Children]` `[Fulgrim Transfigured]`: Resplendent Wings counts as Warhawk
+  - `[Iron Warriors]` `[Dominator Cohort]`: Dreadclaw allowed at up to 5 models; Dominator with Heavy Weapon 40 -> 45
+  - `[Night Lords]` `[Atramentar Squad]`: Stubborn on the whole unit (was Trucidor only)
+  - `[Raven Guard]` `[Corax's Shame]` (Deliverers): first paragraph replaced; Battle-Hardened (1) no longer Loyalist-only
+  - `[Space Wolves]` `[Jorlund Hunter Pack]`: Skirmish on the models
+  - `[World Eaters]` `[Red Hand Destroyer Assault Squad]`: option costs updated (Meteor/Excoriator +10, Falax/Barb-Hook +5)
+  - `[Baneblade Cannon]`: S8 AP4 -> S9 AP3
+  - `[Conversion Destructor]`: Wrecker removed from the 42"-80" mode
+  - `[Demolisher Cannon]`: Rending (6+) -> (5+)
+  - `[Falax Blade]`: Rending (4+) -> Breaching (5+)
+  - `[Grav-Flux Bombard]`: Haywire added
+  - `[Grenade Launcher]` Krak and Krak Charge: Rupture (6+) added; Krak Charge Rapid Fire -> Assault 1
+  - `[Heavy Chainsword]`: Rending (6+) -> Rupture (6+)
+  - `[Hellhammer Cannon]`: range 24" -> 36", Rending (5+) -> (4+)
+  - `[Krak Grenades]`: now a weapon profile (S6 AP3 Melee, Detonation, Unwieldy, Breaching (6+))
+  - `[Macharius Battlecannon]`: Heavy 1 -> Heavy 2, Twin-Linked removed
+  - `[Macharius Rotary Bolt Cannon]`: Heavy 10 -> 15, Reactor Overload -> Twin-Linked
+  - `[Power Blade Array]`: AP 4 -> 3
+  - `[Charonite Claws]`: Rending (6+) -> (5+)
+  - `[Atrapos Phasecutter]`: Cumbersome removed
+  - `[Rapid-Fire Battle Cannon]`: AP 4 -> 3
+  - `[Reaper Chainfist]`: S10 AP2 -> S12 AP1
+  - `[Reaper Chainsword]`: Brutal (2) -> (3)
+  - `[Thunderstrike Gauntlet]`: Sunder removed
+  - `[Volkite Chieorovile]`: Heat-Blast range 45"; Concentrated-Blast renamed Concentrated Beam, 30" S8
+  - `[Twin-linked Earthshaker Cannon]`: range 240" -> 12"-240", Breaching (5+) added
 
 ### Fixed
+- `[Legio Custodes]` Fixed spelling `[Pyrithire Spear]` -> `[Pyrithite Spear]` (profiles and rule links)
 - **Rites of War**:
   - `[Thousand Sons]` `[Achaean Configuration]`: now requires at least one Legion Techmarine Covenant (the requirement set the minimum to 0)
   - `[Imperialis Militia]` `[Tainted Flesh]`: now has the same Levy Squad ratio as Augmented Levy (no more other non-HQ Infantry units than Levy Squads)
@@ -192,6 +276,19 @@ All notable changes to the BattleScribe Data Repository will be documented in th
 - **Typos**:
   - "Hammer of Wraith" -> "Hammer of Wrath" on Imperialis Militia units
   - `[Kinetic Destoyer]` → `[Kinetic Destroyer]`, `[Illastus Accelerator Cannon]` → `[Iliastus Accelerator Cannon]`, `[Enchanced Arachnus Blaze Cannon]` → `[Enhanced Arachnus Blaze Cannon]`
+- **Liber Panoptica v5.3 (pp.104-144)**:
+  - `[Rupture (X)]`: rule had no description
+  - `[Adrasite Spear]`: missing Breaching (4+) and Ejector Blowout links added
+  - `[Forgebreaker]`: missing Two-handed link added
+  - `[Imperialis Militia]` `[Field Gun Battery]`: Thunderblast Cannon missing Rupture (5+) link added
+  - `[Kharon Pattern Acquistor]`: hull default is now the Hellion Heavy Cannon Array (the default pointed nowhere)
+  - `[Silent Fury]`: Unit Type now shows Antigrav
+  - `[Vigilator Cadre]`: category Chamber of Oblivion -> Chamber of Vigilance
+  - `[Ruinstorm Daemon Sovereign]`: rule renamed Lords of the Ruinstorm
+  - `[Kratos Battlecannon]` HE Shells: Breaching link (5+) -> (6+), matching the profile
+  - `[Solar Auxilia]` `[Rapier Battery]`: option group renamed Gravis Multi-Laser
+  - Rule text typos: `[Mechanised Unit Sub-type]` ("hadthe"), `[Legacy of the Great Crusade]` ("and and"), `[Sentry Protocols]`, `[Grim Purpose]`, `[Clade Vanus Infocyte Assassin]` ("Super-heavy")
+  - Weapon typos: `[Hookfang]`, `[Mori Quake Cannon]`, `[Nemesis Quake Cannon]`, `[Nemesis Volcano Cannon]`, `[Aiolos Missile Launcher]` ("Auot-Servo"), `[Laser Blaster]` ("Ignores Cove"), `[Stormhammer Cannon]` ("Ordinance"), `[Mortifier Bolter]` ("Breachint"), `[Two Falax Blades]`, `[Exterminator Autocannon]` and `[Magna-Melta Array]` (missing inch mark), `[Conversion Destructor]` (quote marks)
 
 ## Release Archive
 ## [2026-11-20]

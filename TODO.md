@@ -3,7 +3,8 @@ DONE
 -- Shattered legionary
 -- Legion Praevian and Corrupted Engines (Page 123) Balance Change
 Weapons
-All done except Extrinsica Weapons
+All done, incl. Extrinsica Melee Weapons
+v5.3 FAQ/errata (pp.104-144): DONE. Open: Cor'Bax Utterblight (shelved until the Daemons of the Ruinstorm work); Aethon Missile Battery (needs the Beta-Garmon datasheet)
 ###
 First pass on centurion detachments
 ## Ingenium

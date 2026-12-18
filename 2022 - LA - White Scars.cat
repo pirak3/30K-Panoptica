@@ -8778,6 +8778,20 @@ Note that even though Jaghatai Khan is counted as having the Cavalry Unit Type 
             </modifier>
           </modifiers>
         </entryLink>
+        <entryLink id="a111-3839-6911-591d" name="Extrinsica Melee Weapons" hidden="true" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup">
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition childId="de73-2d79-156f-6f64" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="ancestor" shared="true" type="instanceOf" value="0"/>
+                    <condition childId="a2f0-15d9-2b7a-2204" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="ancestor" shared="true" type="instanceOf" value="0"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+        </entryLink>
         <entryLink name="Thunder Hammer" id="2d71-71ed-8ced-d269" collective="false" hidden="false" import="true" targetId="838c-4002-713d-d7c6" type="selectionEntry">
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>

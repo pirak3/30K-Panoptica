@@ -1067,6 +1067,7 @@ Furthermore, the first Reaction made in each Game Turn by this Warlord and any 
                 </entryLink>
                 <entryLink id="80d7-e8ea-f760-7c32" name="Sentinel Warblade" hidden="false" collective="false" import="true" targetId="6909-d6c6-8d05-0e57" type="selectionEntry"/>
                 <entryLink id="9464-6576-ae15-0d36" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry"/>
+                <entryLink id="e59e-5c58-6c7f-29ff" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
                 <entryLink id="0281-832b-19e6-50c1" name="Meridian Swords" hidden="false" collective="false" import="true" targetId="9664-33bc-927e-5ba3" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
@@ -1428,6 +1429,7 @@ Furthermore, the first Reaction made in each Game Turn by this Warlord and any 
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
                   </costs>
                 </entryLink>
+                <entryLink id="b2df-dcb0-2379-e711" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
                 <entryLink id="6d6e-c784-b65a-ab62" name="Paragon Glaive" hidden="false" collective="false" import="true" targetId="a9fc-4298-7b35-8ef4" type="selectionEntry">
                   <constraints>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a013-ce2d-95b9-775e" type="max"/>
@@ -3364,7 +3366,7 @@ Furthermore, the first Reaction made in each Game Turn by this Warlord and any 
     </selectionEntry>
     <selectionEntry id="4620-e360-7dd2-f908" name="Pyrithite Spear" hidden="false" collective="false" import="true" type="upgrade">
       <profiles>
-        <profile id="a4d1-1a47-e0a5-452f" name="Pyrithire Spear (Shooting)" publicationId="15a4-fc68-502d-48a9" page="147" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+        <profile id="a4d1-1a47-e0a5-452f" name="Pyrithite Spear (Shooting)" publicationId="15a4-fc68-502d-48a9" page="147" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">12&quot;</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
@@ -3372,7 +3374,7 @@ Furthermore, the first Reaction made in each Game Turn by this Warlord and any 
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Assault 1, Armourbane (Melta)</characteristic>
           </characteristics>
         </profile>
-        <profile id="2653-d529-38f1-dac8" name="Pyrithire Spear (Melee)" publicationId="15a4-fc68-502d-48a9" page="147" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+        <profile id="2653-d529-38f1-dac8" name="Pyrithite Spear (Melee)" publicationId="15a4-fc68-502d-48a9" page="147" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
           <characteristics>
             <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
@@ -3519,8 +3521,8 @@ Furthermore, the first Reaction made in each Game Turn by this Warlord and any 
     </selectionEntry>
     <selectionEntry id="4c16-32b1-1a7a-928b" name="Pyrithite Spear" hidden="false" collective="true" import="true" type="upgrade">
       <infoLinks>
-        <infoLink id="3e16-a4be-6aa9-3b11" name="Pyrithire Spear (Melee)" hidden="false" targetId="2653-d529-38f1-dac8" type="profile"/>
-        <infoLink id="c615-358a-e949-08d0" name="Pyrithire Spear (Shooting)" hidden="false" targetId="a4d1-1a47-e0a5-452f" type="profile"/>
+        <infoLink id="3e16-a4be-6aa9-3b11" name="Pyrithite Spear (Melee)" hidden="false" targetId="2653-d529-38f1-dac8" type="profile"/>
+        <infoLink id="c615-358a-e949-08d0" name="Pyrithite Spear (Shooting)" hidden="false" targetId="a4d1-1a47-e0a5-452f" type="profile"/>
         <infoLink id="21cf-eef0-f7d7-d76a" name="Reaping Blow (X)" hidden="false" targetId="bd8c-4f52-d682-1b40" type="rule">
           <modifiers>
             <modifier type="set" field="name" value="Reaping Blow (1)"/>
@@ -3742,57 +3744,6 @@ Furthermore, the first Reaction made in each Game Turn by this Warlord and any 
       <infoLinks>
         <infoLink id="0f26-d359-62f5-1219" name="Corvae Las-Pulser" targetId="c5f6-786b-5a20-f429" type="profile"/>
       </infoLinks>
-    </selectionEntry>
-    <selectionEntry id="7bd8-c2b4-b888-f3df" name="Adrathic Devastator" hidden="false" collective="false" import="true" type="upgrade">
-      <profiles>
-        <profile id="7ef4-fbf7-4a3e-6373" name="Adrathic Devastator" publicationId="15a4-fc68-502d-48a9" page="145" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
-          <characteristics>
-            <characteristic name="Range" typeId="95ba-cda7-b831-6066">18&quot;</characteristic>
-            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
-            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
-            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Instant Death, Armourbane (Ranged), Breaching (4+), Gets Hot, Ejector Blowout</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
-      <infoLinks>
-        <infoLink id="f970-b9a6-9bc1-1f10" name="Gets Hot" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
-        <infoLink id="42ab-9bd9-03a9-282d" name="Instant Death" hidden="false" targetId="9e96-fff1-b916-d9a3" type="rule"/>
-        <infoLink id="0b45-1554-c64b-c431" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule">
-          <modifiers>
-            <modifier type="set" field="name" value="Armourbane (Ranged)"/>
-          </modifiers>
-        </infoLink>
-        <infoLink name="Breaching (X)" id="51e6-73de-26dc-dddf" hidden="false" type="rule" targetId="a760-f736-1bf3-fa3c">
-          <modifiers>
-            <modifier type="set" value="Breaching (4+)" field="name"/>
-          </modifiers>
-        </infoLink>
-        <infoLink name="Ejector Blowout" id="c495-6e81-be6f-d807" hidden="false" type="rule" targetId="f563-36d2-c284-44c9"/>
-      </infoLinks>
-      <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-      </costs>
-    </selectionEntry>
-    <selectionEntry id="0425-2ab6-977c-8b81" name="Adrathic Devastator" hidden="false" collective="true" import="true" type="upgrade">
-      <infoLinks>
-        <infoLink id="630b-a533-0aeb-07af" name="Adrathic Devastator" hidden="false" targetId="7ef4-fbf7-4a3e-6373" type="profile"/>
-        <infoLink id="2453-39c8-ad6d-7270" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule">
-          <modifiers>
-            <modifier type="set" field="name" value="Armourbane (Ranged)"/>
-          </modifiers>
-        </infoLink>
-        <infoLink id="50e6-bf83-2bdc-2445" name="Gets Hot" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
-        <infoLink id="a3c0-c554-95f8-f7ac" name="Instant Death" hidden="false" targetId="9e96-fff1-b916-d9a3" type="rule"/>
-        <infoLink id="ce1e-4b9f-eff0-2db2" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
-          <modifiers>
-            <modifier type="set" field="name" value="Breaching (4+)"/>
-          </modifiers>
-        </infoLink>
-        <infoLink name="Ejector Blowout" id="373b-ea27-7d3d-4abe" hidden="false" type="rule" targetId="f563-36d2-c284-44c9"/>
-      </infoLinks>
-      <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-      </costs>
     </selectionEntry>
     <selectionEntry id="b052-d281-1269-9408" name="Twin-Linked Arachnus Blaze Cannon" hidden="false" collective="false" import="true" type="upgrade">
       <profiles>
@@ -4335,6 +4286,7 @@ A model with the Infantry Unit Type that selects a Custodes Gyrfalcon jetbike as
             </entryLink>
             <entryLink id="affd-2143-1c9e-17f6" name="Sentinel Warblade" hidden="false" collective="false" import="true" targetId="6909-d6c6-8d05-0e57" type="selectionEntry"/>
             <entryLink id="1be3-d3ac-4975-5411" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry"/>
+            <entryLink id="71a2-c71d-41bb-f09f" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
             <entryLink id="2fbc-0de5-8b8f-ca1d" name="Meridian Swords" hidden="false" collective="false" import="true" targetId="9664-33bc-927e-5ba3" type="selectionEntry">
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
@@ -5755,6 +5707,7 @@ A model that is equipped with a Custodes Dawneagle Jetbike must change its unit 
                 <entryLink id="7ac3-cc30-d62b-3458" name="Sentinel Warblade" hidden="false" collective="false" import="true" targetId="6909-d6c6-8d05-0e57" type="selectionEntry"/>
                 <entryLink id="929e-cfd2-a2aa-0c3e" name="Guardian Axe" hidden="false" collective="false" import="true" targetId="1334-e423-944e-9499" type="selectionEntry"/>
                 <entryLink id="ef69-f740-0973-dabc" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry"/>
+                <entryLink id="fee7-34ca-db74-38b5" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
                 <entryLink id="7f14-9b80-8a9e-e91c" name="Paragon Glaive" hidden="false" collective="false" import="true" targetId="a9fc-4298-7b35-8ef4" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
@@ -5782,7 +5735,7 @@ A model that is equipped with a Custodes Dawneagle Jetbike must change its unit 
                 </entryLink>
                 <entryLink id="c0b3-f593-b494-ede3" name="Meridian Swords" hidden="false" collective="false" import="true" targetId="9664-33bc-927e-5ba3" type="selectionEntry">
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
                   </costs>
                 </entryLink>
                 <entryLink id="8480-cd96-097d-b5ad" name="Two Solarite Power Talons" hidden="false" collective="false" import="true" targetId="bd49-770c-b509-884f" type="selectionEntry">
@@ -5997,6 +5950,7 @@ A model that is equipped with a Custodes Dawneagle Jetbike must change its unit 
                 <entryLink id="36fd-4526-47e8-90be" name="Sentinel Warblade" hidden="false" collective="false" import="true" targetId="6909-d6c6-8d05-0e57" type="selectionEntry"/>
                 <entryLink id="9158-0b4e-af72-201a" name="Guardian Axe" hidden="false" collective="false" import="true" targetId="1334-e423-944e-9499" type="selectionEntry"/>
                 <entryLink id="1b92-312d-96d5-7a6d" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry"/>
+                <entryLink id="c3fe-5cd1-b650-3eb9" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
                 <entryLink id="134c-52e1-47ba-92c3" name="Paragon Glaive" hidden="false" collective="false" import="true" targetId="a9fc-4298-7b35-8ef4" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
@@ -6034,7 +5988,7 @@ A model that is equipped with a Custodes Dawneagle Jetbike must change its unit 
                 </entryLink>
                 <entryLink id="6ff7-7617-a94e-6fa4" name="Meridian Swords" hidden="false" collective="false" import="true" targetId="9664-33bc-927e-5ba3" type="selectionEntry">
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -6260,9 +6214,10 @@ A model that is equipped with a Custodes Dawneagle Jetbike must change its unit 
                 <entryLink id="f4dc-0a99-186d-4753" name="Sentinel Warblade" hidden="false" collective="false" import="true" targetId="6909-d6c6-8d05-0e57" type="selectionEntry"/>
                 <entryLink id="445f-07bf-b01a-27fe" name="Guardian Axe" hidden="false" collective="false" import="true" targetId="1334-e423-944e-9499" type="selectionEntry"/>
                 <entryLink id="a478-6b2f-1ec4-0f11" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry"/>
+                <entryLink id="3d3d-a0ba-7f48-c3df" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
                 <entryLink id="f448-c422-256c-5ffb" name="Paragon Glaive" hidden="false" collective="false" import="true" targetId="a9fc-4298-7b35-8ef4" type="selectionEntry">
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink id="00e5-0d51-2d32-53ef" name="Solarite Power Talon" hidden="false" collective="false" import="true" targetId="208d-ad3b-4008-334e" type="selectionEntry">
@@ -6531,7 +6486,12 @@ A model that is equipped with a Custodes Dawneagle Jetbike must change its unit 
                 <entryLink id="933e-9bed-35cc-dd8d" name="Sentinel Warblade" hidden="false" collective="false" import="true" targetId="6909-d6c6-8d05-0e57" type="selectionEntry"/>
                 <entryLink id="8fa5-db97-6243-a32d" name="Guardian Axe" hidden="false" collective="false" import="true" targetId="1334-e423-944e-9499" type="selectionEntry"/>
                 <entryLink id="3f35-ae1d-57d3-606f" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry"/>
-                <entryLink id="5bd5-a6f7-d992-c3ff" name="Paragon Glaive" hidden="false" collective="false" import="true" targetId="a9fc-4298-7b35-8ef4" type="selectionEntry"/>
+                <entryLink id="cfbc-a45c-a49f-740a" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
+                <entryLink id="5bd5-a6f7-d992-c3ff" name="Paragon Glaive" hidden="false" collective="false" import="true" targetId="a9fc-4298-7b35-8ef4" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
                 <entryLink id="3af9-1fd2-2f0b-0e1c" name="Solarite Power Talon" hidden="false" collective="false" import="true" targetId="208d-ad3b-4008-334e" type="selectionEntry"/>
                 <entryLink id="a7f7-ed62-e960-92c5" name="Adrasite Spear" hidden="false" collective="false" import="true" targetId="0e0b-dbe3-3d1a-14a9" type="selectionEntry"/>
                 <entryLink id="6c2e-78c0-63b2-47e1" name="Pyrithite Spear" hidden="false" collective="false" import="true" targetId="4620-e360-7dd2-f908" type="selectionEntry"/>
@@ -6561,7 +6521,7 @@ A model that is equipped with a Custodes Dawneagle Jetbike must change its unit 
                 <entryLink id="25e9-42d1-c932-a979" name="Meridian Swords" hidden="false" collective="false" import="true" targetId="9664-33bc-927e-5ba3" type="selectionEntry">
                   <comment>Replaces both the Lastrum Storm Bolter and the Solarite Power Gauntlet</comment>
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -6740,9 +6700,10 @@ A model that is equipped with a Custodes Dawneagle Jetbike must change its unit 
                 <entryLink id="88a8-4ad3-5cba-7ff1" name="Sentinel Warblade" hidden="false" collective="false" import="true" targetId="6909-d6c6-8d05-0e57" type="selectionEntry"/>
                 <entryLink id="8999-471c-03a2-a490" name="Guardian Axe" hidden="false" collective="false" import="true" targetId="1334-e423-944e-9499" type="selectionEntry"/>
                 <entryLink id="b3e8-e0d3-6d4b-5691" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry"/>
+                <entryLink id="fb25-1385-9251-384c" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
                 <entryLink id="2aa5-e727-1ccf-bd14" name="Paragon Glaive" hidden="false" collective="false" import="true" targetId="a9fc-4298-7b35-8ef4" type="selectionEntry">
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
                 <entryLink id="bb93-443f-b280-3f2c" name="Solarite Power Talon" hidden="false" collective="false" import="true" targetId="208d-ad3b-4008-334e" type="selectionEntry">
@@ -8857,6 +8818,7 @@ In addition, all models in a unit that includes a Vexillum Imperatus gain the Li
                 <entryLink id="086d-1e42-7be0-0060" name="Sentinel Warblade" hidden="false" collective="false" import="true" targetId="6909-d6c6-8d05-0e57" type="selectionEntry"/>
                 <entryLink id="8d51-63fc-9312-170e" name="Guardian Axe" hidden="false" collective="false" import="true" targetId="1334-e423-944e-9499" type="selectionEntry"/>
                 <entryLink id="e5e1-e39f-1f2f-99f8" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry"/>
+                <entryLink id="830b-6c68-9e8b-25aa" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
                 <entryLink id="2ef1-f0e0-3c65-0350" name="Paragon Glaive" hidden="false" collective="false" import="true" targetId="a9fc-4298-7b35-8ef4" type="selectionEntry">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
@@ -8884,7 +8846,7 @@ In addition, all models in a unit that includes a Vexillum Imperatus gain the Li
                 </entryLink>
                 <entryLink id="9552-e812-b4e4-6e94" name="Meridian Swords" hidden="false" collective="false" import="true" targetId="9664-33bc-927e-5ba3" type="selectionEntry">
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
                   </costs>
                 </entryLink>
                 <entryLink id="d4d1-01d0-0dc0-9988" name="Two Solarite Power Talons" hidden="false" collective="false" import="true" targetId="bd49-770c-b509-884f" type="selectionEntry">

@@ -1392,6 +1392,18 @@
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
               </costs>
             </entryLink>
+            <entryLink id="5d93-8361-e756-b7d3" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup">
+              <modifiers>
+                <modifier type="set" field="7481-ca67-20c1-5fc0" value="0">
+                  <conditions>
+                    <condition field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2ab9-0e45-405e-056b" type="atLeast"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7481-ca67-20c1-5fc0" type="max"/>
+              </constraints>
+            </entryLink>
             <entryLink import="true" name="Abomination Blades" hidden="false" id="6fdf-8aef-53a9-53ea" type="selectionEntry" targetId="9940-99a1-78ae-1d2a">
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
@@ -1721,6 +1733,18 @@
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
               </costs>
+            </entryLink>
+            <entryLink id="17b8-f367-6435-4f65" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup">
+              <modifiers>
+                <modifier type="set" field="e4e6-00d6-98b4-a721" value="0">
+                  <conditions>
+                    <condition field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2ab9-0e45-405e-056b" type="atLeast"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e4e6-00d6-98b4-a721" type="max"/>
+              </constraints>
             </entryLink>
             <entryLink import="true" name="Abomination Blades" hidden="false" id="5b99-a321-43cf-f7cf" type="selectionEntry" targetId="9940-99a1-78ae-1d2a">
               <costs>
@@ -3444,6 +3468,7 @@
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
                   </costs>
                 </entryLink>
+                <entryLink id="d0b4-13bf-ae94-ee98" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="9d2b-4794-279e-3f3e" name="May take one of the following additional ranged weapons:" hidden="false" collective="false" import="true">
@@ -4315,6 +4340,11 @@ This unit may be upgraded freely as described in their profile, though they may 
                     <condition field="selections" scope="e713-beb2-95dd-51cb" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="cc2a-46fe-bbf3-6ba2" type="equalTo"/>
                   </conditions>
                 </modifier>
+                <modifier type="increment" field="f111-2ce5-dd12-d6b0" value="1">
+                  <conditions>
+                    <condition field="selections" scope="e713-beb2-95dd-51cb" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5a9d-5fa0-5c22-c3a7" type="atLeast"/>
+                  </conditions>
+                </modifier>
                 <modifier type="set" value="Automata (Paragon)" field="ddd7-6f5c-a939-b69e">
                   <conditions>
                     <condition type="atLeast" value="1" field="selections" scope="b178-7d35-136f-d305" childId="cc2a-46fe-bbf3-6ba2" shared="true" includeChildSelections="true"/>
@@ -4365,7 +4395,7 @@ This unit may be upgraded freely as described in their profile, though they may 
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2705-2339-f1ce-d05a" type="max"/>
               </constraints>
               <selectionEntries>
-                <selectionEntry id="5a9d-5fa0-5c22-c3a7" name="Two Power Blade Arrays With In-Built Light Autocannon*" hidden="false" collective="false" import="true" type="upgrade">
+                <selectionEntry id="5a9d-5fa0-5c22-c3a7" name="Two Arlatax Power Claws With In-Built Light Autocannon*" hidden="false" collective="false" import="true" type="upgrade">
                   <constraints>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="642a-18be-c72d-5cf6" type="max"/>
                   </constraints>
@@ -4384,7 +4414,7 @@ This unit may be upgraded freely as described in their profile, though they may 
                         <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="3047-a956-a033-acfb" includeChildSelections="false"/>
                       </constraints>
                     </entryLink>
-                    <entryLink import="true" name="Power Blade Array" hidden="false" id="9108-65fb-af79-a739" type="selectionEntry" targetId="2e78-ef5f-0355-37dc">
+                    <entryLink import="true" name="Arlatax Power Claw" hidden="false" id="9108-65fb-af79-a739" type="selectionEntry" targetId="d692-a9c1-63d5-0191">
                       <constraints>
                         <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="2725-b1c0-6a4e-06c7" includeChildSelections="false"/>
                         <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="58a8-9647-2734-15f8" includeChildSelections="false"/>
@@ -4461,7 +4491,7 @@ This unit may be upgraded freely as described in their profile, though they may 
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9333-c4e7-743d-7608" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                   </constraints>
                 </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="One Abomination Blade &amp; 1 Power Blade Arrays With In-Built Light Autocannon*" hidden="false" id="e967-9be1-4d02-81e8">
+                <selectionEntry type="upgrade" import="true" name="One Abomination Blade &amp; 1 Arlatax Power Claw With In-Built Light Autocannon*" hidden="false" id="e967-9be1-4d02-81e8">
                   <entryLinks>
                     <entryLink import="true" name="Light Autocannon" hidden="false" id="3ae2-62dd-59bd-518f" type="selectionEntry" targetId="8f35-0d01-7cc3-b558">
                       <constraints>
@@ -4469,7 +4499,7 @@ This unit may be upgraded freely as described in their profile, though they may 
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4a4b-bdd4-e3dc-50b8" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                       </constraints>
                     </entryLink>
-                    <entryLink import="true" name="Power Blade Array" hidden="false" id="ed2a-a519-43d4-0cd6" type="selectionEntry" targetId="2e78-ef5f-0355-37dc">
+                    <entryLink import="true" name="Arlatax Power Claw" hidden="false" id="ed2a-a519-43d4-0cd6" type="selectionEntry" targetId="d692-a9c1-63d5-0191">
                       <constraints>
                         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="059f-e73e-61ec-b9e1" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a671-14aa-d1b5-f2b5" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -4499,9 +4529,9 @@ This unit may be upgraded freely as described in their profile, though they may 
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="102b-b333-3585-dd16" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                   </constraints>
                 </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="One Arc Scourge &amp; 1 Power Blade Arrays With In-Built Light Autocannon*" hidden="false" id="32cc-afaa-f4e0-04e2">
+                <selectionEntry type="upgrade" import="true" name="One Arc Scourge &amp; 1 Arlatax Power Claw With In-Built Light Autocannon*" hidden="false" id="32cc-afaa-f4e0-04e2">
                   <entryLinks>
-                    <entryLink import="true" name="Power Blade Array" hidden="false" id="f37c-5b60-dfaa-d037" type="selectionEntry" targetId="2e78-ef5f-0355-37dc">
+                    <entryLink import="true" name="Arlatax Power Claw" hidden="false" id="f37c-5b60-dfaa-d037" type="selectionEntry" targetId="d692-a9c1-63d5-0191">
                       <constraints>
                         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cabd-6417-fe89-0344" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ba43-bc9f-531e-5f52" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -8680,6 +8710,24 @@ not be changed during the battle.</description>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Arlatax Power Claw" hidden="false" id="d692-a9c1-63d5-0191" collective="true">
+      <profiles>
+        <profile name="Arlatax Power Claw" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" hidden="false" id="65d7-3169-8823-e3b8">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+2</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Shred</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Shred" id="398b-0538-f9b2-dc21" hidden="false" targetId="5e7e-1628-8174-6f2c" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
     <selectionEntry type="unit" import="true" name="Skitarii Vanguard Cohort" hidden="false" id="2507-0069-6fb7-d039">
       <entryLinks>
         <entryLink import="true" name="Frag Grenades" hidden="false" id="da59-822b-fb98-7aab" type="selectionEntry" targetId="cf9c-327b-3449-00d7">
@@ -10837,6 +10885,23 @@ Mauler Bolt Cannon Array" field="name"/>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
               </costs>
             </entryLink>
+            <entryLink id="d6f4-9e89-3b45-feb9" name="Extrinsica Melee Weapons" hidden="true" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup">
+              <modifiers>
+                <modifier type="set" field="hidden" value="false">
+                  <conditions>
+                    <condition field="selections" scope="918c-0428-e003-02be" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="fde8-8ce0-5c8c-6029" type="atLeast"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="e092-12a5-ce98-7cac" value="0">
+                  <conditions>
+                    <condition field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2ab9-0e45-405e-056b" type="atLeast"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e092-12a5-ce98-7cac" type="max"/>
+              </constraints>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup id="8f27-98e3-24ad-d455" name="May take one of the following options:" hidden="false" collective="false" import="true">
@@ -12393,6 +12458,7 @@ In addition, it allows her to re-roll failed Characteristic tests other than Lea
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
                   </costs>
                 </entryLink>
+                <entryLink id="1357-6321-5fa2-51cd" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup id="7ef8-e551-156c-043c" name="May exchange their Volkite Serpenta for one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="f59b-83de-605f-db9e">

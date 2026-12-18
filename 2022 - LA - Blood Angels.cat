@@ -7730,6 +7730,7 @@ A unit selected in this manner is considered a &apos;Retinue Squad? The Retinue 
                         </modifier>
                       </modifiers>
                     </entryLink>
+                    <entryLink id="4f4d-7821-d5a2-be1e" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
                   </entryLinks>
                 </selectionEntryGroup>
               </selectionEntryGroups>

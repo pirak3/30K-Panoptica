@@ -6554,17 +6554,27 @@ Additionally, if selected as part of an army that includes Corvus Corax, no mode
                   <constraints>
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9016-8e56-4a9e-0301" type="max"/>
                   </constraints>
+                  <selectionEntryGroups>
+                    <selectionEntryGroup id="80f3-4282-ced3-380b" name="Power Sword" hidden="false" collective="false" import="true" defaultSelectionEntryId="4955-4497-3d48-2a06">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="139f-ccf7-d326-ceeb" type="min"/>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6865-f8c6-ef1e-8bbb" type="max"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink id="4955-4497-3d48-2a06" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7b48-24cf-7d29-1ece" type="max"/>
+                          </constraints>
+                        </entryLink>
+                        <entryLink id="642f-3c6c-4c68-f703" name="Extrinsica Melee Weapons" hidden="false" collective="false" import="true" targetId="7f35-d1a9-f688-8fc3" type="selectionEntryGroup"/>
+                      </entryLinks>
+                    </selectionEntryGroup>
+                  </selectionEntryGroups>
                   <entryLinks>
                     <entryLink id="c7af-d663-a77d-2f8a" name="Needler Sniper Rifle" hidden="false" collective="false" import="true" targetId="9f2d-2c4f-3958-3840" type="selectionEntry">
                       <constraints>
                         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0c09-8d4c-eb8f-9ffa" type="min"/>
                         <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b2cd-8fbd-f45b-84a8" type="max"/>
-                      </constraints>
-                    </entryLink>
-                    <entryLink id="4955-4497-3d48-2a06" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
-                      <constraints>
-                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a34b-b605-340f-4234" type="min"/>
-                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7b48-24cf-7d29-1ece" type="max"/>
                       </constraints>
                     </entryLink>
                   </entryLinks>
