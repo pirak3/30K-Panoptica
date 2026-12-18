@@ -104,7 +104,8 @@ Host-Master and Shield-Hosts, 5 Shield Captains, Allarus Terminator Squad, Conte
 ### Solar Auxilia (p.121-193)
 Lord Marshal Ireton MaSade, Battle Psyker, Furibundus Dreadnought Talon, Possessed Auxilia, Extremis Boarding Rig Section, Enginseer Auxilia Section, Breacher/Infantry Support/Verticalis Drop/Light Armoured/Carnodon Tercios, Chimera, Tempestor Land Speeder Squadron, Hellhound, Avenger, Kelaino, Aello, Ocypete, Hades Breaching Drill, Macharius Omega, Praetorian, Hydra, Sabre Battery, Manticore, Deathstrike, Marauder Bomber/Destroyer, 8 Cohort Doctrines, Warlord Traits, Armoured Marshals, Aethon reprint and additional options on existing units done (back matter p.268-313: Solar Auxilia items built)
 ### Imperialis Militia (p.195-265)
-42 units, 7 new Provenances of War, reprints (Rhino, Termite, Proteus) and additional options on existing units done; not modelled: Knight World provenance, some provenance stat changes, character joining rules
+42 units, 7 new Provenances of War, reprints (Rhino, Termite, Proteus) and additional options on existing units done; not modelled: Knight World provenance, some provenance stat changes, character joining rules; Command/Auxiliary Crew Bays now give Transport, capacity and access points
+Armies of Dark Compliance: shelved (feasible as a separate catalogue linking Legiones Astartes + Militia, like Alpha Legion; spec in work/liber-imperatus/dark-compliance-spec.md)
 ### Sisters of Silence (p.91-119)
 sheets prepared, not yet built
 ### Traders Militant (p.9-53)

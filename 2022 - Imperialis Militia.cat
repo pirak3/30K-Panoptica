@@ -19913,12 +19913,56 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
       </categoryLinks>
       <selectionEntries>
         <selectionEntry id="3f78-cd8f-5c26-9a20" name="Venator Medium Vehicle" page="238" hidden="false" collective="false" import="true" type="model">
+          <modifiers>
+            <modifier type="add" field="category" value="7b0a-a743-a8da-3a39">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditions>
+                    <condition field="selections" scope="3f78-cd8f-5c26-9a20" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="64d7-77c2-d749-f19e" type="atLeast"/>
+                    <condition field="selections" scope="3f78-cd8f-5c26-9a20" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="48c6-64f0-86c9-8821" type="atLeast"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="87f0-bf1c-c17b-4fb8" type="min"/>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7647-95c1-193d-cded" type="max"/>
           </constraints>
           <profiles>
             <profile id="9e6a-9a10-c190-26a0" name="Venator Medium Vehicle" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle">
+              <modifiers>
+                <modifier type="set" field="e555-4aed-dfcc-c0b4" value="Vehicle (Third-line, Transport)">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="3f78-cd8f-5c26-9a20" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="64d7-77c2-d749-f19e" type="atLeast"/>
+                        <condition field="selections" scope="3f78-cd8f-5c26-9a20" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="48c6-64f0-86c9-8821" type="atLeast"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+                <modifier type="set" field="0c90-79e2-f768-e547" value="8">
+                  <conditions>
+                    <condition field="selections" scope="3f78-cd8f-5c26-9a20" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="64d7-77c2-d749-f19e" type="atLeast"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="e217-1b1e-9494-3e3e" value="One Access Point on each side of the hull.">
+                  <conditions>
+                    <condition field="selections" scope="3f78-cd8f-5c26-9a20" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="64d7-77c2-d749-f19e" type="atLeast"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="0c90-79e2-f768-e547" value="14">
+                  <conditions>
+                    <condition field="selections" scope="3f78-cd8f-5c26-9a20" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="48c6-64f0-86c9-8821" type="atLeast"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="e217-1b1e-9494-3e3e" value="One Access Point on each side of the hull and one at the rear.">
+                  <conditions>
+                    <condition field="selections" scope="3f78-cd8f-5c26-9a20" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="48c6-64f0-86c9-8821" type="atLeast"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
               <characteristics>
                 <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle (Third-line)</characteristic>
                 <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">16</characteristic>
@@ -19932,6 +19976,22 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
               </characteristics>
             </profile>
           </profiles>
+          <infoLinks>
+            <infoLink id="478e-0fa3-7e69-4acb" name="Infantry Transport" hidden="true" targetId="0c6b-9cc1-5801-3e83" type="rule">
+              <modifiers>
+                <modifier type="set" field="hidden" value="false">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="3f78-cd8f-5c26-9a20" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="64d7-77c2-d749-f19e" type="atLeast"/>
+                        <condition field="selections" scope="3f78-cd8f-5c26-9a20" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="48c6-64f0-86c9-8821" type="atLeast"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
           <selectionEntryGroups>
             <selectionEntryGroup id="dc36-d989-aec7-dbd5" name="1) May exchange its Turret Mounted Gravis Multi-Laser for one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="e975-3317-c9ff-1a41">
               <constraints>
@@ -22636,6 +22696,23 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
           </constraints>
           <profiles>
             <profile id="faf0-a381-58b5-2221" name="Goliath Heavy Vehicle" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle">
+              <modifiers>
+                <modifier type="set" field="e217-1b1e-9494-3e3e" value="One Access Point on each side of the hull.">
+                  <conditions>
+                    <condition field="selections" scope="1a8a-0218-f43f-cae0" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="64d7-77c2-d749-f19e" type="atLeast"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="0c90-79e2-f768-e547" value="14">
+                  <conditions>
+                    <condition field="selections" scope="1a8a-0218-f43f-cae0" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="48c6-64f0-86c9-8821" type="atLeast"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" field="e217-1b1e-9494-3e3e" value="One Access Point on each side of the hull and one at the rear.">
+                  <conditions>
+                    <condition field="selections" scope="1a8a-0218-f43f-cae0" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="48c6-64f0-86c9-8821" type="atLeast"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
               <characteristics>
                 <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle (Reinforced, Transport, Third-Line)</characteristic>
                 <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">12</characteristic>
