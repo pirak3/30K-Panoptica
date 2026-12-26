@@ -1584,15 +1584,12 @@ Brace - The Reacting unit must make a Morale check. If the Check is failed, the 
     <categoryEntry id="f479-3c81-1e42-1b3a" name="Gargantuan Unit Sub-type" publicationId="cb13-da24-e6da-75b3" page="21" hidden="false">
       <rules>
         <rule id="a19b-971c-e2d9-7a4a" name="Gargantuan Unit Sub-type" publicationId="cb13-da24-e6da-75b3" page="21" hidden="false">
-          <description>• Models with the Gargantuan Unit Sub-type have the Eternal Warrior and Fearless special rules.
-• Models with the Gargantuan Unit Sub-type are not affected by special rules that negatively modify their Characteristics (other than Wounds).
-• Models with the Gargantuan Unit Sub-type are not slowed by Difficult Terrain and automatically pass Dangerous Terrain tests – but may not pass through or end their move in Impassable Terrain.
+          <description>• Models with the Gargantuan Unit Sub-type are not affected by special rules that negatively modify their Characteristics (other than Wounds). Note that this does not affect modifiers to Strength and Toughness conferred by the Daemon Unit Type.
 • Models with the Gargantuan Unit Sub-type count as ten models for the purposes of determining if the model is outnumbered by another unit.
-• Models with the Gargantuan Unit Sub-type may only make Reactions triggered by models with the Armiger, Dreadnought, Primarch or Vehicle Unit Type, or any model with a Wounds Characteristic of 8 or more.
-• Successful Wounds scored by attacks with the Poisoned or Fleshbane special rules must be re-rolled against models with the Gargantuan Unit Sub-type.
-• A model with the Gargantuan Unit Sub-type may attack with all weapons they have in each Shooting Attack they make, including as part of a Reaction.
-• A model with the Gargantuan Unit Sub-type may make Shooting Attacks with Heavy and Ordnance weapons, counts as Stationary even if it moved in the preceding Movement phase, and may declare Charges as normal regardless of any Shooting Attacks made in the same turn.
-• No model that does not have the Gargantuan Unit Sub-type may join a unit that includes a model with the Gargantuan Unit Sub-type.
+• Models with the Gargantuan Unit Sub-type may only make Reactions triggered by models with the Armiger, Dreadnought, Primarch, Mechanised or Vehicle Unit Type, or any model with a Wounds Characteristic of 8 or more.
+• Successful Wounds scored by attacks with the Poisoned (X) or Fleshbane special rules must be re-rolled against models with the Gargantuan Unit Sub-type.
+• A model with the Gargantuan Unit Sub-type may attack with all weapons it has in each Shooting Attack it makes including as part of a Reaction.
+• No model that does not have the Gargantuan Unit Sub-type may join a unit that includes a model with the Gargantuan Unit Sub-type, and no model with the Gargantuan Unit Sub-type may join a unit that does not have the Gargantuan Unit Sub-type.
 • A model with the Gargantuan Unit Sub-type ignores all effects (both detrimental and beneficial) of all Psychic Powers and cannot be Wounded or affected by any Attack with the Psychic Focus special rule. Weapons with the Force special rule that are used to make Attacks against a model with the Gargantuan Unit Sub-type are not affected and are resolved normally.
 •  Any unit entirely composed of models with the Gargantuan Unit Type may choose to ignore the Heroic Stand Special Rule, ignoring any penalties normally applied for declining a Challenge, unless the Challenge was issued by a model with the Knight, Gargantuan, Titan, Primarch, or Daemon Primarch Unit Types</description>
         </rule>

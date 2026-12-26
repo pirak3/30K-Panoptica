@@ -120,6 +120,10 @@ Units: done
 - Sikari Dar, Knight Ensign Covenant, Indictor/Perditor/Shrike/Impetor/Arbiter Cadres, Repressor Automata Maniple, Silent Sisterhood Rhino and Grav-Rhino, Otos Transport Craft, Aymhari Interceptor, Caedecius Exoframe Cadre, Stymphalia Attack Craft, additional options on existing units, Anathema/Breach the Veil/Seal the Veil reprints: done
 
 
+## **Daemons**
+- Daemons of the Ruinstorm (Legacies v1.0): checked against the PDF and fixed
+- Bound Daemons (The Burning of Ohmn-Mat): Bound Cor'bax Utterblight added, other Bound units checked
+
 ## Standards
 
 

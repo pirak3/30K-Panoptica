@@ -138,6 +138,8 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[Imperialis Militia]` Added special rule `[Close-Quarters Boarding Protocol]`
   - `[Daemons of the Ruinstorm]` Added special rule `[Daemonic Hordes]`
   - `[Mechanicum]` Added `[Arlatax Power Claw]` (-, +2, AP2, Melee, Shred)
+- **Units** (Exemplary Battles: The Burning of Ohmn-Mat):
+  - `[Bound Daemons]` Added `[Bound Cor'bax Utterblight]` - Lords of War (with Bulky (6) from Liber Panoptica v5.3)
 
 ### Changed
 - **Units / Points**:
@@ -319,6 +321,18 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[Solar Auxilia]` `[Rapier Battery]`: option group renamed Gravis Multi-Laser
   - Rule text typos: `[Mechanised Unit Sub-type]` ("hadthe"), `[Legacy of the Great Crusade]` ("and and"), `[Sentry Protocols]`, `[Grim Purpose]`, `[Clade Vanus Infocyte Assassin]` ("Super-heavy")
   - Weapon typos: `[Hookfang]`, `[Mori Quake Cannon]`, `[Nemesis Quake Cannon]`, `[Nemesis Volcano Cannon]`, `[Aiolos Missile Launcher]` ("Auot-Servo"), `[Laser Blaster]` ("Ignores Cove"), `[Stormhammer Cannon]` ("Ordinance"), `[Mortifier Bolter]` ("Breachint"), `[Two Falax Blades]`, `[Exterminator Autocannon]` and `[Magna-Melta Array]` (missing inch mark), `[Conversion Destructor]` (quote marks)
+- **Daemons** (checked against Legacies: Daemons of the Ruinstorm v1.0 and The Burning of Ohmn-Mat):
+  - `[Daemons of the Ruinstorm]` `[Sovereign Greatblade]`: Brutal (2) -> Brutal (3), matching the profile
+  - `[Daemons of the Ruinstorm]` `[Dark Flame]`: Torrent (5") and Fleshbane rule links added
+  - `[Daemons of the Ruinstorm]` `[Ruinstorm Arch-Daemon]`: Hammer of Wrath (3) -> (D3), +1 with Immaterial Wings or Aetheric Flight
+  - `[Daemons of the Ruinstorm]` `[Ka'bandha Unbound]`: no longer has the Bound Sub-type; `[Eternal Rivalry]` Victory point is lost at the end of the battle
+  - `[Daemons of the Ruinstorm]` `[Samus Unbound]` `[Whispers of Madness]`: only affects models without the Daemon Unit Type
+  - `[Bound Daemons]` `[Bound Daemon Regent]` `[Regent Blade]`: no longer renamed "Murderous Strike (5+)" in the roster; Murderous Strike (5+) rule link added
+  - `[Bound Daemons]` `[Bound Ka'bandha]` `[Incarnadine Wings]`: unprinted Reserves / Breach the Veil clause removed
+  - `[Bound Daemons]` `[Brute Armaments]`: Range "Melee" -> "-"
+  - `[Daemon Library]` `[Aetheric Dominion (Heedless Slaughter)]`: +1 to Charge rolls added (also the Corrupted Engines copy)
+  - `[Daemon Library]` `[Aetheric Dominion (Malevolent Artifice)]`: "unmodified Toughness" (also the Corrupted Engines copy); `[Aetheric Dominion (Infernal Tempest)]` wording; editor notes removed from rule texts
+  - `[Horus Heresy]` `[Gargantuan Unit Sub-type]`: text now matches the printed rule (4 unprinted bullets removed; Mechanised in the Reactions list; Poisoned (X); join restriction works both ways; Daemon Unit Type note)
 
 ## Release Archive
 ## [2026-11-20]

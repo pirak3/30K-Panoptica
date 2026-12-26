@@ -4,7 +4,7 @@ DONE
 -- Legion Praevian and Corrupted Engines (Page 123) Balance Change
 Weapons
 All done, incl. Extrinsica Melee Weapons
-v5.3 FAQ/errata (pp.104-144): DONE. Open: Cor'Bax Utterblight (shelved until the Daemons of the Ruinstorm work); Aethon Missile Battery (needs the Beta-Garmon datasheet)
+v5.3 FAQ/errata (pp.104-144): DONE. Cor'Bax Utterblight done (Bulky (6) on both versions); open: Aethon Missile Battery (needs the Beta-Garmon datasheet)
 ###
 First pass on centurion detachments
 ## Ingenium
@@ -107,6 +107,11 @@ Lord Marshal Ireton MaSade, Battle Psyker, Furibundus Dreadnought Talon, Possess
 42 units, 7 new Provenances of War, reprints (Rhino, Termite, Proteus) and additional options on existing units done; not modelled: Knight World provenance, some provenance stat changes, character joining rules; Command/Auxiliary Crew Bays now give Transport, capacity and access points
 Armies of Dark Compliance: shelved (feasible as a separate catalogue linking Legiones Astartes + Militia, like Alpha Legion; spec in work/liber-imperatus/dark-compliance-spec.md)
 ### Sisters of Silence (p.91-119)
-Sikari Dar, Knight Ensign Covenant, Indictor/Perditor/Shrike/Impetor/Arbiter Cadres, Repressor Automata Maniple, Silent Sisterhood Rhino and Grav-Rhino, Otos Transport Craft, Aymhari Interceptor, Caedecius Exoframe Cadre, Stymphalia Attack Craft, additional options on existing units, Anathema/Breach the Veil/Seal the Veil reprints done; not modelled: Eater of Daemons extra Fast Attack slots
+Sikari Dar, Knight Ensign Covenant, Indictor/Perditor/Shrike/Impetor/Arbiter Cadres, Repressor Automata Maniple, Silent Sisterhood Rhino and Grav-Rhino, Otos Transport Craft, Aymhari Interceptor, Caedecius Exoframe Cadre, Stymphalia Attack Craft, additional options on existing units, Anathema/Breach the Veil/Seal the Veil reprints done; not modelled: Sikari Dar +1 Reaction Allotment (Assault phase)
 ### Traders Militant (p.9-53)
 out of scope for now
+## Daemons
+### Daemons of the Ruinstorm (Legacies v1.0)
+All units, wargear, weapons and rules checked against the PDF and fixed (Liber Panoptica v5.3 changes kept)
+### Bound Daemons (Exemplary Battles: The Burning of Ohmn-Mat, p.10-23)
+Bound Cor'bax Utterblight added; Bound Samus, Bound Daemon Regent, Bound Daemon Brutes, Bound Ka'bandha, Aetheric Dominions, Bound sub-type checked and fixed
