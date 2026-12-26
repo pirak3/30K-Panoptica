@@ -1839,7 +1839,7 @@ If a Skimmer is Immobilised or Wrecked, its base is removed, if possible. If thi
           <description>• A unit that includes at least one model with the Anathema Sub-type may not be directly targeted by any Psychic Power or use any Psychic power or make attacks with a Psychic Weapon, Psychic Powers whose effects would otherwise be applied to a unit that includes at least one model with the Anathema Sub-type (due to area of effect, scattering or other rules) have no effect, but are not cancelled and may continue to affect other units.
 • A model with the Anathema Sub-type that is allocated Wounds caused by a Psychic Weapon (which is any weapon granted to a unit or model by a Psychic Discipline) will always fail to Wound without any dice being rolled and any special rules attached to that Psychic Weapon will not trigger. Any Wounds allocated to a model with the Anathema Unit Sub-type caused by a Force Weapon gain no benefit from the Force, Achean
 Force, or Soul Tear special rules, but are otherwise resolved as normal. These effects do not apply to a model with the Transport Sub-type that has models with the Anathema Sub-type Embarked within, unless the model with the Transport Sub-type also has the Anathema Sub-type.
-• All models that no not have the Anathema Sub-type but are part of a unit that includes one of more models with the Anathema Sub-type, suffer a penalty of -2 to their Leadership Characteristic. Any unit with at least one model within 6&quot; of a model with the Anathema Sub-type suffers a penalty of -1 to the Leadership of all models in the unit that do not also have the Anathema Sub-type, or -2 if that unit includes one of more models with the Corrupted Unit Sub-type. Note that these two penalties are not cumulative; they apply only the more severe penalty. However, they do stack with other special that modify Leadership (such as Fear (X)).
+• All models that do not have the Anathema Sub-type, but are part of a unit that includes one or more models with the Anathema Sub-type, suffer a penalty of -2 to their Leadership Characteristic, and models with the Anathema Sub-type suffer a penalty of -1 to their Leadership. Any unit with at least one model within 6&quot; of a model with the Anathema Sub-type suffers a penalty of -1 to the Leadership of all models in that unit that do not also have the Anathema Sub-type, or -2 if that unit includes one or more models with the Corrupted or Psyker Sub-types, or the Daemon Unit Type. Note that these two penalties are not cumulative; they apply only the most severe penalty. However, they do stack with other Special Rules that modify Leadership (such as the Fear (X) Special Rule).
 • A unit that is Embarked on a Vehicle, Fortification or Building suffers no penalties to its Leadership Characteristic due to the Anathema Sub-type, However, units with the Stubborn special rule do suffer penalties to their Leadership from the effects of this Sub-type (note that this only applies to the Stubborn special rule, and other special rules that ignore penalties to Leadership ignore the effects of the Anathema Sub-type).
 
 
@@ -2010,6 +2010,17 @@ Victory Conditions: At the end of the game, the player who has scored the most V
     <categoryEntry name="Warsmith:" id="12db-45af-ea8f-f46a" hidden="false"/>
     <categoryEntry id="6fa2-36c0-3a79-c8d1" name="Lord Crius (Tag)" hidden="true"/>
     <categoryEntry id="a7e0-160d-0851-8df0" name="The Keys of Hel (Tag)" hidden="true"/>
+    <categoryEntry id="bd8d-a96f-9cec-2f19" name="Sycophantica Sub-type" hidden="false">
+      <rules>
+        <rule id="53e9-8078-d580-7f1c" name="Sycophantica Sub-type" hidden="false">
+          <description>The following rules apply to all models with the Sycophantica Sub-type:
+• As long as a unit including models with the Sycophantica Unit Sub-type also includes at least one model with the Character Unit Sub-type, the unit may make Reactions, even if their Unit Type would normally restrict this.
+• A model with the Sycophantica Unit Sub-type may fire all weapons they are equipped with in each Shooting Attack they make, including as part of a Reaction where eligible.
+• Models with the Sycophantica Unit Sub-type may fire Heavy and Ordnance weapons and count as Stationary even if they moved in the preceding Movement phase, and may declare Charges as normal regardless of any Shooting Attacks made in the same turn.
+• Models with the Sycophantica Unit Sub-type ignore any penalties to their Initiative Characteristic when Charging into or through Difficult Terrain or Dangerous Terrain.</description>
+        </rule>
+      </rules>
+    </categoryEntry>
   </categoryEntries>
   <forceEntries>
     <forceEntry id="d926-652f-8436-30ce" name="1. Crusade Force Organisation Chart" hidden="false">
@@ -2262,6 +2273,34 @@ Victory Conditions: At the end of the game, the player who has scored the most V
               </repeats>
               <conditions>
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="9701-be1b-d4cc-9129" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Chamber: Moritoi"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" field="5474-d2f8-4d1d-66be" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" field="5474-d2f8-4d1d-66be" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="2" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" field="9be6-5622-8583-ba24" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" field="9be6-5622-8583-ba24" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="2" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
               </conditions>
             </modifier>
           </modifiers>
@@ -2780,6 +2819,20 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition field="selections" scope="force" value="4" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d3bb-bdf9-4478-9553" type="atLeast"/>
               </conditions>
             </modifier>
+            <modifier type="increment" field="2ede-2dee-1530-5c26" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" field="2ede-2dee-1530-5c26" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="2" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
+              </conditions>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="2ede-2dee-1530-5c26" type="max"/>
@@ -3158,6 +3211,34 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="9701-be1b-d4cc-9129" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Chamber: Moritoi"/>
               </conditions>
             </modifier>
+            <modifier type="increment" field="cb3f-e02c-4b94-4ee1" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" field="cb3f-e02c-4b94-4ee1" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="2" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" field="1366-12f8-c5b8-dedc" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" field="1366-12f8-c5b8-dedc" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="2" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
+              </conditions>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="cb3f-e02c-4b94-4ee1" type="max"/>
@@ -3491,6 +3572,22 @@ Victory Conditions: At the end of the game, the player who has scored the most V
           </constraints>
         </categoryLink>
         <categoryLink name="Fast Attack:" hidden="false" id="d3d1-76a1-fc81-00e2" targetId="20ef-cd01-a8da-376e" primary="false">
+          <modifiers>
+            <modifier type="increment" field="895f-4c15-d42e-3e3e" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" field="895f-4c15-d42e-3e3e" value="1">
+              <comment>Sikari Dar: up to two additional Fast Attack choices, Pursuer Cadre only</comment>
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5ba2-98f1-a156-383d" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Sikari Dar"/>
+                <condition type="atLeast" value="2" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
+              </conditions>
+            </modifier>
+          </modifiers>
           <constraints>
             <constraint type="max" value="2" field="selections" scope="force" shared="true" id="895f-4c15-d42e-3e3e" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
           </constraints>
@@ -11958,13 +12055,15 @@ Hull Mounted (Rear) Mounted Twin-linked Heavy Bolter or Heavy Flamers</character
             </modifier>
           </modifiers>
           <characteristics>
-            <characteristic name="Description" typeId="4c0f-7e2f-586c-9305">Instead of making a Shooting Attack, a Psyker with this Psychic Power may select a point within 12&quot; and at least 3&quot; away from any enemy model or Impassable Terrain – place a 3&quot; Blast marker to represent the Warp Rift until this power is resolved.
+            <characteristic name="Description" typeId="4c0f-7e2f-586c-9305">Instead of making a Shooting Attack, a Psyker with this Psychic Power may select a point within 12&quot; and at least 3&quot; away from any enemy model or Impassable Terrain - place a Blast (3&quot;) Marker to represent the Warp Rift until this power is resolved.
 
-The controlling player may then choose to make a Psychic check for the Esoterist. If the Check is failed or not taken then the chosen point is scattered as per the normal rules for Scatter. If it scatters onto Impassable Terrain, within 3&quot; of an enemy model, or off of the edge of the battlefield then the Esoterist suffers Perils of the Warp, and the chosen point is moved the minimum distance required in a direction of the controlling player’s choice to place it clear of all Impassable Terrain, on the battlefield, and at least 3&quot; away from any enemy model. If the Check is passed then the Warp Rift does not scatter.
+The Controlling Player may then choose to make a Psychic check for the model casting this Psychic Power. If the Check is failed or not taken then the chosen point is scattered as per the normal rules for Scatter. If it scatters onto Impassable Terrain, within 3&quot; of an enemy model, or off of the edge of the battlefield then the model casting this Psychic Power suffers Perils of the Warp, and the chosen point is moved the minimum distance required in a direction of the Controlling Player&apos;s choice to place it clear of all Impassable Terrain, on the battlefield, and at least 3&quot; away from any enemy model. If the Check is passed then the Warp Rift does not scatter.
 
-Once the final location of the chosen point is determined, the Esoterist’s controlling player may choose to deploy up to one of the Ruinstorm Daemon units in Reserves onto the battlefield (that player may choose to place no units if they wish). That unit moves onto the battlefield from any point along the edge of the blast marker placed to represent the Warp Rift as if it was entering play from Reserves, treating the Warp Rift marker as though it was the controlling player’s battlefield edge.
+Once the final location of the chosen point is determined, the model casting this Psychic Power&apos;s Controlling Player may choose to deploy up to one of the Ruinstorm Daemon units in Reserves onto the battlefield (that player may choose to place no units if they wish). That unit moves onto the battlefield from any point along the edge of the Blast marker placed to represent the Warp Rift as if it was entering play from Reserves, treating the Warp Rift marker as though it was the Controlling Player&apos;s battlefield edge.
 
-Once all models in the unit have moved onto the battlefield, the Warp Rift marker is removed from play. The Daemon unit brought into play by use of this power may be targeted by the Interceptor Reaction and may act as normal in the Shooting phase in which it arrives and may declare a Charge in the Assault phase of the turn in which it enters play.</characteristic>
+Once all models in the unit have moved onto the battlefield, the Warp Rift marker is removed from play. The Daemon unit brought into play by use of this power may be targeted by the Interceptor Reaction and may act as normal in the Shooting phase in which it arrives and may declare a Charge in the Assault phase of the turn in which it enters play.
+
+Note that to use this power, a player will need access to the Ruinstorm Daemons Army List.</characteristic>
           </characteristics>
         </profile>
         <profile id="a84d-ecca-26d1-4d10" name="Void Darts" publicationId="a716-c1c4-7b26-8424" page="107" hidden="false" typeId="cede-0217-1b10-2a34" typeName="Psychic Weapon">
@@ -11984,7 +12083,7 @@ Once all models in the unit have moved onto the battlefield, the Warp Rift marke
             </modifier>
           </modifiers>
           <characteristics>
-            <characteristic name="Description" typeId="4c0f-7e2f-586c-9305">Instead of making a Shooting Attack, a Psyker with this Psychic Power may select a single anemy unit composed entirely of models with the Daemon Unit Type or Corrupted Unit Sub-type that is within line of sight and has at least one model within 18&quot; of the Psyker. All models in the target unit must reduce their Strength and Toughness by 1 (to a minimum of Toughtness and Strength 1) until the end of the target unit&apos;s controlling player&apos;s next turn - the controlling player of the Psyker using this Power may then choose to make a Psychic check from the Psyker If the Check is passed the target unit also suffers Perils of the Warp, and if the Check is failed then both the target unit and the Psyker using this Psychic Power suffer Perils of the Warp.</characteristic>
+            <characteristic name="Description" typeId="4c0f-7e2f-586c-9305">Instead of making a Shooting Attack, a Psyker with this Psychic Power may select a single enemy unit composed entirely of models with the Daemon Unit Type or Corrupted Unit Sub-type that is within line of sight and has at least one model within 18&quot; of the Psyker. All models in the target unit must reduce their Strength and Toughness by 1 (to a minimum of Toughness or Strength 1) until the end of the target unit&apos;s Controlling Player&apos;s next turn – the Controlling Player of the Psyker using this Power may then choose to make a Psychic check for the Psyker. If the Check is passed the target unit also suffers Perils of the Warp, and if the Check is failed then both the target unit and the Psyker using this Psychic Power suffer Perils of the Warp.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -13540,6 +13639,202 @@ When any enemy unit is deployed to the battlefield from Reserves, a unit that in
       </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="30"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7cf8-3f52-2876-60e9" name="Venatari Jump Harness" publicationId="15a4-fc68-502d-48a9" page="159" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="6be9-082b-8b9d-0e91" name="Venatari Jump Harness" publicationId="15a4-fc68-502d-48a9" page="159" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+          <characteristics>
+            <characteristic name="Description" typeId="347e-ee4a-764f-6be3">At the start of the controlling player’s Movement phase, a model with a Venatari jump harness may set its Move Characteristic to a value of 14 for the duration of the controlling player’s turn (sometimes referred to as ‘activating’ the jump harness). This allows a model with a Venatari jump harness to move up to 14&quot;, regardless of the Movement Characteristic shown on its profile and gain any other benefits of a Movement Characteristic of 14 (including the bonus to Charge distance). In addition, all models with a Venatari jump harness that has been activated ignore terrain while Moving and Charging, but must take Dangerous Terrain tests as normal when beginning or ending its Movement in Dangerous Terrain. A model with an activated Venatari jump harness treats all Difficult Terrain as Dangerous Terrain and may move over both friendly and enemy models or units without penalty – but must end its Movement at least 1&quot; away from any model from another unit.
+
+A model with a Venatari jump harness may still Run, if it would normally be able to Run (this does not allow units that include any models with the Heavy Unit Sub-type to Run). When making a Run move for a model with an activated Venatari jump harness, add the Initiative Characteristic of that model to 14 to determine how far it may move – the model ignores terrain and models from other units while making a Run move with a Venatari jump harness as noted above, but may not make Shooting Attacks or Declare a Charge in the same turn in which it has Run as per the normal rules for Running.
+
+During a Reaction made in any Phase, a player may not choose to activate a model’s Venatari jump harness pack to gain any bonus to their Movement Characteristic.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="15a6-0836-aac1-240d" name="Enhanced Arachnus Blaze Cannon" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="4095-04da-3a02-2dd3" name="Enhanced Arachnus Blaze Cannon" publicationId="15a4-fc68-502d-48a9" page="143" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">24"</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 4, Lance, Exoshock (6+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="3df8-52d9-be32-27e9" name="Exoshock (X)" hidden="false" targetId="69ca-318a-b47a-7a3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Exoshock (6+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="236c-39bc-91e5-49c8" name="Lance" hidden="false" targetId="3d6b-9e0b-56f0-8a1e" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="94ed-c2ef-d612-1ef9" name="Corvae Las-Pulser" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="c5f6-786b-5a20-f429" name="Corvae Las-Pulser" publicationId="15a4-fc68-502d-48a9" page="143" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">24&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 3</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d066-58b3-e43a-b8ad" name="Twin-linked Corvae Las-Pulser" hidden="false" collective="true" import="true" type="upgrade">
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+      <profiles>
+        <profile id="2b30-0fdc-02d3-e855" name="Twin-linked Corvae Las-Pulser" publicationId="15a4-fc68-502d-48a9" page="143" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">24&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">9</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 3, Twin-linked</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="b74e-72b3-fada-1e63" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="0a81-d083-41a1-82d9" name="Iliastus Accelerator Cannon Arrays" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="b91f-5c29-b2db-7c3c" name="Iliastus Accelerator Cannon Arrays" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">48"</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 6, Rending (6+), Brutal (2), Twin-linked</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="9f16-fc8c-3738-83ac" name="Rending (X)" hidden="false" targetId="0ac9-fab7-aef3-de1d" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Rending (6+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="ca1b-eea7-a43f-3018" name="Brutal (X)" hidden="false" targetId="5079-1fec-d32b-8b84" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Brutal (2)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="5020-246f-6e1d-6e77" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="7346-97b2-65e8-f3b4" name="Spiculus Bolt Launcher" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="b622-717c-7593-faf0" name="Spiculus Bolt Launcher" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 8, Pinning</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="d632-55fc-cf5d-666d" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="32df-0489-fa00-a1f2" name="Twin-linked Spiculus Bolt Launcher" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="4d0d-bf82-3340-0c38" name="Twin-linked Spiculus Bolt Launcher" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">36&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">4</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 8, Pinning, Twin-linked</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="6298-344c-4cb3-8bef" name="Pinning" hidden="false" targetId="1c96-205c-59a0-3cf2" type="rule"/>
+        <infoLink id="c91f-5b35-2927-5382" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="50a3-987d-8087-4708" name="Solarite Power Lance" hidden="false" collective="false" import="true" type="upgrade">
+      <profiles>
+        <profile id="a054-3f56-0058-9b35" name="Solarite Power Lance" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">10</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Armourbane (Melee), Two-handed, Sudden Strike (3)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="74e6-59df-78fa-966c" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Armourbane (Melee)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="92f2-180d-97a8-099e" name="Two-handed" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
+        <infoLink id="91f6-7d63-b4bc-6e44" name="Sudden Strike (X)" hidden="false" targetId="58b3-7d84-b92d-1363" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Sudden Strike (3)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="4e5a-43f5-605d-0f4f" name="Twin-linked Adrathic Devastator" hidden="false" collective="true" import="true" type="upgrade">
+      <profiles>
+        <profile id="2589-f9af-0659-15ea" name="Twin-linked Adrathic Devastator" publicationId="15a4-fc68-502d-48a9" page="145" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">18&quot;</characteristic>
+            <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">6</characteristic>
+            <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
+            <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Heavy 2, Instant Death, Armourbane (Ranged), Breaching (4+), Gets Hot, Ejector Blowout, Twin-linked</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink id="cedc-4b87-e716-47e6" name="Armourbane (X)" hidden="false" targetId="cb59-f920-f071-7cd4" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Armourbane (Ranged)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="e25d-41a3-441d-b3e3" name="Gets Hot" hidden="false" targetId="679f-9d97-5ace-a652" type="rule"/>
+        <infoLink id="ef9e-7b9a-f808-9cf2" name="Instant Death" hidden="false" targetId="9e96-fff1-b916-d9a3" type="rule"/>
+        <infoLink id="22ba-5bb6-673f-dc73" name="Twin-linked" hidden="false" targetId="8542-ee9d-e2fa-52fe" type="rule"/>
+        <infoLink id="bcfb-4146-8696-94c0" name="Breaching (X)" hidden="false" targetId="a760-f736-1bf3-fa3c" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Breaching (4+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Ejector Blowout" id="348a-49be-3eec-dca9" hidden="false" type="rule" targetId="f563-36d2-c284-44c9"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
   </sharedSelectionEntries>
@@ -21764,6 +22059,9 @@ Once the final position of the placed model is determined, deploy the rest of th
     <rule id="6e09-391c-c107-abfa" name="Paired Weapons" hidden="false">
       <description>Some weapons require they are used together to achieve full effectiveness.
 A model armed with a weapon with this Special Rule gains an extra Attack.</description>
+    </rule>
+    <rule id="cddf-1c58-2eb7-98b9" name="Burst (X)" hidden="false">
+      <description>If this weapon inflicts a Hit then instead of one Hit it inflicts a number of Hits equal to the number in brackets included as part of the Special Rule.</description>
     </rule>
   </sharedRules>
   <sharedProfiles>

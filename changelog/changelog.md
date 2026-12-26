@@ -88,6 +88,20 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[Imperialis Militia]` Added `[Marauder Destroyer]` - Lords of War
   - `[Imperialis Militia]` Added `[Praetor Armoured Assault Launcher]` - Lords of War
   - `[Imperialis Militia]` Added `[Crassus Armoured Assault Transport]` - Lords of War
+  - `[Sisters of Silence]` Added `[Sikari Dar]` - HQ (up to two extra Fast Attack choices for Pursuer Cadres, outside the Chamber limit)
+  - `[Sisters of Silence]` Added `[Knight Ensign Covenant]` - Elites (0-1)
+  - `[Sisters of Silence]` Added `[Indictor Cadre]` - Elites
+  - `[Sisters of Silence]` Added `[Perditor Cadre]` - Elites
+  - `[Sisters of Silence]` Added `[Repressor Automata Maniple]` - Elites
+  - `[Sisters of Silence]` Added `[Silent Sisterhood Rhino Transport]` - Dedicated Transport
+  - `[Sisters of Silence]` Added `[Silent Sisterhood Grav-Rhino Transport]` - Dedicated Transport
+  - `[Sisters of Silence]` Added `[Shrike Cadre]` - Fast Attack
+  - `[Sisters of Silence]` Added `[Impetor Cadre]` - Fast Attack
+  - `[Sisters of Silence]` Added `[Arbiter Cadre]` - Fast Attack
+  - `[Sisters of Silence]` Added `[Otos Transport Craft]` - Fast Attack
+  - `[Sisters of Silence]` Added `[Aymhari Interceptor]` - Fast Attack
+  - `[Sisters of Silence]` Added `[Caedecius Exoframe Cadre]` - Heavy Support
+  - `[Sisters of Silence]` Added `[Stymphalia Attack Craft]` - Heavy Support
 - **Weapons & Wargear**:
   - `[Adrathic Decimator]`, `[Balistus Grenade Launcher]`, `[Interceptor Lance]`, `[Salvo Launcher]`, `[Tempest Spear]`, `[Twin-Linked Infernus Firepike]`, `[Iliastus Accelerator Cannon Arrays]`, `[Two Lastrum Bolt Cannon]`
   - `[Allarus Terminator Armour]`, `[Custodes Dawneagle Jetbike]`, `[Auric Shackles]`, `[Tenebris Praetoria]`, `[Vexillum Imperatus]`
@@ -99,6 +113,9 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[Imperialis Militia]` `[Arc Welder]`, `[Augmetic Fist]`, `[Circular Stone Saw]`, `[Fusion Pistol]`, `[Gem Extractor]`, `[Griffon Mortar]`, `[Heavy Mining Laser]`, `[Heavy Mortar]`, `[Heavy Power Weapon]`, `[Heavy Rock Cutter]`, `[Heavy Rock Drill]`, `[Heavy Rock Saw]`, `[Heavy Seismic Cannon]`, `[Kinfolk Arc Welder]`, `[Lasblaster]`, `[Mining Laser]`, `[Monstrous Appendage]`, `[Praetor Launcher]`, `[Seismic Cannon]`, `[Seismic Crusher]`, `[Sentinel Powerlifter]`, `[Shuriken Catapult]`, `[Shuriken Pistol]`, `[Stone Burner]`, `[Storm-Welder]`, `[Thudd Launcher]`, `[Impaler Harpoon]`, `[Tainted Blade]`, `[Tainted Axe]`, `[Tainted Maul]`
   - `[Imperialis Militia]` `[Auxiliary Crew Bay]`, `[Command Crew Bay]`, `[Exo-Driller Armour]`, `[Sawtooth Rockgrinder]`, `[Shredder Prow]`, `[Militia Jet Pack]`, `[Great War Beasts]` (9 beasts), `[Power Pack]` (Kinfolk Helots)
   - `[Horus Heresy]` `[Praetorian Battle Cannon]` and the `[Combat Transporter]` rule moved to the shared file (previously only in Solar Auxilia / Legiones Astartes)
+  - `[Sisters of Silence]` `[Executor Great-Blade]`, `[Heavy Snare Cannon]`, `[Impetus Lance]`, `[Indictor Axe]`, `[Needle Cavalcade]`, `[Nightfall]`, `[Reclaimator-Chainclaw]`, `[Shrike Talon]`, `[Sinistrae Magnificat]`, `[Terminus Power Claw]`, `[Twin-linked Vratine Bolter]`, `[Vratine Bolt Cannon]`, `[Vratine Rotary Missile Launcher]`
+  - `[Sisters of Silence]` `[Alkonost Combat Bike]`, `[Halian Heavy Jetbike]`, `[Vigilant Standard]`, `[Vratine Chainmail]`, `[Vratine Voidplate]`
+  - `[Horus Heresy]` Shared copies of `[Venatari Jump Harness]`, `[Enhanced Arachnus Blaze Cannon]`, `[Corvae Las-Pulser]`, `[Twin-linked Corvae Las-Pulser]`, `[Iliastus Accelerator Cannon Arrays]`, `[Spiculus Bolt Launcher]`, `[Solarite Power Lance]`, `[Twin-linked Adrathic Devastator]` (moved from Legio Custodes so Sisters of Silence can use them)
 - **Rules & Abilities**:
   - `[Legio Custodes]` Added special rules `[Auramite Talon]`, `[Master of the Shield-Hosts]`, `[Slayer of Kings]`, `[Honoured Ancient]`
   - `[Legio Custodes]` Added the 5 Shield-Hosts (`[Aquilan Shield]`, `[Dread Host]`, `[Emissaries Imperatus]`, `[Shadow Keepers]`, `[Solar Watch]`) with `[Auric Guardians]`, `[For the Future of All Mankind]`, `[Moiraides Strike]`, `[Shining Fleet]`, `[Taloned Onslaught]`, `[Vaults of Rython]`, `[Walkers in Shadow]`
@@ -112,6 +129,8 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[Imperialis Militia]` Added 7 Provenances of War: `[Acolytes of the Saviour Emperor]`, `[Knight World]`, `[Mark of the Aeldari]`, `[Mining Colony]`, `[Ratling Enclave]`, `[Trailblazers]`, `[Voidborne Raiders]` (their options, slot changes and bans where the data can express them)
   - `[Imperialis Militia]` Added special rules `[Alpha Psyker]`, `[Among the Flock]`, `[Armies of Dark Compliance]`, `[Astra Telepathica]`, `[Astropathic Communication]`, `[Bunker Drop]`, `[Engine Overcharge]`, `[Exposed Compartment]`, `[Feeding Frenzy]`, `[Household Retinue]`, `[Inspiring Rhetoric]`, `[It's Dark In Dere!]`, `[Militia Venetaris]`, `[Mindless Aggression]`, `[Power Pack]`, `[Psychic Mastery (X)]`, `[Regenerating Horror]`, `[Resonance (X)]`, `[Restricted Trajectory]`, `[Shoot Sharp and Scarper]`, `[The Warmaster's Due]`, `[Titanic Weight]`, `[Underground Advance]`, `[Unrestrained Power]`
   - `[Horus Heresy]` Added special rule `[Rapid Insertion]`; `[Mech Library]` Added special rule `[Open-Topped (X)]`
+  - `[Sisters of Silence]` Added special rules `[Abominant Aura]`, `[Armoured Doors]`, `[Harbingers of Judgement]`, `[Psykana-Battery]`, `[Silence Descends]`, Warlord Trait `[Eater of Daemons]`; `[Vigilant Covenant]` is now a shared rule (book wording)
+  - `[Horus Heresy]` Added special rule `[Burst (X)]` and the `[Sycophantica Sub-type]`
 - **Liber Panoptica v5.3 (pp.104-144)**:
   - `[Horus Heresy]` Added the `[Extrinsica Melee Weapons]`: `[Accelerator Hammer]`, `[Aetheric Whisper-Blade]`, `[Arcanite Shock Maul]`, `[Biocore Shatterblade]`, `[Gyrocyclic Reaper Blade]`, `[Hydragyric Executioner]`, `[Nanofractal Falchion]`, `[Paired Mirrorblades]` (army-wide max 1; available wherever a Paragon Blade can be bought)
   - `[Horus Heresy]` Added special rules `[Brittle]`, `[Countermeasures]`, `[Dimensional Edge (X)]`, `[Felling Blow]`, `[Gyrocoil Charge]`, `[Riposte (X)]`, `[Shattered Legionary]`
@@ -219,6 +238,16 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[Sisters of Silence]` `[Pursuer Cadre]`: Mistress Execution Blade 10 -> 5; Pursuit Beasts with Execution Blade 5 pts cheaper (Caiman 20 -> 15, others 15 -> 10)
   - `[Sisters of Silence]` `[Questora Cadre]`: bolter exchange now per model (+5)
   - `[Sisters of Silence]` `[Raptora Cadre]`: Raptora with Options has Artificer Armour (was Vratine Armour)
+  - `[Sisters of Silence]` `[Subjugator Cadre]`: any model may take a Power Weapon or Charnabal Weapon (+10)
+  - `[Sisters of Silence]` `[Eradicator Cadre]`: Assault Needler (+5) added to the bolter exchange
+  - `[Sisters of Silence]` `[Knight Vestal Covenant]`: may exchange Vratine Armour for Artificer Armour (+10)
+  - `[Sisters of Silence]` `[Knight Abyssal]`, `[Knight Centura]`: Indictor Axe added to both weapon slots
+  - `[Sisters of Silence]` `[Questora Cadre]`: bolter exchange adds Minor Combi-weapon (+5), Magna Combi-weapon (+10), Plasma Gun (+10), Meltagun (+15)
+  - `[Sisters of Silence]` `[Raptora Cadre]`: Power Weapon, Charnabal Weapon or Indictor Axe for the blade
+  - `[Sisters of Silence]` Cadres may take a `[Silent Sisterhood Rhino Transport]` or `[Grav-Rhino]` as Dedicated Transport (one transport per unit, with the Kharon); Perditor Cadre may also take a Termite Assault Drill
+  - `[Sisters of Silence]` `[Vratine Grenade Launcher]` (reprint): Krak is Assault 1, no Rupture
+  - `[Horus Heresy]` `[Anathema Sub-type]`: Leadership penalties updated to the Liber Imperatus reprint (Anathema models -1; -2 for Corrupted, Psyker or Daemon units)
+  - `[Horus Heresy]` `[Breach the Veil]`, `[Seal the Veil]`: text updated to the Liber Imperatus reprint
   - `[Daemons of the Ruinstorm]` `[Ruinstorm Daemon Beasts]`: A 3 -> 4 with Daemon Armaments
   - `[Daemons of the Ruinstorm]` `[Ruinstorm Daemon Swarms]`: Swarm -> Daemonic Hordes
   - `[Mechanicum]` `[Arlatax Battle-Automata Maniple]`: Power Blade Arrays -> Arlatax Power Claws (same costs); +1 Attack with two claws (was footnote only)
@@ -264,6 +293,7 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[World Eaters]` `[The Crimson Path]`: a Centurion on a bike no longer counts as both Infantry and non-Infantry; Clade Assassins count as Infantry; previously untagged units (e.g. Deathstorm, Contemptor variants, Land Raider Dionysus, Esoterist daemons, several named characters) are now counted; Warsmith and Iron-Father consuls no longer count as an extra unit
   - `[Salamanders]` `[The Covenant of Fire]`: now requires a Centurion (Cataphractii/Tartaros too) with the Champion consul
 - **BattleScribe Structure**:
+  - `[Legio Custodes]` `[Twin-linked Corvae Las-Pulser]`: profile now shows Twin-linked (it showed the plain Corvae Las-Pulser profile)
   - `[Pallas Attack Speeder Squadron]`: no longer counts each Pallas model as a separate unit
   - `[Legio Custodes]` Custodes vehicle units now carry the `[Vehicle Unit:]` category, so vehicles are counted once per unit
   - `[Coronus Grav-carrier]`: as a Dedicated Transport it is now hidden for Custodian Guard, Sentinel Guard and Sagittarum Guard Squads of more than 6 models (Transport Capacity 18, Bulky (3))

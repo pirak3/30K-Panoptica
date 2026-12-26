@@ -117,7 +117,7 @@ Units: done
 #### **Imperialis Militia**
 - 42 units (Ascendant Rogue Psyker, Astropath, Mounted Command Cadre, Demagogue Cadre, Ratlings, Enginseer Detachment, Kinfolk Exo-Drillers, Ogryn Beastmasters, Voidjumpers, Aurox/Chimera/Rhino Advancer, Mutated Spawn, Hellhound, Centaur, Salamander, Pegasus, Kelainos, Wolf, Achilles, Venator, Carnodon, Hades, Greater Mutated Spawn, Sabre, Macharius/Omega, Malcador Defensor, Minotaur, Praetorian, Hydra, Manticore, Helios, Goliath, Ironcrawler, Artillery Battery, Marauders, Praetor, Crassus), 7 new Provenances of War, reprints and additional options on existing units: done
 #### **Sisters of Silence**
-- sheets prepared, not yet built
+- Sikari Dar, Knight Ensign Covenant, Indictor/Perditor/Shrike/Impetor/Arbiter Cadres, Repressor Automata Maniple, Silent Sisterhood Rhino and Grav-Rhino, Otos Transport Craft, Aymhari Interceptor, Caedecius Exoframe Cadre, Stymphalia Attack Craft, additional options on existing units, Anathema/Breach the Veil/Seal the Veil reprints: done
 
 
 ## Standards

@@ -107,6 +107,6 @@ Lord Marshal Ireton MaSade, Battle Psyker, Furibundus Dreadnought Talon, Possess
 42 units, 7 new Provenances of War, reprints (Rhino, Termite, Proteus) and additional options on existing units done; not modelled: Knight World provenance, some provenance stat changes, character joining rules; Command/Auxiliary Crew Bays now give Transport, capacity and access points
 Armies of Dark Compliance: shelved (feasible as a separate catalogue linking Legiones Astartes + Militia, like Alpha Legion; spec in work/liber-imperatus/dark-compliance-spec.md)
 ### Sisters of Silence (p.91-119)
-sheets prepared, not yet built
+Sikari Dar, Knight Ensign Covenant, Indictor/Perditor/Shrike/Impetor/Arbiter Cadres, Repressor Automata Maniple, Silent Sisterhood Rhino and Grav-Rhino, Otos Transport Craft, Aymhari Interceptor, Caedecius Exoframe Cadre, Stymphalia Attack Craft, additional options on existing units, Anathema/Breach the Veil/Seal the Veil reprints done; not modelled: Eater of Daemons extra Fast Attack slots
 ### Traders Militant (p.9-53)
 out of scope for now
