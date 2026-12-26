@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="ac63-5340-2e9e-1eb6" name="Daemons - Daemons of the Ruinstorm" gameSystemId="28d4-bd2e-4858-ece6" gameSystemRevision="77" revision="2014" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="ac63-5340-2e9e-1eb6" name="Daemons - Daemons of the Ruinstorm" gameSystemId="28d4-bd2e-4858-ece6" gameSystemRevision="77" revision="2015" battleScribeVersion="2.03" type="catalogue">
   <entryLinks>
     <entryLink import="false" name="Daemons of the Ruinstorm" hidden="false" type="selectionEntry" id="e271-f450-1c28-5b7b" targetId="afca-3047-fb26-d097">
       <constraints>
@@ -412,7 +412,7 @@
         </modifierGroup>
       </modifierGroups>
       <rules>
-        <rule name="Lords of Ruinstorm" id="a9e4-3423-553d-45f2" hidden="false">
+        <rule name="Lords of the Ruinstorm" id="a9e4-3423-553d-45f2" hidden="false">
           <description>Only one model with this Special Rule may be included per 1,500 points in your army.</description>
         </rule>
       </rules>
@@ -1137,7 +1137,7 @@
                     <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
                     <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
                     <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
-                    <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                    <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
                     <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">7</characteristic>
                     <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
                   </characteristics>
@@ -1531,7 +1531,7 @@
             <modifier type="set" field="name" value="Æthereal Invulnerability (6+)"/>
           </modifiers>
         </infoLink>
-        <infoLink name="Swarm" hidden="false" type="rule" id="eea2-a8c-2c72-49ba" targetId="0bc2-fcb2-dd25-c10a"/>
+        <infoLink name="Daemonic Hordes" hidden="false" type="rule" id="9bbf-d120-71dd-f14b" targetId="f788-6b14-bbba-e1f5"/>
         <infoLink name="Support Squad" hidden="false" type="rule" id="8282-b9ea-e72a-3905" targetId="768e-56d6-ca52-24ae"/>
       </infoLinks>
       <modifiers>
@@ -2360,43 +2360,59 @@
         <infoLink name="Hammer of Wrath (X)" id="49f2-61f9-7a5d-df07" hidden="false" targetId="aec0-c3aa-1e4e-1779" type="rule">
           <modifiers>
             <modifier type="set" value="Hammer of Wrath (" field="name"/>
-            <modifier type="append" value="3" field="name">
+            <modifier type="append" value="D3" field="name">
               <conditionGroups>
                 <conditionGroup type="and">
                   <conditions>
                     <condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="6508-4f6a-0dc1-8f56" shared="true" includeChildSelections="true"/>
                     <condition type="equalTo" value="0" field="selections" scope="1fbb-b82e-ae1e-5a12" childId="fd64-626a-d3d4-9b8e" shared="true" includeChildSelections="true"/>
+                    <condition type="equalTo" value="0" field="selections" scope="1fbb-b82e-ae1e-5a12" childId="7647-8112-eaf7-fbea" shared="true" includeChildSelections="true"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
             </modifier>
-            <modifier type="append" value="4" field="name">
+            <modifier type="append" value="D3+1" field="name">
               <conditionGroups>
                 <conditionGroup type="or">
                   <conditionGroups>
                     <conditionGroup type="and">
                       <conditions>
                         <condition type="notInstanceOf" value="0" field="selections" scope="ancestor" childId="6508-4f6a-0dc1-8f56" shared="true" includeChildSelections="true"/>
-                        <condition type="equalTo" value="1" field="selections" scope="1fbb-b82e-ae1e-5a12" childId="fd64-626a-d3d4-9b8e" shared="true" includeChildSelections="true"/>
                       </conditions>
+                      <conditionGroups>
+                        <conditionGroup type="or">
+                          <conditions>
+                            <condition type="atLeast" value="1" field="selections" scope="1fbb-b82e-ae1e-5a12" childId="fd64-626a-d3d4-9b8e" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="1fbb-b82e-ae1e-5a12" childId="7647-8112-eaf7-fbea" shared="true" includeChildSelections="true"/>
+                          </conditions>
+                        </conditionGroup>
+                      </conditionGroups>
                     </conditionGroup>
                     <conditionGroup type="and">
                       <conditions>
                         <condition type="instanceOf" value="0" field="selections" scope="ancestor" childId="6508-4f6a-0dc1-8f56" shared="true" includeChildSelections="true"/>
                         <condition type="equalTo" value="0" field="selections" scope="1fbb-b82e-ae1e-5a12" childId="fd64-626a-d3d4-9b8e" shared="true" includeChildSelections="true"/>
+                        <condition type="equalTo" value="0" field="selections" scope="1fbb-b82e-ae1e-5a12" childId="7647-8112-eaf7-fbea" shared="true" includeChildSelections="true"/>
                       </conditions>
                     </conditionGroup>
                   </conditionGroups>
                 </conditionGroup>
               </conditionGroups>
             </modifier>
-            <modifier type="append" value="5" field="name">
+            <modifier type="append" value="D3+2" field="name">
               <conditionGroups>
                 <conditionGroup type="and">
                   <conditions>
                     <condition type="instanceOf" value="0" field="selections" scope="ancestor" childId="6508-4f6a-0dc1-8f56" shared="true" includeChildSelections="true"/>
-                    <condition type="equalTo" value="1" field="selections" scope="1fbb-b82e-ae1e-5a12" childId="fd64-626a-d3d4-9b8e" shared="true" includeChildSelections="true"/>
                   </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="1fbb-b82e-ae1e-5a12" childId="fd64-626a-d3d4-9b8e" shared="true" includeChildSelections="true"/>
+                        <condition type="atLeast" value="1" field="selections" scope="1fbb-b82e-ae1e-5a12" childId="7647-8112-eaf7-fbea" shared="true" includeChildSelections="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
                 </conditionGroup>
               </conditionGroups>
             </modifier>
@@ -2561,7 +2577,7 @@ In addition, any weapons a model with this Special Rule is equipped with which 
           <profiles>
             <profile id="1b4c-e515-77c9-2971" name="Ka’bandha" publicationId="8775-88f5-cfdd-24f6" page="18" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
               <characteristics>
-                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Bound, Character, Gargantuan, Unique)</characteristic>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Character, Gargantuan, Unique)</characteristic>
                 <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
                 <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">8</characteristic>
                 <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
@@ -2581,7 +2597,6 @@ In addition, any weapons a model with this Special Rule is equipped with which 
           </constraints>
           <categoryLinks>
             <categoryLink targetId="e699-d9cd-e68e-46d9" id="0b73-2e58-4df4-ba67" name="Daemon Unit Type" primary="false"/>
-            <categoryLink targetId="40f3-05e8-5ddc-636a" id="e4d3-276d-44de-a989" name="Bound Sub-type" primary="false"/>
             <categoryLink targetId="f75a-d5c1-59ba-5c5a" id="4ed8-8d0c-4551-920b" name="Character" primary="false"/>
             <categoryLink targetId="f479-3c81-1e42-1b3a" id="da7c-602d-4e7d-9d56" name="Gargantuan Unit Sub-type" primary="false"/>
             <categoryLink targetId="aa94-5c65-d1f1-46a4" id="cdd4-71f1-40f8-bb47" name="Unique Sub-type" primary="false"/>
@@ -2719,7 +2734,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
           <description>If any enemy army includes Sanguinius, the following Secondary Objective comes into effect:
 
 
-If Sanguinius is removed as a casualty while fighting in a Challenge against Ka&apos;bandha Unbound, Ka&apos;bandha Unbound&apos;s controlling player scores 2 Victory points – this is in addition to any points scored for Slay the Warlord. However, if Ka&apos;bandha Unbound is removed as a casualty while it is fighting in a Challenge against Sanguinius, Ka&apos;bandha Unbound&apos;s controlling player instead loses 1 Victory point.</description>
+If Sanguinius is removed as a casualty while fighting in a Challenge against Ka&apos;bandha Unbound, Ka&apos;bandha Unbound&apos;s controlling player scores 2 Victory points – this is in addition to any points scored for Slay the Warlord. However, if Ka&apos;bandha Unbound is removed as a casualty while it is fighting in a Challenge against Sanguinius, Ka&apos;bandha Unbound&apos;s controlling player instead loses 1 Victory point at the end of the battle.</description>
         </rule>
         <rule id="9d1a-b131-9bc-6bb8" name="Scythe of Hatred" publicationId="8775-88f5-cfdd-24f6" page="19" hidden="false">
           <description>At the end of any Assault phase, after the results of any combats have been worked out and Sweeping Advances and Consolidations have been completed, Ka&apos;bandha Unbound may make a special Scythe of Hatred attack. To resolve this attack, the controlling player places a Hellstorm template with the narrow end in contact with Ka&apos;bandha Unbound&apos;s base. Any unit with models underneath the template suffers a number of automatic S6, AP- Hits equal to the number of unsaved Wounds caused by Melee Attacks made by Ka&apos;bandha during the preceding Assault phase (this does not include any modifiers to the score used to determine who won a Combat).</description>
@@ -3082,7 +3097,7 @@ The End and the Death – When fighting in a Challenge, successful Invulnerable 
       <rules>
         <rule id="5e11-449-7dab-87f5" name="Whispers of Madness" publicationId="8775-88f5-cfdd-24f6" page="21" hidden="false">
           <description>• If Samus Unbound has been placed in Reserves and has not yet arrived on the battlefield, Reserves rolls made by an opposing player to bring units into play from Reserve are modified by -1. This modifier does not stack with any other negative modifiers to Reserves rolls – use the highest single modifier instead.
-• Any model within 18&quot; of Samus Unbound must reduce its Leadership by -2 when making Psychic checks. This modifier is cumulative with other effects that reduce Leadership for the purposes of making Psychic checks.
+• Any model without the Daemon Unit Type within 18&quot; of Samus Unbound must reduce its Leadership by -2 when making Psychic checks. This modifier is cumulative with other effects that reduce Leadership for the purposes of making Psychic checks.
 • While locked in combat, Samus Unbound increases the value of its Fear (1) special rule to Fear (2).</description>
         </rule>
       </rules>
@@ -3197,6 +3212,14 @@ During a Reaction made in any Phase, a player may not choose to activate a model
           </characteristics>
         </profile>
       </profiles>
+      <infoLinks>
+        <infoLink name="Torrent (X)" hidden="false" type="rule" id="2043-9a4f-adeb-7615" targetId="5cfb-fc94-e6db-43b8">
+          <modifiers>
+            <modifier type="set" value="Torrent (5&quot;)" field="name"/>
+          </modifiers>
+        </infoLink>
+        <infoLink name="Fleshbane" hidden="false" type="rule" id="ac81-20e6-4067-1c38" targetId="40cd-9505-253c-e76f"/>
+      </infoLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ace4-e5e3-a30b-f25"/>
       </constraints>
@@ -3307,7 +3330,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
         </infoLink>
         <infoLink name="Brutal (X)" hidden="false" type="rule" id="7e61-ceb4-1ce2-b07a" targetId="5079-1fec-d32b-8b84">
           <modifiers>
-            <modifier type="set" value="Brutal (2)" field="name"/>
+            <modifier type="set" value="Brutal (3)" field="name"/>
           </modifiers>
         </infoLink>
         <infoLink name="Unwieldy" hidden="false" type="rule" id="7920-b67a-ca03-2d1e" targetId="1570-c21a-881f-8b8a"/>
@@ -3446,6 +3469,10 @@ For example, an army with three models with the Herald of Unreality special rule
 The model’s controlling player may then choose to move one of the Daemon units that were placed into Reserves using this special rule onto the battlefield. That unit moves onto the battlefield from any point along the edge of the Blast marker placed to represent the Warp Rift as if it was entering play from Reserves, treating the Warp Rift marker as though it was the controlling player’s battlefield edge (note that it is not treated as the controlling player’s battlefield edge for any other purposes).
 
 Once all models in the selected units have moved onto the battlefield, the Warp Rift marker is removed from play. The Daemon unit brought into play by use of this power may act as normal in the Shooting phase in which it arrives and may declare a Charge in the Assault phase of the turn in which it enters play.</description>
+    </rule>
+    <rule name="Daemonic Hordes" hidden="false" id="f788-6b14-bbba-e1f5">
+      <description>If a model with the Daemonic Hordes Special Rule suffers an unsaved Wound from a Blast (any size) or Template weapon, each unsaved Wound is multiplied to two unsaved Wounds.
+In addition, a model with this Special Rule cannot suffer Instant Death as a result of any Attack which has a Strength value of double its Toughness Characteristic - Though attacks which would otherwise inflict Instant Death in this way may not benefit from the Feel No Pain (X) or Corrupted Resilience Special Rule. Attacks which have the Instant Death Special Rule in their profile are unaffected by this Special Rule and function normally.</description>
     </rule>
   </sharedRules>
   <selectionEntries>

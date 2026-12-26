@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="e545-295b-4cd9-f235" name="Daemons - Bound Daemons" revision="13" battleScribeVersion="2.03" library="false" gameSystemId="28d4-bd2e-4858-ece6" gameSystemRevision="56" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" id="e545-295b-4cd9-f235" name="Daemons - Bound Daemons" revision="14" battleScribeVersion="2.03" library="false" gameSystemId="28d4-bd2e-4858-ece6" gameSystemRevision="56" type="catalogue">
   <entryLinks>
     <entryLink id="250f-d164-bb7e-7025" name="Bound Daemon Brutes" hidden="false" collective="false" import="false" targetId="519f-866e-e6fe-20e0" type="selectionEntry">
       <modifiers>
@@ -119,6 +119,25 @@
       </constraints>
       <categoryLinks>
         <categoryLink id="3a46-adef-3012-3e57" name="Allegiance:" hidden="false" targetId="e90d-e5a8-f42d-da84" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="9fca-18db-4043-eeee" name="Bound Cor&#x2019;bax Utterblight" hidden="false" collective="false" import="false" targetId="ab77-4e79-ec28-9470" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition field="selections" scope="roster" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f9c0-0c5a-3e24-58c7" type="equalTo"/>
+                <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f9c0-0c5a-3e24-58c7" type="equalTo"/>
+                <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="58a7-8821-3cd9-c73" type="notInstanceOf"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="dcd4-fb92-3c73-7198" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="c9cd-97cd-3eb2-d858" name="Lords of War:" hidden="false" targetId="c658-dc6b-727b-c488" primary="true"/>
       </categoryLinks>
     </entryLink>
   </entryLinks>
@@ -454,9 +473,6 @@ The End and the Death – When fighting in a Challenge, successful Invulnerable 
           </categoryLinks>
           <selectionEntries>
             <selectionEntry id="afba-e14e-6344-820f" name="Regent Blade" publicationId="cb13-da24-e6da-75b3" page="17" hidden="false" collective="true" import="true" type="upgrade">
-              <modifiers>
-                <modifier type="set" field="name" value="Murderous Strike (5+)"/>
-              </modifiers>
               <constraints>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="920e-1593-41bc-e328" type="min"/>
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="658f-d6b8-3900-9ab7" type="max"/>
@@ -473,6 +489,11 @@ The End and the Death – When fighting in a Challenge, successful Invulnerable 
               </profiles>
               <infoLinks>
                 <infoLink id="66ca-585c-b316-9f75" name="Two-handed" hidden="false" targetId="4c23-e863-a569-7617" type="rule"/>
+                <infoLink id="8ae5-f5e6-2cea-ab69" name="Murderous Strike (X)" hidden="false" targetId="93b9-1454-0e7c-42ae" type="rule">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Murderous Strike (5+)"/>
+                  </modifiers>
+                </infoLink>
                 <infoLink name="Daemonic Armaments" id="98b2-caf4-0e68-8046" hidden="false" type="rule" targetId="e30b-4e6e-1845-e081"/>
               </infoLinks>
               <costs>
@@ -695,7 +716,7 @@ Ka’bandha may be selected as part of a Lords of War Detachment for any army wi
           <profiles>
             <profile id="285f-a2dd-d335-b416" name="Incarnadine Wings" publicationId="cb13-da24-e6da-75b3" page="20" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
               <characteristics>
-                <characteristic name="Description" typeId="347e-ee4a-764f-6be3">At the start of the controlling player’s Movement phase, or when entering play from Reserves or via the Breach the Veil Psychic Power, a model with Incarnadine Wings may set its Movement Characteristic to a value of 14 for the duration of the controlling player’s turn (sometimes referred to as ‘activating’ this special rule). This allows a model with Incarnadine Wings to move up to 14&quot;, regardless of the Movement Characteristic shown on their profile and gain any other benefits of a Movement Characteristic of 14 (including the bonus to Charge distance). In addition, models with Incarnadine Wings that have been activated ignore terrain while Moving and Charging, but must take Dangerous Terrain tests as normal when beginning or ending their Movement in Dangerous Terrain. A model with Incarnadine Wings that has been activated treats all Difficult Terrain as Dangerous Terrain and may move over both friendly and enemy models or units without penalty – but must end its Movement at least 1&quot; away from any model from another unit.
+                <characteristic name="Description" typeId="347e-ee4a-764f-6be3">At the start of the controlling player’s Movement phase, a model with Incarnadine Wings may set its Movement Characteristic to a value of 14 for the duration of the controlling player’s turn (sometimes referred to as ‘activating’ this special rule). This allows a model with Incarnadine Wings to move up to 14&quot;, regardless of the Movement Characteristic shown on their profile and gain any other benefits of a Movement Characteristic of 14 (including the bonus to Charge distance). In addition, models with Incarnadine Wings that have been activated ignore terrain while Moving and Charging, but must take Dangerous Terrain tests as normal when beginning or ending their Movement in Dangerous Terrain. A model with Incarnadine Wings that has been activated treats all Difficult Terrain as Dangerous Terrain and may move over both friendly and enemy models or units without penalty – but must end its Movement at least 1&quot; away from any model from another unit.
 A model with Incarnadine Wings may still Run if it would normally be able to Run (this does not allow units that include any models with the Heavy Sub-type to Run). When making a Run move for a model with activated Incarnadine Wings, add the Initiative Characteristic of the model to 14 to determine how far it may move – the model ignores terrain and models from other units while making a Run move with Incarnadine Wings as previously noted, but may not make Shooting Attacks or declare a Charge in the same turn in which it has Run as per the normal rules for Running.
 During a Reaction made in any Phase, a player may not choose to activate a model’s Incarnadine Wings to gain any bonus to its Movement Characteristic.</characteristic>
               </characteristics>
@@ -867,7 +888,7 @@ During a Reaction made in any Phase, a player may not choose to activate a model
       <profiles>
         <profile name="Brute Armaments" typeId="1a1a-e592-2849-a5c0" typeName="Weapon" hidden="false" id="91d8-a78b-05f4-2795" publicationId="cb13-da24-e6da-75b3" page="18">
           <characteristics>
-            <characteristic name="Range" typeId="95ba-cda7-b831-6066">Melee</characteristic>
+            <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
             <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">User</characteristic>
             <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">3</characteristic>
             <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Two-Handed, Murderous Strike (5+), Rending (6+)</characteristic>
@@ -888,6 +909,166 @@ During a Reaction made in any Phase, a player may not choose to activate a model
         </infoLink>
         <infoLink name="Daemonic Armaments" id="ca29-e656-deb9-4632" hidden="false" type="rule" targetId="e30b-4e6e-1845-e081"/>
       </infoLinks>
+    </selectionEntry>
+    <selectionEntry id="ab77-4e79-ec28-9470" name="Bound Cor&#x2019;bax Utterblight" publicationId="cb13-da24-e6da-75b3" page="21" hidden="false" collective="false" import="true" type="unit">
+      <modifiers>
+        <modifier type="add" field="category" value="9231-183c-b97b-63f9">
+          <conditions>
+            <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="8cf6-d802-d054-6a86" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="true" field="hidden">
+          <comment>Centurion Game Mode: no models with Toughness 8 or higher</comment>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="fe56-62d3-b563-ad2b" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="23da-0333-c1be-e600" type="max"/>
+        <constraint field="selections" scope="roster" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="1510-fa9b-04d1-88f0" type="max"/>
+      </constraints>
+      <profiles>
+        <profile id="7160-e5a4-c5d4-c7a7" name="Bound Cor’bax Utterblight" publicationId="cb13-da24-e6da-75b3" page="21" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+          <characteristics>
+            <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Daemon (Character, Monstrous, Psyker, Bound, Unique)</characteristic>
+            <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+            <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">7</characteristic>
+            <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+            <characteristic name="S" typeId="e478-41d4-a092-48a8">7</characteristic>
+            <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">8</characteristic>
+            <characteristic name="W" typeId="57ee-1126-32a9-5672">9</characteristic>
+            <characteristic name="I" typeId="62d3-22d7-2d49-52dc">5</characteristic>
+            <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">5</characteristic>
+            <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+            <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="fce7-ac29-b739-fc23" name="Herald of Pestilence" publicationId="cb13-da24-e6da-75b3" page="22" hidden="false">
+          <description>Bound Cor’bax Utterblight is a Psyker and gains the Biomancy Disciplines from the Core Psychic Discipline (see the Warhammer: The Horus Heresy – Age of Darkness Rulebook, page 325) at no additional points cost and may not select any other Psychic Disciplines.</description>
+        </rule>
+        <rule id="9da9-5a2d-3dcc-9edc" name="Noisome Tide of Flesh" publicationId="cb13-da24-e6da-75b3" page="22" hidden="false">
+          <description>Bound Cor’bax Utterblight suffers no penalty for moving or Charging through Difficult Terrain. In addition, when Bound Cor’bax Utterblight is destroyed, nearby units suffer a Strength 6, AP- Hit for each model within 5" that does not have the Daemon Unit Type. Any unit that suffers one or more Hits from this effect must take an immediate Pinning test. Once all Hits and Pinning tests are resolved, Bound Cor’bax Utterblight is then removed from the battlefield.</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink id="b1ef-c5af-d2fa-0af8" name="Bound Malefica" hidden="false" targetId="e2de-47bf-2a1c-45e5" type="rule"/>
+        <infoLink id="7193-b607-935d-5ea5" name="Æthereal Invulnerability (X)" hidden="false" targetId="e05e-ed23-64fb-a535" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Æthereal Invulnerability (4+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="f64b-be8f-c903-6ac4" name="Empyrean Avatar" hidden="false" targetId="c694-20c8-455-baca" type="rule"/>
+        <infoLink id="682c-7296-f78d-a6b5" name="Adamantium Will (X+)" hidden="false" targetId="4380-44a5-f01a-d964" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Adamantium Will (3+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="7bb4-a825-389d-195f" name="Hammer of Wrath (X)" hidden="false" targetId="aec0-c3aa-1e4e-1779" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Hammer of Wrath (D3+1)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="cf9b-ff6a-816c-79ba" name="It Will Not Die (X)" hidden="false" targetId="2784-d0be-a4e2-890f" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="It Will Not Die (4+)"/>
+          </modifiers>
+        </infoLink>
+        <infoLink id="454c-e2f3-b917-cd66" name="Traitor" hidden="false" targetId="eff2-8b0e-21da-2f0d" type="rule"/>
+        <infoLink id="cc5b-bedd-b27c-2d87" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <comment>Bulky (6): Liber Panoptica v5.3 balance change (not printed in the Exemplary Battle)</comment>
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (6)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink id="d46f-b07e-c055-9b5f" name="Bound Sub-type" hidden="false" targetId="40f3-05e8-5ddc-636a" primary="false"/>
+        <categoryLink id="731c-5319-6210-d615" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+        <categoryLink id="1aa5-d1b2-06bd-41d3" name="Monstrous Sub-type" hidden="false" targetId="7d95-f9d1-440a-67bd" primary="false"/>
+        <categoryLink id="dcc4-887d-19e0-76c7" name="Psyker:" hidden="false" targetId="6e0c-29ba-a445-8321" primary="false"/>
+        <categoryLink id="4ab9-5890-aa62-9ef0" name="Unique Sub-type" hidden="false" targetId="aa94-5c65-d1f1-46a4" primary="false"/>
+        <categoryLink id="044e-2afb-47f2-a991" name="Daemon Unit Type" hidden="false" targetId="e699-d9cd-e68e-46d9" primary="false"/>
+        <categoryLink id="6be2-bd67-b867-38e5" name="Putrid Corruption" hidden="false" targetId="8cf6-d802-d054-6a86" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="c9c9-5a71-18c6-bab8" name="Warlord Trait: Lord of Decay" publicationId="cb13-da24-e6da-75b3" page="21" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="6e77-82a6-b42a-d419" value="1">
+              <conditions>
+                <condition field="selections" scope="ab77-4e79-ec28-9470" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="0176-56a3-d590-b103" type="greaterThan"/>
+              </conditions>
+            </modifier>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition field="selections" scope="ab77-4e79-ec28-9470" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="0176-56a3-d590-b103" type="equalTo"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8629-6fc4-0382-27ba" type="max"/>
+            <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6e77-82a6-b42a-d419" type="min"/>
+          </constraints>
+          <profiles>
+            <profile id="87ef-67fe-a485-92ba" name="Warlord Trait: Lord of Decay" publicationId="cb13-da24-e6da-75b3" page="21" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
+              <characteristics>
+                <characteristic name="Text" typeId="c68e-2cda-b67b-baca">Bound Cor’bax Utterblight may always be selected as an army’s Warlord even if it is not part of the Primary Detachment or an HQ choice. If chosen as the army’s Warlord, Bound Cor’bax Utterblight automatically has Lord of Decay as its Warlord Trait and may not select any other.
+
+Lord of Decay – All units with the Daemon Unit Type and the Ætheric Dominion (Putrid Corruption) special rule within 3" of Bound Cor’bax Utterblight can re-roll failed Damage Mitigation rolls provided to them by the Ætheric Dominion (Putrid Corruption) and Feel No Pain (X) special rules. In addition, an army whose Warlord has this Trait may make an additional Reaction in the Movement phase as long as Bound Cor’bax Utterblight has not been removed as a casualty.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="f3ff-b5be-3028-27bb" name="Noxious Maw" publicationId="cb13-da24-e6da-75b3" page="22" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bcc2-60e5-89ad-ad59" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d2ea-588d-04cf-2585" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="1e65-0e81-3d8c-fc36" name="Noxious Maw" publicationId="cb13-da24-e6da-75b3" page="22" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+              <characteristics>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">+1</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">2</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Murderous Strike (4+)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="4138-bf81-af8b-8cf4" name="Murderous Strike (X)" hidden="false" targetId="93b9-1454-0e7c-42ae" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Murderous Strike (4+)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <entryLinks>
+        <entryLink id="2c08-69e6-f807-9b76" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry"/>
+        <entryLink import="true" name="Putrid Corruption" hidden="false" type="selectionEntry" id="bb07-3dab-8f3c-0302" targetId="b7db-bf16-47c5-dc05">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="633d-4094-5c0e-d22a"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Samus, Ka’bandha &amp; Cor'bax Warlord stuff" hidden="false" id="3fed-6f5b-0c41-095d" collective="false" targetId="092d-3716-36f8-8988" type="selectionEntry"/>
+        <entryLink import="true" name="Psychic Discipline: Biomancy" hidden="false" type="selectionEntry" id="2875-3019-7dac-d9d2" targetId="861c-3744-c4ff-ef6c">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="bdf5-288e-7175-c54c"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e351-e5c4-fa2f-64a0"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="430"/>
+      </costs>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
