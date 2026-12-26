@@ -3,7 +3,8 @@
 All notable changes to the BattleScribe Data Repository will be documented in this file.
 
 ---
-## [Unreleased] - Current branch
+## Release Archive
+## [2026-12-26]
 
 ### Added
 - **Units** (Liber Imperatus v1.2):
@@ -334,7 +335,6 @@ All notable changes to the BattleScribe Data Repository will be documented in th
   - `[Daemon Library]` `[Aetheric Dominion (Malevolent Artifice)]`: "unmodified Toughness" (also the Corrupted Engines copy); `[Aetheric Dominion (Infernal Tempest)]` wording; editor notes removed from rule texts
   - `[Horus Heresy]` `[Gargantuan Unit Sub-type]`: text now matches the printed rule (4 unprinted bullets removed; Mechanised in the Reactions list; Poisoned (X); join restriction works both ways; Daemon Unit Type note)
 
-## Release Archive
 ## [2026-11-20]
 
 ### Added
