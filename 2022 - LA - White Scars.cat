@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="LA -   V: White Scars" id="caa9-c50e-8eed-2259" authorContact="BSData Developers Discord" authorName="Mr_Dark, UrsinePatriarch" battleScribeVersion="2.03" gameSystemId="28d4-bd2e-4858-ece6" gameSystemRevision="67" library="false" revision="2044" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="LA -   V: White Scars" id="caa9-c50e-8eed-2259" authorContact="BSData Developers Discord" authorName="Mr_Dark, UrsinePatriarch" battleScribeVersion="2.03" gameSystemId="28d4-bd2e-4858-ece6" gameSystemRevision="67" library="false" revision="2045" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Legions Astartes" id="2f60-18fb-e6ed-8574" importRootEntries="true" targetId="6393-649c-7213-a327" type="catalogue"/>
     <catalogueLink name="LI - Sisters of Silence" id="b5fe-774b-8da-c21e" importRootEntries="true" targetId="585a-5ac2-a233-a6a6" type="catalogue"/>
