@@ -109,6 +109,8 @@ Units: done
 #### **Alpha Legion**
 - Animatus (Legiones Consularis), Omegon: done
 ## **Antiqua**
+#### **Aeldari (Liber Antiquia v1.6)**
+- New faction: Aeldari Library, Asuryani (57 units incl. Avatar of Khaine, 8 Phoenix Lords, titans, Fortifications; Aspect Shrines, World-Runes, Warlord Traits, psychic disciplines) and Saedath (8 units; Grand Performances, Phantasmancy), Xenos allegiance: added
 ## **Imperatus**
 #### **Legio Custodes**
 - Host-Master and Shield-Hosts, Agamatii/Allarii/Aquilus/Venataris/Vertoii Shield Captains, Allarus Terminator Squad, Contemptor-Moritiax Dreadnought Talon, Dawneagle Jetbike Squadron, Grav-Raider Carrier, Grav-Spartan Assault Tank, Land Raider Carrier Squadron, Land Raider Spartan Assault Tank, Chambers of the Golden Host, additional wargear options: done

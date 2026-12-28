@@ -2007,6 +2007,7 @@ Victory Conditions: At the end of the game, the player who has scored the most V
     <categoryEntry name="Warsmith:" id="12db-45af-ea8f-f46a" hidden="false"/>
     <categoryEntry id="6fa2-36c0-3a79-c8d1" name="Lord Crius (Tag)" hidden="true"/>
     <categoryEntry id="a7e0-160d-0851-8df0" name="The Keys of Hel (Tag)" hidden="true"/>
+    <categoryEntry id="35ba-13b2-18e7-5b76" name="Guardian Officer Cadre: 3+ Models (Tag)" hidden="true"/>
     <categoryEntry id="bd8d-a96f-9cec-2f19" name="Sycophantica Sub-type" hidden="false">
       <rules>
         <rule id="53e9-8078-d580-7f1c" name="Sycophantica Sub-type" hidden="false">
@@ -2138,6 +2139,12 @@ Victory Conditions: At the end of the game, the player who has scored the most V
               <conditions>
                 <condition type="equalTo" value="1" field="selections" scope="force" childId="e936-95f1-63a6-a606" shared="true" includeChildSelections="true"/>
               </conditions>
+            </modifier>
+            <modifier type="increment" value="1" field="4fb9-8be5-6fb5-0869">
+              <comment>Guardian Officer Cadre with 3+ models does not use an Elites slot</comment>
+              <repeats>
+                <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="35ba-13b2-18e7-5b76" repeats="1" roundUp="false"/>
+              </repeats>
             </modifier>
           </modifiers>
         </categoryLink>
@@ -2496,6 +2503,7 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                     <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7572-b678-7ff5-6259" type="atLeast"/>
                     <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="08ad-4cd8-4796-ec99" type="atLeast"/>
                     <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="05d0-aa11-23f7-158f" type="atLeast"/>
+                    <condition type="atLeast" value="1" field="selections" scope="force" childId="4eb3-a3de-4c72-afff" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="The Serpent Host"/>
                   </conditions>
                 </conditionGroup>
               </conditionGroups>
@@ -2727,6 +2735,18 @@ Victory Conditions: At the end of the game, the player who has scored the most V
               </conditions>
               <comment>In Disgrace All Are Equal</comment>
             </modifier>
+            <modifier type="set" value="-1" field="e335-2401-dec4-2d28">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
+            <modifier type="set" value="0" field="a59f-bf8a-6c0a-c006">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="e335-2401-dec4-2d28" type="max"/>
@@ -2749,6 +2769,18 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="e936-95f1-63a6-a606" shared="true" includeChildSelections="true"/>
               </conditions>
             </modifier>
+            <modifier type="increment" value="1" field="7cc0-0be3-0046-e962">
+              <comment>Guardian Officer Cadre with 3+ models does not use an Elites slot</comment>
+              <repeats>
+                <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="35ba-13b2-18e7-5b76" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+            <modifier type="set" value="-1" field="7cc0-0be3-0046-e962">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
           </modifiers>
         </categoryLink>
         <categoryLink id="7838-d570-4570-89ad" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="false">
@@ -2768,6 +2800,18 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="e936-95f1-63a6-a606" shared="true" includeChildSelections="true"/>
               </conditions>
               <comment>Pride is Our Armour</comment>
+            </modifier>
+            <modifier type="set" value="-1" field="ced6-f029-0392-ae11">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
+            <modifier type="set" value="0" field="53f0-9a02-8039-c7d5">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
             </modifier>
           </modifiers>
         </categoryLink>
@@ -2830,6 +2874,12 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition type="atLeast" value="2" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="-1" field="2ede-2dee-1530-5c26">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="2ede-2dee-1530-5c26" type="max"/>
@@ -2862,6 +2912,12 @@ Victory Conditions: At the end of the game, the player who has scored the most V
               <conditions>
                 <condition type="equalTo" value="3" field="selections" scope="force" childId="dfbc-8edd-e14f-fd80" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
               </conditions>
+            </modifier>
+            <modifier type="set" value="-1" field="0bc1-40ca-638b-3578">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
             </modifier>
           </modifiers>
           <constraints>
@@ -2909,6 +2965,12 @@ Victory Conditions: At the end of the game, the player who has scored the most V
               </conditions>
               <comment>Questoris household has no HQ choices</comment>
             </modifier>
+            <modifier type="set" value="0" field="efa5-391f-c0d5-86f2">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="efa5-391f-c0d5-86f2" type="min"/>
@@ -2926,6 +2988,12 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="e936-95f1-63a6-a606" shared="true" includeChildSelections="true"/>
               </conditions>
               <comment>Pride is Our Armour</comment>
+            </modifier>
+            <modifier type="set" value="0" field="3965-7b5b-1e0b-d284">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
             </modifier>
           </modifiers>
           <constraints>
@@ -3053,6 +3121,18 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition type="equalTo" value="1" field="selections" scope="force" childId="ced-ce18-5d5b-e54" shared="true" includeChildSelections="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="-1" field="b42f-91d7-ae43-4915">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
+            <modifier type="set" value="0" field="30cb-380a-40b8-b874">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="b42f-91d7-ae43-4915" type="max"/>
@@ -3075,6 +3155,18 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="e936-95f1-63a6-a606" shared="true" includeChildSelections="true"/>
               </conditions>
             </modifier>
+            <modifier type="increment" value="1" field="ced2-b32d-8ebf-c863">
+              <comment>Guardian Officer Cadre with 3+ models does not use an Elites slot</comment>
+              <repeats>
+                <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="35ba-13b2-18e7-5b76" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+            <modifier type="set" value="-1" field="ced2-b32d-8ebf-c863">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
           </modifiers>
         </categoryLink>
         <categoryLink id="5993-fb7c-61e3-5ebe" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="false">
@@ -3094,6 +3186,18 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="e936-95f1-63a6-a606" shared="true" includeChildSelections="true"/>
               </conditions>
               <comment>Pride is Our Armour</comment>
+            </modifier>
+            <modifier type="set" value="-1" field="1123-aa10-36fb-11cb">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
+            <modifier type="set" value="0" field="59b1-dec2-1330-6a5a">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
             </modifier>
           </modifiers>
         </categoryLink>
@@ -3236,6 +3340,18 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition type="atLeast" value="2" field="selections" scope="force" childId="db4a-57f3-f451-da91" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Pursuer Cadre"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="-1" field="cb3f-e02c-4b94-4ee1">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
+            <modifier type="set" value="-1" field="1366-12f8-c5b8-dedc">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="cb3f-e02c-4b94-4ee1" type="max"/>
@@ -3326,6 +3442,24 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition type="atLeast" value="1" field="selections" scope="force" childId="9701-be1b-d4cc-9129" shared="true" percentValue="false" includeChildSelections="true" includeChildForces="false" childName="Chamber: Moritoi"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="-1" field="e0f5-6aa4-8e07-5b51">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
+            <modifier type="set" value="-1" field="9424-5a60-8e40-1fcb">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
+            <modifier type="set" value="-1" field="ce8f-2304-5084-e209">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="e0f5-6aa4-8e07-5b51" type="max"/>
@@ -3363,6 +3497,12 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                 <condition type="equalTo" value="1" field="selections" scope="force" childId="ced-ce18-5d5b-e54" shared="true" includeChildSelections="true"/>
               </conditions>
             </modifier>
+            <modifier type="set" value="0" field="a560-6c72-0db2-2800">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
+            </modifier>
           </modifiers>
           <constraints>
             <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="a560-6c72-0db2-2800" type="min"/>
@@ -3374,6 +3514,12 @@ Victory Conditions: At the end of the game, the player who has scored the most V
               <conditions>
                 <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b23c-e41d-1ffe-1a38" type="equalTo"/>
               </conditions>
+            </modifier>
+            <modifier type="set" value="0" field="f56f-a2c5-0423-bca7">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="21a3-5c29-d469-7ba1" shared="true" includeChildSelections="true"/>
+              </conditions>
+              <comment>Saedathii Detachment: the Grand Performance sets the unit limits</comment>
             </modifier>
           </modifiers>
           <constraints>
@@ -3567,6 +3713,14 @@ Victory Conditions: At the end of the game, the player who has scored the most V
           <constraints>
             <constraint type="max" value="2" field="selections" scope="force" shared="true" id="a5ef-825d-2261-d2cb" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
           </constraints>
+          <modifiers>
+            <modifier type="increment" value="1" field="a5ef-825d-2261-d2cb">
+              <comment>Guardian Officer Cadre with 3+ models does not use an Elites slot</comment>
+              <repeats>
+                <repeat field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="35ba-13b2-18e7-5b76" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
         </categoryLink>
         <categoryLink name="Fast Attack:" hidden="false" id="d3d1-76a1-fc81-00e2" targetId="20ef-cd01-a8da-376e" primary="false">
           <modifiers>
@@ -3667,6 +3821,21 @@ Victory Conditions: At the end of the game, the player who has scored the most V
                       <conditions>
                         <condition type="atLeast" value="1" field="selections" scope="force" childId="e3b2-7cd8-eab7-92eb" shared="true" includeChildSelections="true"/>
                         <condition type="atLeast" value="1" field="selections" scope="roster" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifier>
+              </modifiers>
+            </entryLink>
+            <entryLink id="a7da-f251-cd44-7237" name="Xenos" hidden="true" collective="false" import="true" targetId="15e7-8afd-deae-7188" type="selectionEntry">
+              <modifiers>
+                <modifier type="set" value="false" field="hidden">
+                  <comment>Xenos Allegiance: Aeldari Detachments only</comment>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="force" childId="fe01-2a6b-025d-97ab" shared="true" includeChildSelections="true"/>
+                        <condition type="atLeast" value="1" field="selections" scope="force" childId="ff3f-7c0e-75a3-7bef" shared="true" includeChildSelections="true"/>
                       </conditions>
                     </conditionGroup>
                   </conditionGroups>
@@ -4280,6 +4449,60 @@ Then choose the army you wish to have a lord of war from, then pick &quot;Lord o
         <constraint field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="9077-55c5-1076-ae5b" type="min"/>
         <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="b648-5786-d5f0-2bb1"/>
       </constraints>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="15e7-8afd-deae-7188" name="Xenos" hidden="false" collective="false" import="true" type="upgrade">
+      <modifiers>
+        <modifier type="set" field="37fe-0c00-c9c7-be2c" value="0">
+          <comment>Xenos Allegiance: no Detachments that are not an Aeldari Sub-faction, no other Allegiance in the army</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="b2b4-2198-0b90-dd9f" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="3edc-a1b9-6dc6-b1ea" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="268b-74a8-395f-6f27" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="5f54-457a-fbb9-6730" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="296e-301e-3ce1-1c15" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="e01e-5cdd-e512-8353" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="4916-965e-8339-44f6" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="a0e1-f2c4-8bcd-0723" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="b28b-71f7-e4f4-8f9c" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="bfc9-c99c-bf8a-3917" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="90ee-77dd-1b7f-ddfe" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="8e0f-3552-8842-f281" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="dd1f-1c51-706c-e5f7" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="dc34-fe08-dd44-fb99" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="21c3-2f28-7820-e51a" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="01b4-57c7-bf61-2abf" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="9dbf-0760-d7ae-f125" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="c805-ca3a-ff93-5e2f" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="c0df-c1fa-5ddc-9ee5" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="ae4a-f95c-968e-eb46" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="9950-2cd2-fd88-9bb1" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="d601-e213-fa45-8ee8" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="afca-3047-fb26-d097" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="5522-4fd9-12d5-460afds" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="e0d0-c905-b01e-fc15" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="4d60-2ab7-244f-3414" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="f689-fd0d-ffb0-c255" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="ddf5-d792-3146-6e9a" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="807e-0cf8-7f28-7b6d" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="47f0-bba9-6d89-9baa" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="d0b6-712f-0b12-a308" shared="true" includeChildSelections="true"/>
+                            <condition type="atLeast" value="1" field="selections" scope="roster" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="37fe-0c00-c9c7-be2c" type="max"/>
+      </constraints>
+      <infoLinks>
+        <infoLink id="2209-1db1-7b05-8077" name="Aeldari Sub-factions and Allegiance" hidden="false" targetId="fe97-2fda-db38-c051" type="rule"/>
+      </infoLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
@@ -13834,6 +14057,96 @@ During a Reaction made in any Phase, a player may not choose to activate a model
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
     </selectionEntry>
+    <selectionEntry id="fe01-2a6b-025d-97ab" name="Asuryani" hidden="false" collective="false" import="true" type="upgrade">
+      <modifiers>
+        <modifier type="set" field="b69a-3a8d-7eea-5b72" value="1">
+          <comment>No Primary and Allied Detachment of the same Aeldari Sub-faction</comment>
+          <conditions>
+            <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="d4f2-6da5-b6de-06ec" shared="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="729f-3c6e-c482-0b2d" value="0">
+          <comment>Primary and Allied Detachments of different Aeldari Sub-factions only with the Xenos Allegiance</comment>
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="d4f2-6da5-b6de-06ec" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="roster" childId="ff3f-7c0e-75a3-7bef" shared="true" includeChildSelections="true"/>
+                <condition type="equalTo" value="0" field="selections" scope="roster" childId="15e7-8afd-deae-7188" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" field="729f-3c6e-c482-0b2d" value="0">
+          <comment>No Aeldari Lord of War when the Primary Detachment is not Aeldari (no other Aeldari Detachment in the army)</comment>
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="58a7-8821-3cd9-c73" shared="true"/>
+                <condition type="equalTo" value="1" field="selections" scope="roster" childId="fe01-2a6b-025d-97ab" shared="true" includeChildSelections="true"/>
+                <condition type="equalTo" value="0" field="selections" scope="roster" childId="ff3f-7c0e-75a3-7bef" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f309-f6ec-5b0b-ee32" type="max"/>
+        <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="729f-3c6e-c482-0b2d" type="max"/>
+        <constraint field="selections" scope="roster" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="b69a-3a8d-7eea-5b72" type="max"/>
+      </constraints>
+      <infoLinks>
+        <infoLink id="6e6b-3851-a6c9-8778" name="Aeldari Sub-factions and Allegiance" hidden="false" targetId="fe97-2fda-db38-c051" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="ff3f-7c0e-75a3-7bef" name="Saedath" hidden="false" collective="false" import="true" type="upgrade">
+      <modifiers>
+        <modifier type="set" field="86fd-fe40-34da-5c07" value="1">
+          <comment>No Primary and Allied Detachment of the same Aeldari Sub-faction</comment>
+          <conditions>
+            <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="d4f2-6da5-b6de-06ec" shared="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" field="9696-bc71-63d0-0f44" value="0">
+          <comment>Primary and Allied Detachments of different Aeldari Sub-factions only with the Xenos Allegiance</comment>
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="d4f2-6da5-b6de-06ec" shared="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="roster" childId="fe01-2a6b-025d-97ab" shared="true" includeChildSelections="true"/>
+                <condition type="equalTo" value="0" field="selections" scope="roster" childId="15e7-8afd-deae-7188" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" field="9696-bc71-63d0-0f44" value="0">
+          <comment>No Aeldari Lord of War when the Primary Detachment is not Aeldari (no other Aeldari Detachment in the army)</comment>
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="58a7-8821-3cd9-c73" shared="true"/>
+                <condition type="equalTo" value="1" field="selections" scope="roster" childId="ff3f-7c0e-75a3-7bef" shared="true" includeChildSelections="true"/>
+                <condition type="equalTo" value="0" field="selections" scope="roster" childId="fe01-2a6b-025d-97ab" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="42de-1cb4-37d5-8c09" type="max"/>
+        <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="9696-bc71-63d0-0f44" type="max"/>
+        <constraint field="selections" scope="roster" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="86fd-fe40-34da-5c07" type="max"/>
+      </constraints>
+      <infoLinks>
+        <infoLink id="dd23-9f0d-f561-5d34" name="Aeldari Sub-factions and Allegiance" hidden="false" targetId="fe97-2fda-db38-c051" type="rule"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup id="4a48-4935-246d-0c2e" name="Legion" hidden="false" collective="false" import="true">
@@ -21071,6 +21384,15 @@ If a model with this special rule Charges a Vehicle of any kind or a Building, t
     </rule>
     <rule id="d1de-a45d-2b9b-c878" name="Loyalist" publicationId="a716-c1c4-7b26-8424" page="122" hidden="false">
       <description>A model with this special rule may only be included in an army that has the Loyalist Allegiance.</description>
+    </rule>
+    <rule id="fe97-2fda-db38-c051" name="Aeldari Sub-factions and Allegiance" hidden="false">
+      <description>Aeldari Sub-factions of any kind may choose to be Loyalist or Traitor, or they may choose to be truly neutral and set their Allegiance Level as &apos;Xenos&apos;. An Aeldari Army of any Sub-faction which chooses to use the Xenos Allegiance may not contain any Detachments which are not an Aeldari Sub-faction.
+
+In addition, if the Xenos Allegiance is selected, you may choose to have both your Primary and Allied Detachments contain different Aeldari Sub-factions; if any other Allegiance is selected, this is not permitted. You may not choose to have both a Primary and Allied Detachment of the same Aeldari Sub-faction.
+
+An army with a Primary Detachment of a Faction which is not Aeldari may not select an Aeldari Lord of War choice, from any Sub-faction.
+
+All Aeldari Sub-factions (Asuryani, Saedath) treat each other as Sworn Brothers at all times unless otherwise specified, even when not taken in an Allied Detachment.</description>
     </rule>
     <rule id="bfbf-e75c-49a2-0285" name="Outflank" publicationId="e77a-823a-da94-16b9" page="244" hidden="false">
       <description>A unit made up entirely of models with this special rule may perform a Flanking Assault as described on page 311. Certain Faction or unit special rules may present other options for the deployment of units with the Outflank special unit.</description>

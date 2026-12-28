@@ -3,6 +3,98 @@
 All notable changes to the BattleScribe Data Repository will be documented in this file.
 
 ---
+## [Unreleased] - Current branch
+
+### Added
+- **Allegiance** (Liber Antiquia v1.6):
+  - Added the `[Xenos]` allegiance for Aeldari forces, the Aeldari Sub-factions and Allegiance rule, and Aeldari detachment limits (Primary/Allied sub-factions, Lords of War)
+- **Units** (Liber Antiquia v1.6):
+  - `[Asuryani]` Added `[Autarch]` - HQ
+  - `[Asuryani]` Added `[Aspect Exarchs]` - HQ
+  - `[Asuryani]` Added `[Farseer]` - HQ
+  - `[Asuryani]` Added `[Wraith Guide]` - HQ
+  - `[Asuryani]` Added `[Eldrad Ulthran]` - HQ
+  - `[Asuryani]` Added `[Guardian Officer Cadre]` - Elites
+  - `[Asuryani]` Added `[Seer Council]` - Elites
+  - `[Asuryani]` Added `[Bonesinger Conclave]` - Elites
+  - `[Asuryani]` Added `[Fire Dragons]` - Elites
+  - `[Asuryani]` Added `[Striking Scorpions]` - Elites
+  - `[Asuryani]` Added `[Howling Banshees]` - Elites
+  - `[Asuryani]` Added `[Wraithblades]` - Elites
+  - `[Asuryani]` Added `[Wraithguard]` - Elites
+  - `[Asuryani]` Added `[War Walker Squadron]` - Elites
+  - `[Asuryani]` Added `[Dire Avengers]` - Troops
+  - `[Asuryani]` Added `[Rangers]` - Troops
+  - `[Asuryani]` Added `[Guardian Defenders]` - Troops
+  - `[Asuryani]` Added `[Storm Guardians]` - Troops
+  - `[Asuryani]` Added `[Windriders]` - Troops
+  - `[Asuryani]` Added `[Wave Serpent]` - Dedicated Transport
+  - `[Asuryani]` Added `[Shadow Spectres]` - Fast Attack
+  - `[Asuryani]` Added `[Shining Spears]` - Fast Attack
+  - `[Asuryani]` Added `[Swooping Hawks]` - Fast Attack
+  - `[Asuryani]` Added `[Warp Spiders]` - Fast Attack
+  - `[Asuryani]` Added `[Shroud Runners]` - Fast Attack
+  - `[Asuryani]` Added `[Vyper Squadron]` - Fast Attack
+  - `[Asuryani]` Added `[Nightshade Interceptor Squadron]` - Fast Attack
+  - `[Asuryani]` Added `[Nightwing Interceptor Squadron]` - Fast Attack
+  - `[Asuryani]` Added `[Phoenix Bomber Squadron]` - Fast Attack
+  - `[Asuryani]` Added `[Vaul's Wrath Support Battery]` - Heavy Support
+  - `[Asuryani]` Added `[Dark Reapers]` - Heavy Support
+  - `[Asuryani]` Added `[Falcon Squadron]` - Heavy Support
+  - `[Asuryani]` Added `[Fire Prism Squadron]` - Heavy Support
+  - `[Asuryani]` Added `[Night Spinner Squadron]` - Heavy Support
+  - `[Asuryani]` Added `[Firestorm Squadron]` - Heavy Support
+  - `[Asuryani]` Added `[Wraithlord Conclave]` - Heavy Support
+  - `[Asuryani]` Added `[Wraithseer]` - Heavy Support
+  - `[Asuryani]` Added `[Wraithknight]` - Lords of War
+  - `[Asuryani]` Added `[Skathach Wraithknight]` - Lords of War
+  - `[Asuryani]` Added `[Vampire Hunter]` - Lords of War
+  - `[Asuryani]` Added `[Vampire Raider]` - Lords of War
+  - `[Asuryani]` Added `[Phantom Titan]` - Lords of War
+  - `[Asuryani]` Added `[Revenant Titan]` - Lords of War
+  - `[Asuryani]` Added `[Scorpion]` - Lords of War
+  - `[Asuryani]` Added `[Cobra]` - Lords of War
+  - `[Asuryani]` Added `[Lynx]` - Lords of War
+  - `[Asuryani]` Added `[Avatar of Khaine]` - Primarch
+  - `[Asuryani]` Added `[Asurmen]` - HQ (Phoenix Lord)
+  - `[Asuryani]` Added `[Baharroth]` - HQ (Phoenix Lord)
+  - `[Asuryani]` Added `[Drastanta]` - HQ (Phoenix Lord)
+  - `[Asuryani]` Added `[Fuegan]` - HQ (Phoenix Lord)
+  - `[Asuryani]` Added `[Irillyth]` - HQ (Phoenix Lord)
+  - `[Asuryani]` Added `[Karandras]` - HQ (Phoenix Lord)
+  - `[Asuryani]` Added `[Maugan Ra]` - HQ (Phoenix Lord)
+  - `[Asuryani]` Added `[Jain Zar]` - HQ (Phoenix Lord)
+  - `[Asuryani]` Added `[Webway Gate]` - Fortification
+  - `[Asuryani]` Added `[Holo-Field Defence Line]` - Fortification
+  - `[Saedath]` Added `[Troupe Master]` - HQ
+  - `[Saedath]` Added `[Shadowseer]` - Elites
+  - `[Saedath]` Added `[Death Jester]` - Elites
+  - `[Saedath]` Added `[Arebennian]` - Elites
+  - `[Saedath]` Added `[Troupe]` - Troops
+  - `[Saedath]` Added `[Starweaver]` - Dedicated Transport
+  - `[Saedath]` Added `[Skyweavers]` - Fast Attack
+  - `[Saedath]` Added `[Voidweaver]` - Heavy Support
+- **Catalogues** (Liber Antiquia v1.6):
+  - `[Aeldari]` Added `Aeldari Library.cat`: the shared library for the Aeldari sub-factions (links Mech Library)
+  - `[Aeldari]` Added `Aeldari - Asuryani.cat` and `Aeldari - Saedath.cat`, with the Asuryani and Saedath faction selections
+- **Rules & Abilities** (Liber Antiquia v1.6, Asuryani):
+  - Added Advanced Reaction: Aspects of War, the Asuryani Warlord Traits, the 7 World-Runes (Rite of War slot), the 9 Aspect Shrines and the Runes of Battle, Fate and Twilight psychic disciplines
+- **Rules & Abilities** (Liber Antiquia v1.6, Saedath):
+  - Added the Saedathii Detachments and the 5 Grand Performances (Rite of War slot) and the Phantasmancy psychic discipline
+- **Weapons & Wargear** (Liber Antiquia v1.6, Armoury and Wargear of the Aeldari):
+  - 93 Aeldari weapons (shuriken, las, distortion, monofilament, witch, power, chain and other weapons, incl. titan weapons and the Twin-Linked Shuriken Catapult)
+  - Asuryani twin-linked weapon variants: Twin-Linked Avenger Catapult, Aeldari Missile Launcher, Phoenix Missile Launcher, Pulse Laser, Revenant Pulsar and Gravis Starcannon
+  - 44 Aeldari wargear items (aspect and rune armour, shields, holo-fields, jetbikes, Harlequin masks and others)
+- **Rules & Abilities** (Liber Antiquia v1.6, Aeldari Special Rules and Unit Types):
+  - Added the Asuryani, Grav-Platform, Rillietann and Wraith Unit Sub-types and the Phoenix Lord Unit Type
+  - Added 61 Aeldari special rules, incl. Aeldari versions of Disruption (X), Psychic Mastery (X), Transport Skiff and the Daemon Primarch Unit Type
+
+### Changed
+- **Force Organisation** (Liber Antiquia v1.6):
+  - `[Allied Detachment]` and `[Mortalis Assault]`: slot limits are lifted for a Saedathii Detachment that has chosen a Grand Performance (the performance sets its unit limits)
+  - `[Crusade]`, `[Allied Detachment]`, `[Mortalis Assault]` and `[Incursio]`: Elites limit +1 for each Guardian Officer Cadre of 3+ models (it does not use a slot)
+  - `[Allegiance]`: added the Xenos option (only shown to Aeldari forces)
+
 ## Release Archive
 ## [2026-12-26]
 

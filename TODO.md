@@ -98,6 +98,8 @@ Pyre Guard (Legiones Consularis), Artellus Numeon, Infernus Strike-Clade Squad, 
 ### Alpha Legion (p.213-216)
 Animatus (Legiones Consularis), Omegon done
 ## Antiqua
+### Aeldari (Liber Antiquia v1.6, p.7-167)
+Aeldari Library, Aeldari - Asuryani (57 units) and Aeldari - Saedath (8 units), Xenos allegiance done; not modelled: allies matrix and Sworn Brothers (text only), Primary-detachment checks approximate, some World-Rune/Grand Performance/Warlord-trait army effects text only (see work/liber-antiqua/todo-wiring.md); base sizing chart (p.169-171) not ingested
 ## Imperatus
 ### Legio Custodes (p.55-89)
 Host-Master and Shield-Hosts, 5 Shield Captains, Allarus Terminator Squad, Contemptor-Moritiax Dreadnought Talon, Dawneagle Jetbike Squadron, Grav-Raider Carrier, Grav-Spartan Assault Tank, Land Raider Carrier Squadron, Land Raider Spartan Assault Tank, Chambers of the Golden Host, additional wargear options done

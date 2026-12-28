@@ -1,0 +1,1714 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="fffd-fe13-b87a-e569" name="Aeldari - Saedath" gameSystemId="28d4-bd2e-4858-ece6" gameSystemRevision="77" revision="1" battleScribeVersion="2.03" type="catalogue">
+  <categoryEntries>
+  </categoryEntries>
+  <entryLinks>
+    <entryLink id="dee1-f7a1-c718-f768" name="Saedath" hidden="false" collective="false" import="false" targetId="ff3f-7c0e-75a3-7bef" type="selectionEntry">
+      <modifiers>
+        <modifier type="add" field="category" value="7b69-bf2f-4547-e83b">
+          <conditions>
+            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="5430-5be1-1613-be44" type="instanceOf"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" field="category" value="fe56-62d3-b563-ad2b">
+          <conditions>
+            <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b956-4f8e-2bca-7756" type="instanceOf"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4d02-2747-ca37-cf96" type="min"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="c5fb-61ed-dd2c-05f8" name="Allegiance:" hidden="false" targetId="e90d-e5a8-f42d-da84" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="34ec-0d1d-605c-1be8" name="Death Jester" hidden="false" collective="false" import="false" targetId="974d-ce80-aae5-a5e9" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="1" field="9c52-9176-c316-4903">
+          <comment>Grand Performance: Cegorach's Jest, The Heroes Path, The Trials of Khaine</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="7b3e-877e-17c5-2eb1" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5b3e-6607-2a3a-24b5" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="02bb-1081-3eed-80c8" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" value="2" field="9c52-9176-c316-4903">
+          <comment>Grand Performance: Cegorach's Lament</comment>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="8788-bc68-6f97-f131" shared="true" includeChildSelections="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="fe59-df38-d5a4-d61f" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+        <constraint type="max" value="0" field="selections" scope="force" shared="true" id="9c52-9176-c316-4903" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="f709-7796-74d2-85fd" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="620c-ecc6-9c7c-0a4b" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="0fd6-3c47-ccc4-13ee" name="Shadowseer" hidden="false" collective="false" import="false" targetId="5379-51d6-927a-0e67" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="1" field="c7a9-0c03-19d1-541e">
+          <comment>Grand Performance: The Heroes Path</comment>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="5b3e-6607-2a3a-24b5" shared="true" includeChildSelections="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="1" field="4e03-dd51-ab6b-2969">
+          <comment>Grand Performance: Cegorach's Jest, Cegorach's Lament, The Trials of Khaine</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="7b3e-877e-17c5-2eb1" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="8788-bc68-6f97-f131" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="02bb-1081-3eed-80c8" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" value="2" field="4e03-dd51-ab6b-2969">
+          <comment>Grand Performance: Faolchu's Blade, The Heroes Path</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6b44-5041-4d04-abd7" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5b3e-6607-2a3a-24b5" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="c7a9-0c03-19d1-541e" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+        <constraint type="max" value="0" field="selections" scope="force" shared="true" id="4e03-dd51-ab6b-2969" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="c6d9-5133-e956-75fa" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="3468-9d44-bf96-844b" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="1c26-8854-f8b9-001d" name="Troupe" hidden="false" collective="false" import="false" targetId="d86f-f732-41d8-3196" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="1" field="5c7f-f615-bdd7-0fbc">
+          <comment>Grand Performance: Cegorach's Lament, Faolchu's Blade</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="8788-bc68-6f97-f131" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6b44-5041-4d04-abd7" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" value="2" field="5c7f-f615-bdd7-0fbc">
+          <comment>Grand Performance: The Heroes Path, The Trials of Khaine</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5b3e-6607-2a3a-24b5" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="02bb-1081-3eed-80c8" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" value="3" field="7a24-3639-782e-e552">
+          <comment>Grand Performance: Cegorach's Jest, Cegorach's Lament, Faolchu's Blade</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="7b3e-877e-17c5-2eb1" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="8788-bc68-6f97-f131" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6b44-5041-4d04-abd7" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" value="4" field="7a24-3639-782e-e552">
+          <comment>Grand Performance: The Heroes Path, The Trials of Khaine</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="5b3e-6607-2a3a-24b5" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="02bb-1081-3eed-80c8" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="5c7f-f615-bdd7-0fbc" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+        <constraint type="max" value="0" field="selections" scope="force" shared="true" id="7a24-3639-782e-e552" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="5a8d-2b93-9727-b524" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="b3f8-4667-4632-7cf8" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+        <categoryLink id="ea4d-57e3-4c83-7312" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="0f7d-d6ec-4518-ebbb" name="Troupe Master" hidden="false" collective="false" import="false" targetId="b5b2-e0ea-5c93-dc6a" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="1" field="7927-e6a1-fdd1-d6b7">
+          <comment>Grand Performance: Cegorach's Jest, Cegorach's Lament, Faolchu's Blade, The Trials of Khaine</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="7b3e-877e-17c5-2eb1" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="8788-bc68-6f97-f131" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6b44-5041-4d04-abd7" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="02bb-1081-3eed-80c8" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" value="2" field="7927-e6a1-fdd1-d6b7">
+          <comment>Grand Performance: The Heroes Path</comment>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="5b3e-6607-2a3a-24b5" shared="true" includeChildSelections="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="1" field="53bf-4796-464a-617b">
+          <comment>Grand Performance: Cegorach's Jest, Cegorach's Lament, Faolchu's Blade, The Trials of Khaine</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="7b3e-877e-17c5-2eb1" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="8788-bc68-6f97-f131" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6b44-5041-4d04-abd7" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="02bb-1081-3eed-80c8" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" value="2" field="53bf-4796-464a-617b">
+          <comment>Grand Performance: The Heroes Path</comment>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="5b3e-6607-2a3a-24b5" shared="true" includeChildSelections="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="7927-e6a1-fdd1-d6b7" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+        <constraint type="max" value="0" field="selections" scope="force" shared="true" id="53bf-4796-464a-617b" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="2e2b-556c-e65d-c601" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="51e6-9172-87b9-66fc" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
+        <categoryLink id="f750-c533-dbe7-0eb2" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="0216-c299-bc9b-02cd" name="Arebennian" hidden="false" collective="false" import="false" targetId="6dec-0a36-0085-2756" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="1" field="f03d-5727-8b7f-0271">
+          <comment>Grand Performance: Cegorach's Lament</comment>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="8788-bc68-6f97-f131" shared="true" includeChildSelections="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="1" field="7e5d-d95f-3cfb-9446">
+          <comment>Grand Performance: Cegorach's Lament</comment>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="8788-bc68-6f97-f131" shared="true" includeChildSelections="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="f03d-5727-8b7f-0271" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+        <constraint type="max" value="0" field="selections" scope="force" shared="true" id="7e5d-d95f-3cfb-9446" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="8018-6a13-f458-2b6e" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="ba15-9180-5f87-d8b8" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="81f8-eb05-cbda-5966" name="Voidweaver" hidden="false" collective="false" import="false" targetId="9878-e36c-7168-52cd" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="1" field="7428-bfc6-6fa2-dab8">
+          <comment>Grand Performance: Cegorach's Jest</comment>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="7b3e-877e-17c5-2eb1" shared="true" includeChildSelections="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="3" field="974c-95eb-7b00-1421">
+          <comment>Grand Performance: Cegorach's Jest</comment>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="7b3e-877e-17c5-2eb1" shared="true" includeChildSelections="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="2" field="974c-95eb-7b00-1421">
+          <comment>Grand Performance: Cegorach's Lament, Faolchu's Blade</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="8788-bc68-6f97-f131" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6b44-5041-4d04-abd7" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" value="1" field="974c-95eb-7b00-1421">
+          <comment>Grand Performance: The Trials of Khaine</comment>
+          <conditions>
+            <condition type="atLeast" value="1" field="selections" scope="force" childId="02bb-1081-3eed-80c8" shared="true" includeChildSelections="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="7428-bfc6-6fa2-dab8" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+        <constraint type="max" value="0" field="selections" scope="force" shared="true" id="974c-95eb-7b00-1421" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="8c2d-4dec-8c62-7398" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="3c36-7d4f-11f7-8903" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="ed28-689e-44c3-8e50" name="Skyweavers" hidden="false" collective="false" import="false" targetId="10fe-4893-0fc7-246a" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" value="1" field="5b04-f4c5-2d51-cb29">
+          <comment>Grand Performance: Cegorach's Jest, Faolchu's Blade</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="7b3e-877e-17c5-2eb1" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6b44-5041-4d04-abd7" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" value="3" field="faba-e55e-bd0a-3734">
+          <comment>Grand Performance: Cegorach's Jest, Faolchu's Blade</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="7b3e-877e-17c5-2eb1" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="6b44-5041-4d04-abd7" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier type="set" value="1" field="faba-e55e-bd0a-3734">
+          <comment>Grand Performance: Cegorach's Lament, The Trials of Khaine</comment>
+          <conditionGroups>
+            <conditionGroup type="or">
+              <conditions>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="8788-bc68-6f97-f131" shared="true" includeChildSelections="true"/>
+                <condition type="atLeast" value="1" field="selections" scope="force" childId="02bb-1081-3eed-80c8" shared="true" includeChildSelections="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="min" value="0" field="selections" scope="force" shared="true" id="5b04-f4c5-2d51-cb29" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+        <constraint type="max" value="0" field="selections" scope="force" shared="true" id="faba-e55e-bd0a-3734" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="fbcf-eff3-3b38-c330" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="bd60-2089-9df1-5822" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+  </entryLinks>
+  <selectionEntries>
+    <selectionEntry type="upgrade" import="true" name="Grand Performance" hidden="false" id="21a3-5c29-d469-7ba1">
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c77e-9c1f-2e27-909e" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+        <constraint type="max" value="1" field="selections" scope="force" shared="true" id="705b-7cb4-505a-16fd" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+        <constraint type="min" value="1" field="selections" scope="force" shared="true" id="eebf-36c6-3881-2365" percentValue="false" includeChildSelections="true" includeChildForces="false"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink name="Rite of War:" hidden="false" id="3563-1508-c61f-7b48" targetId="d494-e450-d4aa-579a" primary="true"/>
+      </categoryLinks>
+      <rules>
+        <rule id="d930-2712-4eb9-a6f8" name="Saedathii Detachments" hidden="false">
+          <description>Instead of taking an Allied Detachment as normal, in order to select models of the Saedath Sub-faction, you must instead select a Saedathii Detachment. A Saedathii Detachment entirely replaces an Allied Detachment, though is counted as an Allied Detachment for the purposes of all Special Rules, Limitations, and Gameplay Interactions, including the Allies Matrix. A Detachment with the Saedath Sub-faction may not be taken as a Primary Detachment. No more than one Allied Detachment may be replaced in this manner by a Saedathii Detachment, if you are using a Force Organisation Chart which permits more than one Allied Detachment. You may also use a Saedathii Detachment in a game using the Zone Mortalis Game Mode - in this case, the Saedathii Detachment replaces the Zone Mortalis Engagement Force Organisation Chart - though you must still follow the normal rules on unit selection, such as not being permitted to select units with the Antigrav Unit Sub-type. It is important to note that this may prevent you from selecting some Grand Performances.
+
+When selecting a Saedathii Detachment, instead of using a Force Organisation chart of any kind, you must instead first select a Grand Performance. Each Grand Performance will present a unique set of Special Rules which provide objectives the player can complete to score additional Victory Points, as well as outlining units you are permitted to select as part of the Detachment.
+
+Units listed as Pivotal Roles are Compulsory, and must be selected as part of the Saedathii Detachment. Units listed as Additional Players may be optionally selected, in addition to the Pivotal Roles. All units must have the points costs displayed on their profiles paid for as part of your Army.</description>
+        </rule>
+      </rules>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Grand Performances" hidden="false" id="6ba4-4219-2f32-45b9" collective="false" import="true">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7454-fc41-ab8a-80e2" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c2c2-5217-84ae-2988" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Cegorach's Jest" hidden="false" id="7b3e-877e-17c5-2eb1" collective="false">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1bcb-82a2-6d7b-5927" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <rules>
+                <rule id="2b32-1ada-f213-a0f2" name="Cegorach's Jest" hidden="false">
+                  <description>If you select Cegorach's Jest Grand Performance, all units selected as part of this Saedathii Detachment gain The Last Laugh and Amateur Performance Special Rules.
+
+Pivotal Roles
+- 1 Troupe-Master
+- 1 Skyweaver Jetbikes
+- 1 Voidweaver
+
+Additional Players
+- +3 Harlequin Troupes
+- +1 Death Jester
+- +1 Shadowseer
+- +2 Skyweaver Jetbikes
+- +2 Voidweavers</description>
+                </rule>
+                <rule id="958c-f788-e58d-e413" name="The Last Laugh" hidden="false">
+                  <description>At the end of the game, the Controlling Player gains +D3 Victory Points if they have three or more units of Starweavers, Voidweavers, or Skyweaver Jetbikes (in any combination) in the Opposing Player's Deployment Zone, in addition to any awarded by any other source.</description>
+                </rule>
+                <rule id="5c8a-b3a0-e7cb-4959" name="Amateur Performance" hidden="false">
+                  <description>If, at the end of the game, there are no units of Starweavers, Voidweavers, or Skyweaver Jetbikes in the Opposing Player's Deployment Zone, then the Opposing Player immediately gains +D3 Victory Points.</description>
+                </rule>
+              </rules>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Cegorach's Lament" hidden="false" id="8788-bc68-6f97-f131" collective="false">
+              <modifiers>
+                <modifier type="set" value="true" field="hidden">
+                  <comment>Cannot be selected in the same army as a Traitor Detachment</comment>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="roster" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true"/>
+                  </conditions>
+                </modifier>
+                <modifier type="set" value="0" field="e67d-b0e0-1697-552b">
+                  <comment>Cannot be selected in the same army as a Traitor Detachment</comment>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="roster" childId="f9c0-0c5a-3e24-58c7" shared="true" includeChildSelections="true"/>
+                  </conditions>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e67d-b0e0-1697-552b" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <rules>
+                <rule id="da02-45a2-a4f5-6977" name="Cegorach's Lament" hidden="false">
+                  <description>If you select Cegorach's Lament Grand Performance, all units selected as part of this Saedathii Detachment gain The Curtain Falls and Amateur Performance Special Rules. Cannot be selected in the same army as a Detachment with the Traitor Allegiance.
+
+Pivotal Roles
+- 1 Troupe-Master
+- 1 Harlequin Troupes
+- 1 Arebennian
+
+Additional Players
+- +2 Harlequin Troupes
+- +2 Death Jesters
+- +1 Shadowseer
+- +1 Skyweaver Jetbikes
+- +2 Voidweavers</description>
+                </rule>
+                <rule id="549b-5d56-3a10-7816" name="The Curtain Falls" hidden="false">
+                  <description>At the end of the game, if the Controlling Player has destroyed three or more units with the Daemon or Daemon Primarch Unit Types, or the Corrupted Sub-type, with units composed entirely of models with the Rillietann Sub-type, then the Controlling Player immediately gains +D3+1 Victory Points, in addition to any awarded by any other source.
+
+In addition, if during the course of the game, the Arebennian successfully slays the enemy Warlord, the Controlling Player immediately gains +2 Victory Points. If the enemy Warlord is removed as a casualty by any other means, then no additional Victory Points are awarded, but the Victory Point penalty inflicted by the Amateur Performance Special Rule is not applied.</description>
+                </rule>
+                <rule id="6d23-fe2e-c71e-1004" name="Amateur Performance" hidden="false">
+                  <description>If, at the end of the game, no Victory Points have been scored as a result of The Curtain Falls Special Rule, then the Opposing Player immediately gains +D3 Victory Points.</description>
+                </rule>
+              </rules>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Faolchu's Blade" hidden="false" id="6b44-5041-4d04-abd7" collective="false">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0678-7751-875a-efff" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <rules>
+                <rule id="46ac-b986-1f91-327d" name="Faolchu's Blade" hidden="false">
+                  <description>If you select Faolchu's Blade Grand Performance, all units selected as part of this Saedathii Detachment gain The Falcon's Wing and Amateur Performance Special Rules.
+
+Pivotal Roles
+- 1 Troupe-Master
+- 1 Harlequin Troupe
+- 1 Skyweaver Jetbikes
+
+Additional Players
+- +2 Harlequin Troupes
+- +2 Shadowseers
+- +2 Skyweaver Jetbikes
+- +2 Voidweaver</description>
+                </rule>
+                <rule id="5791-6375-e0db-7bbd" name="The Falcon's Wing" hidden="false">
+                  <description>All models with the Infantry Unit Type and The Falcon's Wing Special Rule must begin the game embarked upon a Transport.
+
+In addition, before the game begins, total up the number of units from the Controlling Player's Primary Detachment with the Independent Character Special Rule. At the end of the game, if at least half (rounding up) of these units are still in play, and at least one friendly unit with The Falcon's Wing Special Rule is also still in play, then the Controlling Player immediately gains +D3+1 Victory Points, in addition to any awarded by any other source.</description>
+                </rule>
+                <rule id="d16d-2dbe-be5c-5d10" name="Amateur Performance" hidden="false">
+                  <description>If, at the end of the game, no Victory Points have been scored as a result of The Falcon's Wing Special Rule, then the Opposing Player immediately gains +D3 Victory Points.</description>
+                </rule>
+              </rules>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="The Heroes Path" hidden="false" id="5b3e-6607-2a3a-24b5" collective="false">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d4e0-ca6e-5dbf-371a" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <rules>
+                <rule id="3b57-9813-2182-a7f9" name="The Heroes Path" hidden="false">
+                  <description>If you select The Heroes Path Grand Performance, all units selected as part of this Saedathii Detachment gain The Sin of Pride and Amateur Performance Special Rules.
+
+Pivotal Roles
+- 2 Troupe-Master
+- 2 Harlequin Troupes
+- 1 Shadowseer
+
+Additional Players
+- +2 Harlequin Troupes
+- +1 Death Jester
+- +1 Shadowseer</description>
+                </rule>
+                <rule id="1cb9-81ee-49e2-2993" name="The Sin of Pride" hidden="false">
+                  <description>All models with the Character Sub-type and The Sin of Pride Special Rule must issue or accept any Challenge, wherever it is possible for them to do so. At the end of the game, if the Controlling Player has destroyed three or more models in Challenges with any model with the Character Sub-type and The Sin of Pride Special Rule, then the Controlling Player immediately gains +D3 Victory Points, in addition to any awarded by any other source.</description>
+                </rule>
+                <rule id="712c-8781-977b-f9e9" name="Amateur Performance" hidden="false">
+                  <description>If, at the end of the game, no models have been destroyed in Challenges by any model with the Character Sub-type and The Sin of Pride Special Rule, then the Opposing Player immediately gains +D3 Victory Points, in addition to any awarded by any other source.</description>
+                </rule>
+              </rules>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="The Trials of Khaine" hidden="false" id="02bb-1081-3eed-80c8" collective="false">
+              <constraints>
+                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1edc-8918-92a5-99fe" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
+              </constraints>
+              <rules>
+                <rule id="3ed9-8632-675b-81cd" name="The Trials of Khaine" hidden="false">
+                  <description>If you select The Trials of Khaine Grand Performance, all units selected as part of this Saedathii Detachment gain The Bloodied Blade and Amateur Performance Special Rules.
+
+Pivotal Roles
+- 1 Troupe-Master
+- 2 Harlequin Troupes
+
+Additional Players
+- +2 Harlequin Troupes
+- +1 Death Jester
+- +1 Shadowseer
+- +1 Skyweaver Jetbikes
+- +1 Voidweaver</description>
+                </rule>
+                <rule id="d7e4-a1a5-d2b0-b4ac" name="The Bloodied Blade" hidden="false">
+                  <description>At the end of the game, if the Controlling Player has destroyed three or more units in the Assault Phase by a unit composed entirely of models with the Rillietann Sub-type, then the Controlling Player immediately gains +D3 Victory Points, in addition to any awarded by any other source.</description>
+                </rule>
+                <rule id="7c01-c42b-1f13-bfbf" name="Amateur Performance" hidden="false">
+                  <description>If, at the end of the game, no units have been destroyed in the Assault Phase by a unit composed entirely of models with the Rillietann Sub-type, then the Opposing Player immediately gains +D3 Victory Points, in addition to any awarded by any other source.</description>
+                </rule>
+              </rules>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+  </selectionEntries>
+  <sharedSelectionEntries>
+    <selectionEntry type="upgrade" import="true" name="Psychic Discipline: Phantasmancy" hidden="false" id="c6b9-7102-9d0a-ca6d" collective="false">
+      <profiles>
+        <profile name="Veil of Tears" id="6689-4c65-d2bc-3c11" hidden="false" typeId="5405-b3c6-e8d0-4e77" typeName="Psychic Power">
+          <characteristics>
+            <characteristic name="Description" typeId="4c0f-7e2f-586c-9305">At any point during the Controlling Player's Movement Phase, a Psyker with this Psychic Power may select a single enemy unit within 24" and line of sight of the Psyker. The target unit may not make Shooting Attacks against units composed entirely of the Rillietann Sub-type over 18" until the beginning of the Controlling Player's next turn.
+
+Whilst casting this power, the Psyker may choose to make a Psychic Check. If that Check is passed, then the target unit may also not make Reactions against units composed entirely of the Rillietann Sub-type until the end of the Opposing Player's next turn. If the Check is failed then no effects are applied to the target unit, and the Psyker suffers Perils of the Warp.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Peal of Discord" id="8cf4-a1e3-f8d3-450a" hidden="false" typeId="cede-0217-1b10-2a34" typeName="Psychic Weapon">
+          <characteristics>
+            <characteristic name="Range" typeId="62ec-fbf5-5252-0d17">24"</characteristic>
+            <characteristic name="Strength" typeId="17ff-12e7-77d3-2fbe">4</characteristic>
+            <characteristic name="AP" typeId="f431-a7b9-d9d0-36c9">-</characteristic>
+            <characteristic name="Type" typeId="2159-62b6-4337-d516">Assault 4, Blind, Psychic Focus</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule id="f8a0-a9a5-3ed3-f1e7" name="Psychic Discipline: Phantasmancy" hidden="false">
+          <description>Access to the Phantasmancy discipline is limited to models with the Rillietann Sub-type, and is assigned to relevant units by Special Rules on their unit profile.
+
+A Psyker with this Discipline gains all powers, attacks and other rules included as part of the Discipline, as well as the Aetheric Lightning Psychic Weapon (see page 322 of the Horus Heresy: Age of Darkness Core Rulebook) - unless they have already gained this power from another source.
+
+Veil of Tears (Psychic Power)
+Peal of Discord (Psychic Weapon)</description>
+        </rule>
+      </rules>
+      <infoLinks>
+        <infoLink name="Blind" id="4aba-6876-c9b0-11c4" hidden="false" targetId="d836-747d-07d6-2b63" type="rule"/>
+        <infoLink name="Psychic Focus" id="3a40-3582-1760-47b3" hidden="false" targetId="bff3-3548-b2b8-72f1" type="rule"/>
+        <infoLink name="Aetheric Lightning" id="8a46-8477-abe6-93d6" hidden="false" targetId="3d0c-e779-247f-0332" type="profile"/>
+      </infoLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="974d-ce80-aae5-a5e9" name="Death Jester" page="119" hidden="false" collective="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink id="3ddc-20bf-af0a-3bbe" name="Independent Character" hidden="false" targetId="4f07-3d45-4f28-a0c6" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="f07b-85c2-cc68-d332" name="Death Jester" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5c69-0906-0b0e-4a0b" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9cd0-616b-5be8-a6d0" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="3d1d-cc60-836d-0692" name="Death Jester" page="119" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Rillietann, Skirmish, Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">7</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="a9be-7991-0e16-130c" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
+            <infoLink id="9c00-90a3-18b4-e572" name="Fleet (X)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Fleet (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="ad12-d9bf-f2af-a0f4" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Fear (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="1e2b-92b3-2525-f899" name="Precision Shots (X)" hidden="false" targetId="4b71-81ee-31f4-fa09" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Precision Shots (4+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="f14f-f002-2c82-5474" name="Split Fire" hidden="false" targetId="dea8-564e-9d1b-c685" type="rule"/>
+            <infoLink id="8a6c-019b-abcf-37a8" name="Harrow-Lord" hidden="false" targetId="30e2-57ea-5654-297d" type="rule"/>
+            <infoLink id="37f6-6d8c-06b6-c4fa" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+            <infoLink id="f2e2-0f51-ea2b-3649" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
+          </infoLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="5140-29a2-5a1a-22fb" name="May exchange their Shrieker Cannon for one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="7209-ad1e-a3b7-14d9">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d8e8-b915-4e0c-4b0a" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1f10-82a5-9af4-3700" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="7209-ad1e-a3b7-14d9" name="Shrieker Cannon" hidden="false" collective="false" import="true" targetId="0bd4-13fc-2e18-6334" type="selectionEntry"/>
+                <entryLink id="69c5-a293-b121-d079" name="Aeldari Missile Launcher" hidden="false" collective="false" import="true" targetId="1e65-9005-9ed7-15df" type="selectionEntry"/>
+                <entryLink id="4d07-4968-fe1a-c6d2" name="Bright Lance" hidden="false" collective="false" import="true" targetId="4e5a-7c5d-2916-5bac" type="selectionEntry"/>
+                <entryLink id="e2eb-b96d-8ba0-3449" name="Firepike" hidden="false" collective="false" import="true" targetId="ad38-da6e-b375-dcbc" type="selectionEntry"/>
+                <entryLink id="e9d4-9689-9986-0f66" name="Prism Blaster" hidden="false" collective="false" import="true" targetId="0449-3c6d-9812-9615" type="selectionEntry"/>
+                <entryLink id="f61f-bedc-206a-849a" name="Prism Rifle" hidden="false" collective="false" import="true" targetId="1b2e-031a-94ca-6823" type="selectionEntry"/>
+                <entryLink id="7513-c5b8-0aae-906f" name="Reaper Missile Launcher" hidden="false" collective="false" import="true" targetId="0bfb-af0c-fb6b-2dcc" type="selectionEntry"/>
+                <entryLink id="19db-fb9f-9645-5c5a" name="Scatter Laser" hidden="false" collective="false" import="true" targetId="dcab-1166-132c-1d17" type="selectionEntry"/>
+                <entryLink id="ff45-bfe2-d060-994e" name="Spinneret Rifle" hidden="false" collective="false" import="true" targetId="d52e-94f9-bc68-e870" type="selectionEntry"/>
+                <entryLink id="34ae-0693-a013-1115" name="Starcannon" hidden="false" collective="false" import="true" targetId="4e26-83e8-bd94-2ee3" type="selectionEntry"/>
+                <entryLink id="de77-b441-e3ce-d838" name="Tempest Launcher" hidden="false" collective="false" import="true" targetId="b8f8-ac4b-8437-d731" type="selectionEntry"/>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="c4ef-99e6-1f70-6b67" name="Holo-Suit" hidden="false" collective="false" import="true" targetId="f251-ac1f-14f7-cdfb" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="caa5-9503-a0b0-3324" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5886-7010-0825-2bc7" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="3362-c812-3730-0f2c" name="Flip Belt" hidden="false" collective="false" import="true" targetId="404d-995b-ea7e-9d4e" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c730-1c4d-c728-8e1e" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2c18-7e17-c19c-eb2a" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="0b11-5e4d-81cd-5313" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="e263-004e-74ba-1c89" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0dbd-0f72-81d7-5c4d" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1e4d-b9b5-c85d-5787" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="b29a-bfe7-fee7-fb13" name="Haywire Grenade" hidden="false" collective="false" import="true" targetId="dda3-e84e-d272-5e96" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fcc9-308d-498c-a40c" type="max"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
+          </costs>
+          <categoryLinks>
+            <categoryLink id="82a3-e9be-b2d8-3273" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="311a-de57-1901-93be" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+            <categoryLink id="c079-9825-96ad-795f" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+            <categoryLink id="8946-f83e-617a-284e" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="5379-51d6-927a-0e67" name="Shadowseer" page="118" hidden="false" collective="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink id="1117-b473-ac5b-9ea6" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+        <categoryLink id="a255-2520-003d-6b55" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+        <categoryLink id="5b17-eccd-8075-c896" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="4dfd-7756-593c-f27d" name="Shadowseer" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="81a8-0bdf-9bb4-532f" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bc7d-b698-eca6-a3d4" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="409d-2134-8116-9461" name="Shadowseer" page="118" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Rillietann, Skirmish, Character, Psyker)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">6</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="9cea-c116-a2f1-7525" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
+            <infoLink id="7764-050c-bbb4-b3ce" name="Fleet (X)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Fleet (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="1f27-0c91-73bf-8ebb" name="Agent of Pandemonium" hidden="false" targetId="ae18-f61e-82e2-7f83" type="rule"/>
+          </infoLinks>
+          <categoryLinks>
+            <categoryLink id="c875-7a1e-b361-d58c" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="5710-acdb-4c4e-c2a4" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+            <categoryLink id="be29-460b-ee06-db7b" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+            <categoryLink id="3fc4-5529-021a-0958" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+            <categoryLink id="47b8-9dbf-74dd-1114" name="Independent Character" hidden="false" targetId="4f07-3d45-4f28-a0c6" primary="false"/>
+            <categoryLink id="2392-aab9-4a56-42c3" name="Psyker:" hidden="false" targetId="6e0c-29ba-a445-8321" primary="false"/>
+          </categoryLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="8014-f282-21c7-e6fe" name="Replace Shuriken Pistol" hidden="false" collective="false" import="true" defaultSelectionEntryId="f998-a1ef-79bb-2d25">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9326-a12c-f557-9f11" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2d35-ac71-4e56-f0e9" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="f998-a1ef-79bb-2d25" name="Shuriken Pistol" hidden="false" collective="false" import="true" targetId="fcfd-d143-7bab-e819" type="selectionEntry"/>
+                <entryLink id="5521-e87e-1dc0-9e01" name="Neuro Disruptor" hidden="false" collective="false" import="true" targetId="4e02-cc12-2834-0076" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="1ccb-3ef3-c0df-c8a8" name="Miststave" hidden="false" collective="false" import="true" targetId="b754-9b62-2929-a246" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="98a7-e1da-220e-251c" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a1fc-07ad-a6cc-6cae" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="cef6-fc5c-1b6f-8569" name="Hallucinogen Grenade Launcher" hidden="false" collective="false" import="true" targetId="a8b4-b694-ae33-1f74" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="28b3-b785-67e2-0709" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="77c3-c444-4bde-bfd2" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="9b3d-9987-b8da-abbd" name="Holo-Suit" hidden="false" collective="false" import="true" targetId="f251-ac1f-14f7-cdfb" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="63d4-081e-3106-a0ff" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3117-471e-32a4-b13c" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="7c44-b79e-1160-5e84" name="Flip Belt" hidden="false" collective="false" import="true" targetId="404d-995b-ea7e-9d4e" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1de7-771c-f440-c5ca" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4588-5633-8468-ce4f" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="b1a2-f9e0-07a4-77ec" name="Haywire Grenade" hidden="false" collective="false" import="true" targetId="dda3-e84e-d272-5e96" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8a13-65b9-f06a-452e" type="max"/>
+              </constraints>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+            </entryLink>
+            <entryLink id="454a-1c57-5589-c63f" name="Psychic Discipline: Phantasmancy" hidden="false" collective="false" import="true" targetId="c6b9-7102-9d0a-ca6d" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6591-fb90-57e9-3572" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3c68-1e36-3647-3594" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="a10f-9f75-0175-dba5" name="Psychic Discipline: Telepathy" hidden="false" collective="false" import="true" targetId="b751-a605-75e8-dd6f" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="feb1-9f0c-81f7-b811" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="115f-2b9b-61f4-387a" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="6264-e343-8117-44c9" name="Psychic Discipline: Thaumaturgy" hidden="false" collective="false" import="true" targetId="f7ab-1fb2-91b0-028d" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8b46-d6fd-931a-2d95" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dafb-cb8b-08d8-9e57" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="125"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="2a9e-d9cf-d8f2-dd5a" name="Starweaver" page="125" hidden="false" collective="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink id="782e-a905-25c8-333d" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="1acc-d455-cbd1-13ff" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+        <categoryLink id="ba49-179c-845a-3696" name="Antigrav Sub-type" hidden="false" targetId="4303-1348-cce4-9501" primary="false"/>
+        <categoryLink id="4b5e-f5fa-9ac9-9274" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+        <categoryLink id="22ff-697f-f087-7d0d" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+        <categoryLink id="3a6c-45f4-52fc-6035" name="Transport Sub-type" hidden="false" targetId="7b0a-a743-a8da-3a39" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="5494-727e-c8dc-6cca" name="Starweaver" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="877f-b55c-c85a-4379" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3ae3-50cb-3206-6187" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="435a-18a1-f229-2eb0" name="Starweaver" page="125" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Antigrav, Rillietann, Skirmish, Transport*)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">16</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">4</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">6</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">3+</characteristic>
+              </characteristics>
+            </profile>
+            <profile id="1f70-2221-6ac6-8f47" name="Starweaver Transport" hidden="false" typeId="2a1f-7837-f0ef-be44" typeName="Wargear Item">
+              <characteristics>
+                <characteristic name="Description" typeId="347e-ee4a-764f-6be3">Transport Capacity: 6. A Starweaver may only carry models with both the Infantry Unit Type and the Rillietann Sub-type. Access Points: a Starweaver counts its entire hull as an Access Point.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="b458-5d5d-d1a8-c863" name="Transport Skiff" hidden="false" targetId="67a0-45fe-a0d6-542a" type="rule"/>
+            <infoLink id="b6fe-0327-10bb-5ce9" name="Open-Topped (X)" hidden="false" targetId="7a37-5c4a-587c-464b" type="rule">
+              <modifiers>
+                <modifier type="set" value="Open-Topped (6)" field="name"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="0556-9ebd-3cf3-936c" name="Firing Protocols (X)" hidden="false" targetId="32a3-f599-5c92-2945" type="rule">
+              <modifiers>
+                <modifier type="set" value="Firing Protocols (3)" field="name"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="2257-fca8-641d-0ba2" name="Skilled Rider" hidden="false" targetId="c329-5387-b535-113d" type="rule"/>
+          </infoLinks>
+          <categoryLinks>
+            <categoryLink id="4e1b-b516-c2cc-2f0c" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+            <categoryLink id="53fc-3b14-2885-dcdb" name="Antigrav Sub-type" hidden="false" targetId="4303-1348-cce4-9501" primary="false"/>
+            <categoryLink id="44fc-e7cc-7929-8405" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+            <categoryLink id="4644-9c75-7fdc-7ea2" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+            <categoryLink id="883d-5839-66fa-0d3d" name="Transport Sub-type" hidden="false" targetId="7b0a-a743-a8da-3a39" primary="false"/>
+          </categoryLinks>
+          <entryLinks>
+            <entryLink id="2614-c879-9386-a660" name="Starweaver Skimmer" hidden="false" collective="false" import="true" targetId="a44a-d11e-92b8-4566" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d186-c766-d1eb-546e" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fca4-fca5-4359-e6e2" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="15b3-03be-4db4-ccad" name="Holo-Fields" hidden="false" collective="false" import="true" targetId="0470-18a1-7bd5-fca2" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1e4d-5a79-a761-2b58" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4b71-a4b5-29cc-353b" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="cbd2-cb03-9dcb-6653" name="Shuriken Pistol" hidden="false" collective="false" import="true" targetId="fcfd-d143-7bab-e819" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="25c4-0f66-19ac-15fe" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9a58-df71-efb1-346c" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="d458-847d-1846-ac38" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3df2-7e4e-d9bb-59ca" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="064a-3dc8-051a-ae7c" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="49cc-aa96-765d-e189" name="Mirage Launcher" hidden="false" collective="false" import="true" targetId="4810-e7cb-667e-30d4" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="218e-6aa5-9439-d02e" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="26e8-19cb-9536-34f8" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="100"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="d86f-f732-41d8-3196" name="Troupe" page="124" hidden="false" collective="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink id="6c9a-efcd-a81f-63d6" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+        <categoryLink id="d280-d842-eb24-d30f" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+        <categoryLink id="0d7f-5157-a8d8-2777" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="dc70-843b-8f23-fbaa" name="Player" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="4" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c5ef-0d33-1c6e-d024" type="min"/>
+            <constraint field="selections" scope="parent" value="11" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e6ad-2ee0-32d7-57ee" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="d116-f6e9-f938-8441" name="Players" page="124" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Rillietann, Skirmish)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">6</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="1280-758f-7311-f049" name="Fleet (X)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Fleet (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="f81f-c466-81f9-7113" name="Chosen Warriors" hidden="false" targetId="13d1-9270-6539-08ed" type="rule"/>
+          </infoLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="c52c-9ac7-3f21-6bca" name="May exchange their Shuriken Pistol for:" hidden="false" collective="false" import="true" defaultSelectionEntryId="98d7-7d2c-7b2f-356c">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b724-8082-da6d-bb15" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d89e-40ab-4f99-2c07" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="98d7-7d2c-7b2f-356c" name="Shuriken Pistol" hidden="false" collective="false" import="true" targetId="fcfd-d143-7bab-e819" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="963f-c943-0e09-6c11" name="Neuro Disruptor" hidden="false" collective="false" import="true" targetId="4e02-cc12-2834-0076" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="5f86-9a1c-bd37-8fff" name="Fusion Pistol" hidden="false" collective="false" import="true" targetId="9a45-b6f0-5b07-6166" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="55cb-0cde-8e65-c5e7" name="May exchange their Power Sword for:" hidden="false" collective="false" import="true" defaultSelectionEntryId="8a28-4dd6-d1a0-1dc2">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c865-d252-81c5-9312" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2fc1-b8fa-9909-6758" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="8a28-4dd6-d1a0-1dc2" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="10b0-3b56-1254-fc74" name="Harlequin's Kiss" hidden="false" collective="false" import="true" targetId="25a5-93c4-b6f6-6062" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="0dbb-a493-0d09-6d19" name="Harlequin's Embrace" hidden="false" collective="false" import="true" targetId="caf9-58c0-4af6-4ba6" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="aa88-3ea9-7087-2a9d" name="Harlequin's Caress" hidden="false" collective="false" import="true" targetId="43e7-ea12-e947-f9dc" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="898d-2995-137c-dbc2" name="Holo-Suit" hidden="false" collective="false" import="true" targetId="f251-ac1f-14f7-cdfb" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6e49-a54e-48ac-700d" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="294b-0e0f-1329-2ee1" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="5303-f6cd-ca36-c410" name="Flip Belt" hidden="false" collective="false" import="true" targetId="404d-995b-ea7e-9d4e" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="66d2-778c-07c4-6a99" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ac7c-59dc-9a1e-7533" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="eb22-37ee-6429-f718" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="e263-004e-74ba-1c89" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="613d-086c-419f-ba08" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9223-9c5e-1673-da17" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="22"/>
+          </costs>
+          <categoryLinks>
+            <categoryLink id="f34a-2e8d-3c20-88fe" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="50d7-ab5a-298b-bbdf" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+            <categoryLink id="3a73-356c-c2f1-f407" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+          </categoryLinks>
+        </selectionEntry>
+        <selectionEntry id="263f-aa2d-853d-a12d" name="Lead Player" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cce2-db70-5c13-cee8" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aedd-77bc-c0d8-1fce" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="8b16-7de2-9048-bdc8" name="Lead Player" page="124" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Rillietann, Skirmish, Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">2</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">6</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="d0df-0cb8-a9be-e17f" name="Fleet (X)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Fleet (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="384e-c76f-a6a2-7662" name="Chosen Warriors" hidden="false" targetId="13d1-9270-6539-08ed" type="rule"/>
+          </infoLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="a1d4-5a93-dd27-21f8" name="May exchange their Shuriken Pistol for:" hidden="false" collective="false" import="true" defaultSelectionEntryId="b00e-68b9-bb12-8078">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d307-12ea-592b-28af" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0e4e-2f95-d947-aa47" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="b00e-68b9-bb12-8078" name="Shuriken Pistol" hidden="false" collective="false" import="true" targetId="fcfd-d143-7bab-e819" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="2641-b578-3962-22d2" name="Neuro Disruptor" hidden="false" collective="false" import="true" targetId="4e02-cc12-2834-0076" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="4c9f-ef21-ea14-740a" name="Fusion Pistol" hidden="false" collective="false" import="true" targetId="9a45-b6f0-5b07-6166" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="26c9-0b81-45e2-b76f" name="May exchange their Power Sword for:" hidden="false" collective="false" import="true" defaultSelectionEntryId="a2da-d092-ff32-97a9">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="20a5-6599-75de-f30f" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e781-8547-2c29-46d5" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="a2da-d092-ff32-97a9" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="9550-e048-8606-94b6" name="Harlequin's Kiss" hidden="false" collective="false" import="true" targetId="25a5-93c4-b6f6-6062" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="0c63-d26f-95e6-63a2" name="Harlequin's Embrace" hidden="false" collective="false" import="true" targetId="caf9-58c0-4af6-4ba6" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="dc54-31e3-7407-f61b" name="Harlequin's Caress" hidden="false" collective="false" import="true" targetId="43e7-ea12-e947-f9dc" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="2e85-9f2c-46f9-23eb" name="Harlequin's Edge" hidden="false" collective="false" import="true" targetId="c712-dc7a-8303-93c2" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="7493-ef4b-fde5-9999" name="May select:" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="eb36-f4e3-e369-d20e" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9875-2c47-09cb-ae43" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="57ae-20c0-c307-8966" name="Haywire Grenade" hidden="false" collective="false" import="true" targetId="dda3-e84e-d272-5e96" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="90e0-eca5-ac28-4782" name="Holo-Suit" hidden="false" collective="false" import="true" targetId="f251-ac1f-14f7-cdfb" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="20cb-4578-7bec-beb5" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="501e-2d24-2c3b-7734" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="2d23-4025-30c2-91c2" name="Flip Belt" hidden="false" collective="false" import="true" targetId="404d-995b-ea7e-9d4e" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8a60-b726-c596-a751" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0946-ac47-d5f1-de3b" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="e7ba-6538-2c41-769a" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="e263-004e-74ba-1c89" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b6cf-b604-9418-1677" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b807-4726-2231-a469" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="22"/>
+          </costs>
+          <categoryLinks>
+            <categoryLink id="9acf-4de9-5383-e0eb" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="b68a-0c46-a3f9-82c6" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+            <categoryLink id="37ed-8c27-c8fe-003f" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+            <categoryLink id="e618-d7c1-7b8a-8f34" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <entryLinks>
+        <entryLink id="4df6-53d3-3613-8855" name="Dedicated Transport (Saedath)" hidden="false" collective="false" import="true" targetId="768b-1536-25e9-866a" type="selectionEntryGroup"/>
+      </entryLinks>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="b5b2-e0ea-5c93-dc6a" name="Troupe Master" page="114" hidden="false" collective="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink id="37d3-ed10-222a-2d8b" name="Independent Character" hidden="false" targetId="4f07-3d45-4f28-a0c6" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="edc5-17b6-a1d7-6111" name="Troupe Master" page="114" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1465-aed0-4850-9989" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="114f-843e-aa4a-73d7" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="d9d6-3831-59ea-ab8c" name="Troupe Master" page="114" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Rillietann, Skirmish, Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">6</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">7</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="b541-73b8-f586-607a" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
+            <infoLink id="0fc4-0b1c-99a2-18dd" name="Fleet (X)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Fleet (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="8a67-057a-8a79-8d23" name="Crusader" hidden="false" targetId="c705-0829-75f6-a785" type="rule"/>
+            <infoLink id="aa50-8525-ae57-b9b8" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
+            <infoLink id="452d-72f9-20ce-4a11" name="Precision Shots (X)" hidden="false" targetId="4b71-81ee-31f4-fa09" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Precision Shots (6+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="2081-0e6f-e10c-15f0" name="Precision Strikes (X)" hidden="false" targetId="2206-8497-8fe1-e973" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Precision Strikes (6+)"/>
+              </modifiers>
+            </infoLink>
+          </infoLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="48de-97af-d59d-8fb7" name="Shuriken Pistol" hidden="false" collective="false" import="true" defaultSelectionEntryId="5650-7b91-50a1-0b4e">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5b6c-7aaf-3c7d-6dcf" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1486-7a67-c411-80da" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="5650-7b91-50a1-0b4e" name="Shuriken Pistol" hidden="false" collective="false" import="true" targetId="fcfd-d143-7bab-e819" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ce2b-0420-98cf-302e" type="max"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="714f-80b8-a45f-fc39" name="Neuro Disruptor" hidden="false" collective="false" import="true" targetId="4e02-cc12-2834-0076" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fbc6-eaa9-cedf-0e6d" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="7268-b173-8dd7-18a8" name="Fusion Pistol" hidden="false" collective="false" import="true" targetId="9a45-b6f0-5b07-6166" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f894-0b2c-acd8-cbfa" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="1669-1f0a-e458-003c" name="Power Sword" hidden="false" collective="false" import="true" defaultSelectionEntryId="4456-800d-115f-f235">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="523b-0b6a-ddf2-b179" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8271-ac46-bbfc-b833" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="4456-800d-115f-f235" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b2df-a43c-b37b-4fdc" type="max"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="1d45-3002-1dcc-040f" name="Harlequin's Kiss" hidden="false" collective="false" import="true" targetId="25a5-93c4-b6f6-6062" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="82e0-e1d1-0364-defe" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="710c-02ce-0606-b525" name="Harlequin's Embrace" hidden="false" collective="false" import="true" targetId="caf9-58c0-4af6-4ba6" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5db5-51bf-e59f-bb96" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="6eb6-250f-2621-9fce" name="Harlequin's Caress" hidden="false" collective="false" import="true" targetId="43e7-ea12-e947-f9dc" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a373-5631-681a-4acd" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="16fa-5f19-f319-b7a9" name="Harlequin's Edge" hidden="false" collective="false" import="true" targetId="c712-dc7a-8303-93c2" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a303-046f-6c62-a954" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="932e-7a48-ae78-1237" name="May select any of the following:" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="4403-f5bc-fd91-4721" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="85b6-25cd-1fa4-e929" name="Haywire Grenade" hidden="false" collective="false" import="true" targetId="dda3-e84e-d272-5e96" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="15e9-9a94-8d2f-6996" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="7c3a-33af-c702-4c64" name="Vortex Grenade" hidden="false" collective="false" import="true" targetId="7ff3-e20d-23b3-b4dc" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8bc3-f546-1166-2dce" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="08db-406e-7d9b-10b4" name="The Mask of Many Faces" hidden="false" collective="false" import="true" targetId="272b-e621-7642-cd08" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7bf4-5b52-535e-2d32" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0b73-0103-baca-ed14" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="5091-4906-f965-7b10" name="Holo-Suit" hidden="false" collective="false" import="true" targetId="f251-ac1f-14f7-cdfb" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e2ab-1666-912d-3160" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d63f-c0de-682d-48da" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="a040-9a37-7715-9cb9" name="Flip Belt" hidden="false" collective="false" import="true" targetId="404d-995b-ea7e-9d4e" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="33c5-98a6-ce15-8204" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4ef6-cc1c-91c7-c578" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="0d2c-4cd1-f20c-e0e5" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="e263-004e-74ba-1c89" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3ead-8bc2-4ef3-be9c" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a89d-a6bf-6099-0c62" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="5904-4dac-99b6-c19b" name="Warlord" hidden="false" collective="false" import="true" targetId="0176-56a3-d590-b103" type="selectionEntry"/>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="175"/>
+          </costs>
+          <categoryLinks>
+            <categoryLink id="0455-647f-1bc1-1a0c" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="644a-89db-742c-ebb7" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+            <categoryLink id="7cf2-35b2-23ab-8311" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+            <categoryLink id="95b7-54af-cb6e-78e9" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="6dec-0a36-0085-2756" name="Arebennian" page="120" hidden="false" collective="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink id="6165-16b5-3546-9b0f" name="Independent Character" hidden="false" targetId="4f07-3d45-4f28-a0c6" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="ad0e-57be-a159-25ea" name="Arebennian" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c7bf-f365-4cb8-f97b" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bd3e-51fa-9a13-40d5" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="b203-dda8-f98b-8e12" name="Arebennian" page="120" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Rillietann, Skirmish, Character)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">6</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">6</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">7</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">4</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">10</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="7d3b-889a-f974-f611" name="Independent Character" hidden="false" targetId="c57d-4820-458a-7ab5" type="rule"/>
+            <infoLink id="92c4-fe9c-7cfc-8a26" name="Fleet (X)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Fleet (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="87f3-7ee0-b485-dbf4" name="Fear (X)" hidden="false" targetId="21f6-7842-df5c-d2e7" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Fear (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="5911-9df9-dffd-e8a2" name="Precision Strikes (X)" hidden="false" targetId="2206-8497-8fe1-e973" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Precision Strikes (5+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="b228-80b8-b2f2-2732" name="Shrouded (X)" hidden="false" targetId="10c3-fdb0-089f-ca65" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Shrouded (4+)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="414a-0a24-3844-10af" name="Counter-Attack (X)" hidden="false" targetId="fd6d-2a76-10e0-936a" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Counter-Attack (1)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="086d-5b51-3417-545c" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
+            <infoLink id="4b62-5706-e176-2ec0" name="Pathfinder" hidden="false" targetId="ec97-7aa8-49f5-b298" type="rule"/>
+            <infoLink id="745b-673e-a179-dcce" name="Infiltrate" hidden="false" targetId="0e32-5b92-a95a-8464" type="rule"/>
+            <infoLink id="db08-5e68-0eae-c998" name="Soul Forfeit" hidden="false" targetId="3a2f-ddfd-5f06-2fdc" type="rule"/>
+          </infoLinks>
+          <entryLinks>
+            <entryLink id="6ae0-bf67-f94e-5e11" name="The Thirsting Mask" hidden="false" collective="false" import="true" targetId="dd53-9476-4a4f-1ab8" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ff94-b4d2-6e13-90e3" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4cdf-705d-e971-fb39" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="2bca-e505-2f81-1bd1" name="Harlequin's Caress" hidden="false" collective="false" import="true" targetId="43e7-ea12-e947-f9dc" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4592-dc42-0a6c-bf3d" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5781-6059-be12-bc88" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="c9c3-41fe-07d1-7f52" name="Harlequin's Kiss" hidden="false" collective="false" import="true" targetId="25a5-93c4-b6f6-6062" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f344-4cfc-d06d-837a" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b431-7108-106f-99e5" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="1eff-faf8-6359-adc6" name="Holo-Suit" hidden="false" collective="false" import="true" targetId="f251-ac1f-14f7-cdfb" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c19b-fbbe-6fc8-45e7" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bbac-a1e8-8edf-18d8" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="7ce0-9dba-0d68-caa6" name="Flip Belt" hidden="false" collective="false" import="true" targetId="404d-995b-ea7e-9d4e" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6c23-06d8-bd91-4137" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9e98-80e8-ee31-51ac" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="a2b9-c5b7-32d8-d16d" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="e263-004e-74ba-1c89" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b5cd-ff09-e8c8-fdf0" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="09c7-4a58-a5b9-1c74" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="9756-5d52-a1b1-cfa4" name="Haywire Grenade" hidden="false" collective="false" import="true" targetId="dda3-e84e-d272-5e96" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5b97-5792-dc48-e8ad" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="eced-df00-a396-fbef" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="200"/>
+          </costs>
+          <categoryLinks>
+            <categoryLink id="16e0-c2a5-df04-9d01" name="Infantry Unit Type" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="ca0e-9953-ef2c-2238" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+            <categoryLink id="803a-121c-f208-fb0a" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+            <categoryLink id="7ef3-57fd-e6ed-e515" name="Character" hidden="false" targetId="f75a-d5c1-59ba-5c5a" primary="false"/>
+          </categoryLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="9878-e36c-7168-52cd" name="Voidweaver" page="132" hidden="false" collective="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink id="3943-f4bd-f05f-0abb" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+        <categoryLink id="7734-ea71-f2df-3076" name="Antigrav Sub-type" hidden="false" targetId="4303-1348-cce4-9501" primary="false"/>
+        <categoryLink id="480e-5b4c-9f70-b32f" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+        <categoryLink id="e8f2-3f04-b7ca-164b" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="508d-549d-7483-6755" name="Voidweaver" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e6b8-4c51-596b-7cf8" type="min"/>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0146-5cd6-87b3-4dd5" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="caba-4d83-4a44-d98d" name="Voidweaver" page="132" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Antigrav, Rillietann, Skirmish)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">16</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">5</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">4</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">6</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">3+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="cf09-e578-b033-c3ef" name="Firing Protocols (X)" hidden="false" targetId="32a3-f599-5c92-2945" type="rule">
+              <modifiers>
+                <modifier type="set" value="Firing Protocols (3)" field="name"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="9131-0a1d-70c4-8984" name="Skilled Rider" hidden="false" targetId="c329-5387-b535-113d" type="rule"/>
+          </infoLinks>
+          <categoryLinks>
+            <categoryLink id="4c13-5175-595d-35b9" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+            <categoryLink id="9f62-e1d8-2347-2427" name="Antigrav Sub-type" hidden="false" targetId="4303-1348-cce4-9501" primary="false"/>
+            <categoryLink id="175c-92fb-bfc0-ba8f" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+            <categoryLink id="3c48-273b-78c0-84a1" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+          </categoryLinks>
+          <entryLinks>
+            <entryLink id="295b-3db3-7c26-6979" name="Starweaver Skimmer" hidden="false" collective="false" import="true" targetId="a44a-d11e-92b8-4566" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2391-d53f-982a-17ba" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="28b2-68f1-7dd5-c71c" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="9aa8-2118-247a-85ca" name="Holo-Fields" hidden="false" collective="false" import="true" targetId="0470-18a1-7bd5-fca2" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="af94-b2f9-bc8e-51af" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0f3f-3249-d962-bdca" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="f9d0-71e8-7e97-e170" name="Shuriken Pistol" hidden="false" collective="false" import="true" targetId="fcfd-d143-7bab-e819" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="60c2-457d-ab62-d539" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b12e-2344-4a34-6c34" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="ea2e-947f-b09f-1de8" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a476-1fe0-d748-65e0" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7d3b-94df-e104-6aaa" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="a6f0-5842-d6bf-399f" name="Mirage Launcher" hidden="false" collective="false" import="true" targetId="4810-e7cb-667e-30d4" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c726-097c-fbf4-cd40" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7af5-8c82-4fc8-e149" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="af55-0f36-5cfd-3d47" name="Haywire Cannon" hidden="false" collective="false" import="true" defaultSelectionEntryId="441a-fb5b-2a84-ac0b">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a266-2129-1f77-a33b" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9b59-fa62-cebb-4e9e" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="441a-fb5b-2a84-ac0b" name="Haywire Cannon" hidden="false" collective="false" import="true" targetId="1d35-00fc-e121-e14a" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="8894-0002-d5ee-94d8" name="Prismatic Cannon" hidden="false" collective="false" import="true" targetId="f5d7-b798-9598-1964" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="90"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry id="10fe-4893-0fc7-246a" name="Skyweavers" page="128" hidden="false" collective="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink id="81d2-90af-d7fd-c38a" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+        <categoryLink id="1b0e-a96a-a468-85ba" name="Antigrav Sub-type" hidden="false" targetId="4303-1348-cce4-9501" primary="false"/>
+        <categoryLink id="e96a-8e67-c21c-1cf7" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+        <categoryLink id="d310-01aa-6f5b-66db" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="5bf3-7460-d131-78bb" name="Skyweaver" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f91a-b5d6-7c48-107b" type="min"/>
+            <constraint field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bc9b-6eba-35ed-c160" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="4e36-d4e4-e62c-886a" name="Skyweaver" page="128" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Antigrav, Rillietann, Skirmish)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">18</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">5</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">5</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">3</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">6</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">3</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">9</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">3+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="d761-fda5-dfd5-bf42" name="Furious Charge (X)" hidden="false" targetId="2821-9269-862f-0554" type="rule">
+              <modifiers>
+                <modifier type="set" field="name" value="Furious Charge (2)"/>
+              </modifiers>
+            </infoLink>
+            <infoLink id="57dd-bffa-9b5e-6e44" name="Chosen Warriors" hidden="false" targetId="13d1-9270-6539-08ed" type="rule"/>
+            <infoLink id="0eae-a19f-2e8c-a366" name="Skilled Rider" hidden="false" targetId="c329-5387-b535-113d" type="rule"/>
+          </infoLinks>
+          <categoryLinks>
+            <categoryLink id="fe7d-4048-c970-5054" name="Cavalry Unit Type" hidden="false" targetId="6d79-a3e4-381f-7b0f" primary="false"/>
+            <categoryLink id="f06a-a62c-c0eb-a331" name="Antigrav Sub-type" hidden="false" targetId="4303-1348-cce4-9501" primary="false"/>
+            <categoryLink id="3a34-142d-e064-ea1c" name="Rillietann Unit Sub-type" hidden="false" targetId="34fc-a294-b17b-3c34" primary="false"/>
+            <categoryLink id="f874-d0ad-6665-fea5" name="Skirmish Sub-type" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+          </categoryLinks>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="b5dd-5a88-0d97-5f5d" name="Replace Star Bolas" hidden="false" collective="false" import="true" defaultSelectionEntryId="b5b3-0b48-750f-053d">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="846b-f14c-77a1-5eeb" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4cf8-df54-dd9c-2125" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="b5b3-0b48-750f-053d" name="Star Bolas" hidden="false" collective="false" import="true" targetId="f724-6f07-b33f-db89" type="selectionEntry"/>
+                <entryLink id="7f78-c841-4270-14e0" name="Zephyrglaive" hidden="false" collective="false" import="true" targetId="09fc-5d4b-faf3-b54c" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <entryLinks>
+            <entryLink id="991c-577d-8f07-0fd2" name="Skyweaver Jetbike" hidden="false" collective="false" import="true" targetId="a0ac-0b98-436c-247f" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a1e0-20e0-5240-a5d0" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6f43-cc16-8360-cf89" type="max"/>
+              </constraints>
+              <selectionEntryGroups>
+                <selectionEntryGroup id="326e-4667-97a9-5f17" name="May exchange its Skyweaver Jetbike's Shuriken Cannon for the following:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c7e0-0eb2-068d-e1cd" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="059f-f9d9-b79f-1405" name="Haywire Cannon" hidden="false" collective="false" import="true" targetId="1d35-00fc-e121-e14a" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </entryLink>
+            <entryLink id="a97e-c452-9cbe-a19f" name="Holo-Suit" hidden="false" collective="false" import="true" targetId="f251-ac1f-14f7-cdfb" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="456d-4bfb-05aa-5a09" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="569c-31db-9fc1-8937" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="9f68-63ca-b745-eace" name="Shuriken Pistol" hidden="false" collective="false" import="true" targetId="fcfd-d143-7bab-e819" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ecdb-ffe3-3383-afac" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d6ab-bedd-3865-4d32" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="fb0f-f6f1-8755-526e" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="e263-004e-74ba-1c89" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="75ba-15e2-c841-b948" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b56c-a933-a87d-cdb9" type="max"/>
+              </constraints>
+            </entryLink>
+            <entryLink id="eb33-871f-8ff4-376a" name="Mirage Launcher" hidden="false" collective="false" import="true" targetId="4810-e7cb-667e-30d4" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4300-aa9e-3fd8-57d0" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7b10-c4b0-33ec-2cbc" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="80"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+      </costs>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup id="768b-1536-25e9-866a" name="Dedicated Transport (Saedath)" hidden="false" collective="false" import="true">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7b69-bf2f-4547-e83b" type="atLeast"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7f1e-03e8-2811-b583" type="max"/>
+      </constraints>
+      <entryLinks>
+        <entryLink id="0a67-7676-ccc0-59c8" name="Starweaver" hidden="false" collective="false" import="true" targetId="2a9e-d9cf-d8f2-dd5a" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <comment>Troupe: only with no more than six models</comment>
+              <conditions>
+                <condition field="selections" scope="parent" value="6" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" type="greaterThan"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d8cb-8939-75e5-4d71" type="max"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+  <sharedRules>
+  </sharedRules>
+  <catalogueLinks>
+    <catalogueLink id="d604-f610-ac03-5ed1" name="Aeldari Library" targetId="7c91-6020-3b43-f3f2" type="catalogue" importRootEntries="true"/>
+    <catalogueLink id="50e5-c072-d477-23c0" name="Mech Library" targetId="3129-da35-55e0-642d" type="catalogue" importRootEntries="true"/>
+  </catalogueLinks>
+</catalogue>
